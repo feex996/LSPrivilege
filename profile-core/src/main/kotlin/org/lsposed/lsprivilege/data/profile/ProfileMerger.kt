@@ -1,1 +1,130 @@
-{"name":"ProfileMerger.kt","path":"profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/profile/ProfileMerger.kt","sha":"69bc0292e5a069875a1cc0cfacd3c62df755f30e","size":5599,"url":"https://api.github.com/repos/berkedel/ghostlock-app/contents/profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/profile/ProfileMerger.kt?ref=vivo-iQOO12-I2220","html_url":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/profile/ProfileMerger.kt","git_url":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/69bc0292e5a069875a1cc0cfacd3c62df755f30e","download_url":"https://raw.githubusercontent.com/berkedel/ghostlock-app/vivo-iQOO12-I2220/profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/profile/ProfileMerger.kt","type":"file","content":"cGFja2FnZSBvcmcubHNwb3NlZC5sc3ByaXZpbGVnZS5kYXRhLnByb2ZpbGUK\nCmltcG9ydCBvcmcubHNwb3NlZC5sc3ByaXZpbGVnZS5kYXRhLlZhbHVlTWFw\nCmltcG9ydCBvcmcubHNwb3NlZC5sc3ByaXZpbGVnZS5kYXRhLmFzVmFsdWVN\nYXAKaW1wb3J0IG9yZy5sc3Bvc2VkLmxzcHJpdmlsZWdlLmRhdGEuY29weVZh\nbHVlCmltcG9ydCBvcmcubHNwb3NlZC5sc3ByaXZpbGVnZS5kYXRhLmRlZXBN\nZXJnZVZhbHVlcwppbXBvcnQgb3JnLmxzcG9zZWQubHNwcml2aWxlZ2UuZGF0\nYS5tdXRhYmxlQ2hpbGQKaW1wb3J0IG9yZy5sc3Bvc2VkLmxzcHJpdmlsZWdl\nLmRhdGEucm91dGUuUm91dGVLaW5kCmltcG9ydCBvcmcubHNwb3NlZC5sc3By\naXZpbGVnZS5kYXRhLnZhbHVlTWFwT2YKCi8qKgogKiBQdXJlIG1lcmdlIG9m\nIHRoZSBwcm9maWxlIGxheWVycywgbGlmdGVkIG91dCBvZiB0aGUgQW5kcm9p\nZCBjb250cm9sbGVyIHNvIHRoZQogKiBhcHAgYW5kIHRoZSBHcmFkbGUgZXhw\nb3J0ZXIgc2hhcmUgb25lIGltcGxlbWVudGF0aW9uLiBBbGwgaW5wdXRzIGFy\nZSBhbHJlYWR5CiAqIGxvYWRlZCB2YWx1ZSBtYXBzOyB0aGlzIGNsYXNzIHBl\ncmZvcm1zIG5vIElPLgogKi8Kb2JqZWN0IFByb2ZpbGVNZXJnZXIgewogICAg\ncHJpdmF0ZSB2YWwgUm91dGVOYW1lczogTGlzdDxTdHJpbmc+ID0gUm91dGVL\naW5kLmVudHJpZXMubWFwIHsgaXQudG9rZW4gfQoKICAgIC8qKgogICAgICog\nY29tbW9uIGV4ZWN1dGlvbiBwcmVzZXQgLT4gYnVpbHQtaW4gLT4gaW1wb3J0\nZWQgLT4gc3BhcnNlIG92ZXJyaWRlLCB0aGVuCiAgICAgKiB0aGUgc2Vzc2lv\nbiBDUFUgcGFpciBpcyBmb3JjZWQgaW4gYW5kIHRoZSBzZWxlY3RlZCByb3V0\nZSBncm91cHMgYXJlIGZpbGxlZC4KICAgICAqLwogICAgZnVuIHJlc29sdmVN\nZXJnZWQoCiAgICAgICAgZGV2aWNlUmVsZWFzZTogU3RyaW5nLAogICAgICAg\nIGJ1aWx0aW46IFZhbHVlTWFwPywKICAgICAgICBpbXBvcnRlZDogVmFsdWVN\nYXA/LAogICAgICAgIG92ZXJyaWRlczogVmFsdWVNYXA/LAogICAgICAgIHR1\nbmluZ0V4ZWN1dGlvbjogVmFsdWVNYXA/LAogICAgICAgIHBhaXI6IENwdVBh\naXJWaWV3LAogICAgICAgIHJvdXRlUHJlc2V0czogTWFwPFN0cmluZywgVmFs\ndWVNYXA+LAogICAgKTogVmFsdWVNYXAgewogICAgICAgIC8qIGRlZXBNZXJn\nZVZhbHVlcyBhbmQgZmlsbFJvdXRlRXhlY3V0aW9uRGVmYXVsdHMgbXV0YXRl\nIHRoZXNlIGxheWVycyBpbgogICAgICAgICAqIHBsYWNlOyBjYWxsZXJzIHJl\ndXNlIG9uZSBwYXJzZWQgdHVuaW5nL3ByZXNldCBtYXAgYWNyb3NzIHByb2Zp\nbGVzLCBzbwogICAgICAgICAqIGVhY2ggcmVzb2x2ZSBtdXN0IGNvcHkgdGhl\nbSBvciBlYXJsaWVyIHByb2ZpbGVzIGNvbnRhbWluYXRlIGxhdGVyCiAgICAg\nICAgICogb25lcyAodGhlIGV4cG9ydGVyIGxvb3AgZGlkIGV4YWN0bHkgdGhh\ndCkuICovCiAgICAgICAgdmFsIGRlZmF1bHRzID0gdmFsdWVNYXBPZigicmVs\nZWFzZSIgdG8gZGV2aWNlUmVsZWFzZSkuYXBwbHkgewogICAgICAgICAgICBp\nZiAodHVuaW5nRXhlY3V0aW9uICE9IG51bGwpIHB1dCgiZXhlY3V0aW9uIiwg\ndHVuaW5nRXhlY3V0aW9uLmNvcHlWYWx1ZSgpKQogICAgICAgIH0KICAgICAg\nICB2YWwgY29waWVkUHJlc2V0cyA9IHJvdXRlUHJlc2V0cy5tYXBWYWx1ZXMg\neyAoXywgcHJlc2V0KSAtPgogICAgICAgICAgICBAU3VwcHJlc3MoIlVOQ0hF\nQ0tFRF9DQVNUIikKICAgICAgICAgICAgcHJlc2V0LmNvcHlWYWx1ZSgpIGFz\nIFZhbHVlTWFwCiAgICAgICAgfQogICAgICAgIHZhbCByZXNvbHZlZCA9IG1l\ncmdlU291cmNlKAogICAgICAgICAgICBtZXJnZVNvdXJjZSgKICAgICAgICAg\nICAgICAgIGlmIChidWlsdGluID09IG51bGwpIGRlZmF1bHRzIGVsc2UgZGVl\ncE1lcmdlVmFsdWVzKGRlZmF1bHRzLCBidWlsdGluKSwKICAgICAgICAgICAg\nICAgIGltcG9ydGVkLAogICAgICAgICAgICApLAogICAgICAgICAgICBvdmVy\ncmlkZXMsCiAgICAgICAgKQogICAgICAgIHJlc29sdmVkWyJzY2hlbWFfdmVy\nc2lvbiJdID0gMQogICAgICAgIHJlc29sdmVkWyJyZWxlYXNlIl0gPSBkZXZp\nY2VSZWxlYXNlCiAgICAgICAgYXBwbHlTZWxlY3RlZENwdXMocmVzb2x2ZWQs\nIHBhaXIpCiAgICAgICAgZmlsbFJvdXRlRXhlY3V0aW9uRGVmYXVsdHMocmVz\nb2x2ZWQsIGNvcGllZFByZXNldHMpCiAgICAgICAgdmFsaWRhdGVSZXNvbHZl\nZChyZXNvbHZlZCwgZGV2aWNlUmVsZWFzZSkKICAgICAgICByZXR1cm4gcmVz\nb2x2ZWQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhcHBseVNlbGVjdGVkQ3B1\ncyhyZXNvbHZlZDogVmFsdWVNYXAsIHBhaXI6IENwdVBhaXJWaWV3KSB7CiAg\nICAgICAgcmVzb2x2ZWQubXV0YWJsZUNoaWxkKCJleGVjdXRpb24iKVsic2Vs\nZWN0ZWRfY3B1cyJdID0gdmFsdWVNYXBPZigKICAgICAgICAgICAgIm1haW4i\nIHRvIHBhaXIubWFpbi50b0xvbmcoKSwKICAgICAgICAgICAgImNvbnN1bWVy\nIiB0byBwYWlyLmNvbnN1bWVyLnRvTG9uZygpLAogICAgICAgICkKICAgIH0K\nCiAgICAvKiogRmlsbHMgdGhlIHJvdXRlLXR1bmluZyBncm91cHMgYWJzZW50\nIGZyb20gdGhlIHByb2ZpbGUgZnJvbSB0aGUgcHJlc2V0cy4gKi8KICAgIGZ1\nbiBmaWxsUm91dGVFeGVjdXRpb25EZWZhdWx0cyhwcm9maWxlOiBWYWx1ZU1h\ncCwgcm91dGVQcmVzZXRzOiBNYXA8U3RyaW5nLCBWYWx1ZU1hcD4pIHsKICAg\nICAgICB2YWwgZXhlY3V0aW9uID0gcHJvZmlsZVsiZXhlY3V0aW9uIl0uYXNW\nYWx1ZU1hcCgpID86IHJldHVybgogICAgICAgIHZhbCByb3V0ZXMgPSBleGVj\ndXRpb24ubXV0YWJsZUNoaWxkKCJyb3V0ZXMiKQogICAgICAgIGZvciAocm91\ndGUgaW4gUm91dGVOYW1lcykgewogICAgICAgICAgICB2YWwgZGVmYXVsdHMg\nPSByb3V0ZVByZXNldHNbcm91dGVdID86IGNvbnRpbnVlCiAgICAgICAgICAg\nIHZhbCBleGlzdGluZyA9IHJvdXRlc1tyb3V0ZV0uYXNWYWx1ZU1hcCgpCiAg\nICAgICAgICAgIGlmIChleGlzdGluZyA9PSBudWxsKSB7CiAgICAgICAgICAg\nICAgICByb3V0ZXNbcm91dGVdID0gZGVmYXVsdHMKICAgICAgICAgICAgICAg\nIGNvbnRpbnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZm9yICgoa2V5\nLCB2YWx1ZSkgaW4gZGVmYXVsdHMpIHsKICAgICAgICAgICAgICAgIGlmICgh\nZXhpc3RpbmcuY29udGFpbnNLZXkoa2V5KSkgZXhpc3Rpbmdba2V5XSA9IHZh\nbHVlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLyoqCiAg\nICAgKiBSb3V0ZSBvYmplY3RzIGhvbGQgZXhhY3RseSBvbmUgYnJhbmNoLiBB\nbiBpbmNvbWluZyBicmFuY2ggdGhhdCBkaWZmZXJzCiAgICAgKiBmcm9tIHRo\nZSBiYXNlIHJlcGxhY2VzIGl0ICh0aGUgb2xkIGdlb21ldHJ5IGJlbG9uZ3Mg\ndG8gdGhlIG9sZCByb3V0ZSksCiAgICAgKiB3aGlsZSB0aGUgc2FtZSBicmFu\nY2ggbWVyZ2VzIGZpZWxkLXdpc2UuCiAgICAgKi8KICAgIHByaXZhdGUgZnVu\nIG1lcmdlUm91dGVPYmplY3RzKGJhc2U6IFZhbHVlTWFwPywgaW5jb21pbmc6\nIE1hcDwqLCAqPj8pOiBWYWx1ZU1hcD8gewogICAgICAgIGlmIChpbmNvbWlu\nZyA9PSBudWxsKSByZXR1cm4gYmFzZQogICAgICAgIHZhbCBpbmNvbWluZ0Jy\nYW5jaCA9IGluY29taW5nLmtleXMuZmlsdGVySXNJbnN0YW5jZTxTdHJpbmc+\nKCkKICAgICAgICAgICAgLmZpcnN0T3JOdWxsIHsgaXQgaW4gUm91dGVOYW1l\ncyB9ID86IHJldHVybiBiYXNlCiAgICAgICAgdmFsIGluY29taW5nQm9keSA9\nIGluY29taW5nW2luY29taW5nQnJhbmNoXS5hc1ZhbHVlTWFwKCkgPzogdmFs\ndWVNYXBPZigpCiAgICAgICAgdmFsIGJhc2VCcmFuY2ggPSBiYXNlPy5rZXlz\nPy50b0xpc3QoKT8uZmlyc3RPck51bGwgeyBpdCBpbiBSb3V0ZU5hbWVzIH0K\nICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIGJhc2VCcmFuY2gg\nPT0gaW5jb21pbmdCcmFuY2ggLT4gdmFsdWVNYXBPZigKICAgICAgICAgICAg\nICAgIGluY29taW5nQnJhbmNoIHRvIGRlZXBNZXJnZVZhbHVlcygKICAgICAg\nICAgICAgICAgICAgICBiYXNlW2luY29taW5nQnJhbmNoXS5hc1ZhbHVlTWFw\nKCkgPzogdmFsdWVNYXBPZigpLAogICAgICAgICAgICAgICAgICAgIGluY29t\naW5nQm9keSwKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICkKCiAg\nICAgICAgICAgIGVsc2UgLT4gdmFsdWVNYXBPZihpbmNvbWluZ0JyYW5jaCB0\nbyBpbmNvbWluZ0JvZHkpCiAgICAgICAgfQogICAgfQoKICAgIC8qKiBkZWVw\nTWVyZ2UgcGx1cyBicmFuY2gtcmVwbGFjZW1lbnQgc2VtYW50aWNzIGZvciBy\nb3V0ZS9mYWxsYmFjay5yb3V0ZS4gKi8KICAgIHByaXZhdGUgZnVuIG1lcmdl\nU291cmNlKGJhc2U6IFZhbHVlTWFwLCBpbmNvbWluZzogVmFsdWVNYXA/KTog\nVmFsdWVNYXAgewogICAgICAgIHZhbCBiYXNlUm91dGUgPSBiYXNlWyJyb3V0\nZSJdLmFzVmFsdWVNYXAoKT8uY29weVZhbHVlKCkuYXNWYWx1ZU1hcCgpCiAg\nICAgICAgdmFsIGJhc2VGYWxsYmFja1JvdXRlID0gYmFzZVsiZmFsbGJhY2si\nXS5hc1ZhbHVlTWFwKCkKICAgICAgICAgICAgPy5nZXQoInJvdXRlIikuYXNW\nYWx1ZU1hcCgpPy5jb3B5VmFsdWUoKS5hc1ZhbHVlTWFwKCkKICAgICAgICB2\nYWwgbWVyZ2VkID0gZGVlcE1lcmdlVmFsdWVzKGJhc2UsIGluY29taW5nKQog\nICAgICAgIGlmIChpbmNvbWluZyA9PSBudWxsKSByZXR1cm4gbWVyZ2VkCiAg\nICAgICAgaW5jb21pbmdbInJvdXRlIl0uYXNWYWx1ZU1hcCgpPy5sZXQgeyBy\nb3V0ZSAtPgogICAgICAgICAgICBtZXJnZVJvdXRlT2JqZWN0cyhiYXNlUm91\ndGUsIHJvdXRlKT8ubGV0IHsgbWVyZ2VkWyJyb3V0ZSJdID0gaXQgfQogICAg\nICAgIH0KICAgICAgICBpbmNvbWluZ1siZmFsbGJhY2siXS5hc1ZhbHVlTWFw\nKCk/LmdldCgicm91dGUiKS5hc1ZhbHVlTWFwKCk/LmxldCB7IGZhbGxiYWNr\nUm91dGUgLT4KICAgICAgICAgICAgdmFsIGZhbGxiYWNrID0gbWVyZ2VkWyJm\nYWxsYmFjayJdLmFzVmFsdWVNYXAoKSA/OiByZXR1cm5AbGV0CiAgICAgICAg\nICAgIG1lcmdlUm91dGVPYmplY3RzKGJhc2VGYWxsYmFja1JvdXRlLCBmYWxs\nYmFja1JvdXRlKT8ubGV0IHsgZmFsbGJhY2tbInJvdXRlIl0gPSBpdCB9CiAg\nICAgICAgfQogICAgICAgIHJldHVybiBtZXJnZWQKICAgIH0KCiAgICBwcml2\nYXRlIGZ1biB2YWxpZGF0ZVJlc29sdmVkKHByb2ZpbGU6IFZhbHVlTWFwLCBy\nZWxlYXNlOiBTdHJpbmcpIHsKICAgICAgICByZXF1aXJlKHByb2ZpbGVbInJl\nbGVhc2UiXSA9PSByZWxlYXNlKSB7ICJwcm9maWxlIHJlbGVhc2UgbWlzbWF0\nY2giIH0KICAgICAgICByZXF1aXJlKChwcm9maWxlWyJrZXJuZWxfbWFqb3Ii\nXSBhcz8gTnVtYmVyKT8udG9JbnQoKSBpbiA1Li42KSB7ICJpbnZhbGlkIGtl\ncm5lbF9tYWpvciIgfQogICAgICAgIHJlcXVpcmUocHJvZmlsZS5jb250YWlu\nc0tleSgiZXhlY3V0aW9uIikpIHsgIm1pc3NpbmcgZXhlY3V0aW9uIHR1bmlu\nZyIgfQogICAgfQp9CgovKiogTWluaW1hbCBDUFUgcGFpciB0aGUgbWVyZ2Vy\nIG5lZWRzOyBrZWVwcyB0aGUgYXBwJ3MgZG9tYWluIHR5cGUgb3V0IG9mIGNv\ncmUuICovCmRhdGEgY2xhc3MgQ3B1UGFpclZpZXcodmFsIG1haW46IEludCwg\ndmFsIGNvbnN1bWVyOiBJbnQpCg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/berkedel/ghostlock-app/contents/profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/profile/ProfileMerger.kt?ref=vivo-iQOO12-I2220","git":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/69bc0292e5a069875a1cc0cfacd3c62df755f30e","html":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/profile/ProfileMerger.kt"}}
+package org.lsposed.lsprivilege.data.profile
+
+import org.lsposed.lsprivilege.data.ValueMap
+import org.lsposed.lsprivilege.data.asValueMap
+import org.lsposed.lsprivilege.data.copyValue
+import org.lsposed.lsprivilege.data.deepMergeValues
+import org.lsposed.lsprivilege.data.mutableChild
+import org.lsposed.lsprivilege.data.route.RouteKind
+import org.lsposed.lsprivilege.data.valueMapOf
+
+/**
+ * Pure merge of the profile layers, lifted out of the Android controller so the
+ * app and the Gradle exporter share one implementation. All inputs are already
+ * loaded value maps; this class performs no IO.
+ */
+object ProfileMerger {
+    private val RouteNames: List<String> = RouteKind.entries.map { it.token }
+
+    /**
+     * common execution preset -> built-in -> imported -> sparse override, then
+     * the session CPU pair is forced in and the selected route groups are filled.
+     */
+    fun resolveMerged(
+        deviceRelease: String,
+        builtin: ValueMap?,
+        imported: ValueMap?,
+        overrides: ValueMap?,
+        tuningExecution: ValueMap?,
+        pair: CpuPairView,
+        routePresets: Map<String, ValueMap>,
+    ): ValueMap {
+        /* deepMergeValues and fillRouteExecutionDefaults mutate these layers in
+         * place; callers reuse one parsed tuning/preset map across profiles, so
+         * each resolve must copy them or earlier profiles contaminate later
+         * ones (the exporter loop did exactly that). */
+        val defaults = valueMapOf("release" to deviceRelease).apply {
+            if (tuningExecution != null) put("execution", tuningExecution.copyValue())
+        }
+        val copiedPresets = routePresets.mapValues { (_, preset) ->
+            @Suppress("UNCHECKED_CAST")
+            preset.copyValue() as ValueMap
+        }
+        val resolved = mergeSource(
+            mergeSource(
+                if (builtin == null) defaults else deepMergeValues(defaults, builtin),
+                imported,
+            ),
+            overrides,
+        )
+        resolved["schema_version"] = 1
+        resolved["release"] = deviceRelease
+        applySelectedCpus(resolved, pair)
+        fillRouteExecutionDefaults(resolved, copiedPresets)
+        validateResolved(resolved, deviceRelease)
+        return resolved
+    }
+
+    private fun applySelectedCpus(resolved: ValueMap, pair: CpuPairView) {
+        resolved.mutableChild("execution")["selected_cpus"] = valueMapOf(
+            "main" to pair.main.toLong(),
+            "consumer" to pair.consumer.toLong(),
+        )
+    }
+
+    /** Fills the route-tuning groups absent from the profile from the presets. */
+    fun fillRouteExecutionDefaults(profile: ValueMap, routePresets: Map<String, ValueMap>) {
+        val execution = profile["execution"].asValueMap() ?: return
+        val routes = execution.mutableChild("routes")
+        for (route in RouteNames) {
+            val defaults = routePresets[route] ?: continue
+            val existing = routes[route].asValueMap()
+            if (existing == null) {
+                routes[route] = defaults
+                continue
+            }
+            for ((key, value) in defaults) {
+                if (!existing.containsKey(key)) existing[key] = value
+            }
+        }
+    }
+
+    /**
+     * Route objects hold exactly one branch. An incoming branch that differs
+     * from the base replaces it (the old geometry belongs to the old route),
+     * while the same branch merges field-wise.
+     */
+    private fun mergeRouteObjects(base: ValueMap?, incoming: Map<*, *>?): ValueMap? {
+        if (incoming == null) return base
+        val incomingBranch = incoming.keys.filterIsInstance<String>()
+            .firstOrNull { it in RouteNames } ?: return base
+        val incomingBody = incoming[incomingBranch].asValueMap() ?: valueMapOf()
+        val baseBranch = base?.keys?.toList()?.firstOrNull { it in RouteNames }
+        return when {
+            baseBranch == incomingBranch -> valueMapOf(
+                incomingBranch to deepMergeValues(
+                    base[incomingBranch].asValueMap() ?: valueMapOf(),
+                    incomingBody,
+                ),
+            )
+
+            else -> valueMapOf(incomingBranch to incomingBody)
+        }
+    }
+
+    /** deepMerge plus branch-replacement semantics for route/fallback.route. */
+    private fun mergeSource(base: ValueMap, incoming: ValueMap?): ValueMap {
+        val baseRoute = base["route"].asValueMap()?.copyValue().asValueMap()
+        val baseFallbackRoute = base["fallback"].asValueMap()
+            ?.get("route").asValueMap()?.copyValue().asValueMap()
+        val merged = deepMergeValues(base, incoming)
+        if (incoming == null) return merged
+        incoming["route"].asValueMap()?.let { route ->
+            mergeRouteObjects(baseRoute, route)?.let { merged["route"] = it }
+        }
+        incoming["fallback"].asValueMap()?.get("route").asValueMap()?.let { fallbackRoute ->
+            val fallback = merged["fallback"].asValueMap() ?: return@let
+            mergeRouteObjects(baseFallbackRoute, fallbackRoute)?.let { fallback["route"] = it }
+        }
+        return merged
+    }
+
+    private fun validateResolved(profile: ValueMap, release: String) {
+        require(profile["release"] == release) { "profile release mismatch" }
+        require((profile["kernel_major"] as? Number)?.toInt() in 5..6) { "invalid kernel_major" }
+        require(profile.containsKey("execution")) { "missing execution tuning" }
+    }
+}
+
+/** Minimal CPU pair the merger needs; keeps the app's domain type out of core. */
+data class CpuPairView(val main: Int, val consumer: Int)
