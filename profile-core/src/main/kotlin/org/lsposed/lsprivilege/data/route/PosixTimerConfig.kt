@@ -1,1 +1,142 @@
-{"name":"PosixTimerConfig.kt","path":"profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/route/PosixTimerConfig.kt","sha":"22d5dfcb61813fa58ca6e309a8ecaf2d9556af04","size":7981,"url":"https://api.github.com/repos/berkedel/ghostlock-app/contents/profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/route/PosixTimerConfig.kt?ref=vivo-iQOO12-I2220","html_url":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/route/PosixTimerConfig.kt","git_url":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/22d5dfcb61813fa58ca6e309a8ecaf2d9556af04","download_url":"https://raw.githubusercontent.com/berkedel/ghostlock-app/vivo-iQOO12-I2220/profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/route/PosixTimerConfig.kt","type":"file","content":"cGFja2FnZSBvcmcubHNwb3NlZC5sc3ByaXZpbGVnZS5kYXRhLnJvdXRlCgov\nKiogT25lIHByb2ZpbGUgZmllbGQgYW5kIGl0cyB1bnNpZ25lZCB3aWR0aC4g\nKi8KZGF0YSBjbGFzcyBSb3V0ZUZpZWxkU3BlYyh2YWwgbmFtZTogU3RyaW5n\nLCB2YWwgd2lkZTogQm9vbGVhbikKCi8qKiBQcmVzZXJ2ZXMgb3B0aW9uYWwg\nbmF0aXZlIGByb3V0ZS5wb3NpeF90aW1lcl91YWZgIGZpZWxkcyB3aXRob3V0\nIGRlcml2aW5nIGxheW91dCB2YWx1ZXMuICovCmRhdGEgY2xhc3MgUG9zaXhU\naW1lckNvbmZpZygKICAgIHZhbCB0aW1lckNyZWF0ZUxvdzogVUxvbmc/ID0g\nbnVsbCwKICAgIHZhbCB0aW1lclNpdGVPZmZzZXQ6IFVMb25nPyA9IG51bGws\nCiAgICB2YWwgdGltZXJBbGxvY1NpemU6IFVJbnQ/ID0gbnVsbCwKICAgIHZh\nbCBjcmVkUmVxU2l6ZTogVUludD8gPSBudWxsLAogICAgdmFsIGNyZWRBbGxv\nY1NpemU6IFVJbnQ/ID0gbnVsbCwKICAgIHZhbCB0YXNrQWxsb2NTaXplOiBV\nSW50PyA9IG51bGwsCiAgICB2YWwgY29weVByb2Nlc3NMb3c6IFVMb25nPyA9\nIG51bGwsCiAgICB2YWwgcGFuaWNPbldhcm46IFVMb25nPyA9IG51bGwsCiAg\nICB2YWwgcm9vdFVzZXI6IFVMb25nPyA9IG51bGwsCiAgICB2YWwgaW5pdFVz\nZXJOczogVUxvbmc/ID0gbnVsbCwKICAgIHZhbCBpbml0VWNvdW50czogVUxv\nbmc/ID0gbnVsbCwKICAgIHZhbCBpbml0R3JvdXBzOiBVTG9uZz8gPSBudWxs\nLAogICAgdmFsIGNyZWRVaWRPZmY6IFVJbnQ/ID0gbnVsbCwKICAgIHZhbCBj\ncmVkQ2Fwc09mZjogVUludD8gPSBudWxsLAogICAgdmFsIGNyZWRTZWN1cml0\neU9mZjogVUludD8gPSBudWxsLAogICAgdmFsIGNyZWRVc2VyT2ZmOiBVSW50\nPyA9IG51bGwsCiAgICB2YWwgY3JlZFVzZXJOc09mZjogVUludD8gPSBudWxs\nLAogICAgdmFsIGNyZWRVY291bnRzT2ZmOiBVSW50PyA9IG51bGwsCiAgICB2\nYWwgY3JlZEdyb3Vwc09mZjogVUludD8gPSBudWxsLAogICAgdmFsIGZha2VU\nc2VjT2ZmOiBVSW50PyA9IG51bGwsCiAgICB2YWwgc2VsaW51eEJsb2JPZmY6\nIFVJbnQ/ID0gbnVsbCwKICAgIHZhbCBzeXNFeGl0VHBGdW5jc09mZjogVUxv\nbmc/ID0gbnVsbCwKKSA6IFJvdXRlQ29uZmlnIHsKICAgIG92ZXJyaWRlIGZ1\nbiBlbnRyaWVzKCk6IExpc3Q8UGFpcjxTdHJpbmcsIFVMb25nPj4gPSBidWls\nZExpc3QgewogICAgICAgIHRpbWVyQ3JlYXRlTG93Py5sZXQgeyBhZGQoInRp\nbWVyX2NyZWF0ZV9sb3ciIHRvIGl0KSB9CiAgICAgICAgdGltZXJTaXRlT2Zm\nc2V0Py5sZXQgeyBhZGQoInRpbWVyX3NpdGVfb2Zmc2V0IiB0byBpdCkgfQog\nICAgICAgIHRpbWVyQWxsb2NTaXplPy5sZXQgeyBhZGQoInRpbWVyX2FsbG9j\nX3NpemUiIHRvIGl0LnRvVUxvbmcoKSkgfQogICAgICAgIGNyZWRSZXFTaXpl\nPy5sZXQgeyBhZGQoImNyZWRfcmVxX3NpemUiIHRvIGl0LnRvVUxvbmcoKSkg\nfQogICAgICAgIGNyZWRBbGxvY1NpemU/LmxldCB7IGFkZCgiY3JlZF9hbGxv\nY19zaXplIiB0byBpdC50b1VMb25nKCkpIH0KICAgICAgICB0YXNrQWxsb2NT\naXplPy5sZXQgeyBhZGQoInRhc2tfYWxsb2Nfc2l6ZSIgdG8gaXQudG9VTG9u\nZygpKSB9CiAgICAgICAgY29weVByb2Nlc3NMb3c/LmxldCB7IGFkZCgiY29w\neV9wcm9jZXNzX2xvdyIgdG8gaXQpIH0KICAgICAgICBwYW5pY09uV2Fybj8u\nbGV0IHsgYWRkKCJwYW5pY19vbl93YXJuIiB0byBpdCkgfQogICAgICAgIHJv\nb3RVc2VyPy5sZXQgeyBhZGQoInJvb3RfdXNlciIgdG8gaXQpIH0KICAgICAg\nICBpbml0VXNlck5zPy5sZXQgeyBhZGQoImluaXRfdXNlcl9ucyIgdG8gaXQp\nIH0KICAgICAgICBpbml0VWNvdW50cz8ubGV0IHsgYWRkKCJpbml0X3Vjb3Vu\ndHMiIHRvIGl0KSB9CiAgICAgICAgaW5pdEdyb3Vwcz8ubGV0IHsgYWRkKCJp\nbml0X2dyb3VwcyIgdG8gaXQpIH0KICAgICAgICBjcmVkVWlkT2ZmPy5sZXQg\neyBhZGQoImNyZWRfdWlkX29mZiIgdG8gaXQudG9VTG9uZygpKSB9CiAgICAg\nICAgY3JlZENhcHNPZmY/LmxldCB7IGFkZCgiY3JlZF9jYXBzX29mZiIgdG8g\naXQudG9VTG9uZygpKSB9CiAgICAgICAgY3JlZFNlY3VyaXR5T2ZmPy5sZXQg\neyBhZGQoImNyZWRfc2VjdXJpdHlfb2ZmIiB0byBpdC50b1VMb25nKCkpIH0K\nICAgICAgICBjcmVkVXNlck9mZj8ubGV0IHsgYWRkKCJjcmVkX3VzZXJfb2Zm\nIiB0byBpdC50b1VMb25nKCkpIH0KICAgICAgICBjcmVkVXNlck5zT2ZmPy5s\nZXQgeyBhZGQoImNyZWRfdXNlcl9uc19vZmYiIHRvIGl0LnRvVUxvbmcoKSkg\nfQogICAgICAgIGNyZWRVY291bnRzT2ZmPy5sZXQgeyBhZGQoImNyZWRfdWNv\ndW50c19vZmYiIHRvIGl0LnRvVUxvbmcoKSkgfQogICAgICAgIGNyZWRHcm91\ncHNPZmY/LmxldCB7IGFkZCgiY3JlZF9ncm91cHNfb2ZmIiB0byBpdC50b1VM\nb25nKCkpIH0KICAgICAgICBmYWtlVHNlY09mZj8ubGV0IHsgYWRkKCJmYWtl\nX3RzZWNfb2ZmIiB0byBpdC50b1VMb25nKCkpIH0KICAgICAgICBzZWxpbnV4\nQmxvYk9mZj8ubGV0IHsgYWRkKCJzZWxpbnV4X2Jsb2Jfb2ZmIiB0byBpdC50\nb1VMb25nKCkpIH0KICAgICAgICBzeXNFeGl0VHBGdW5jc09mZj8ubGV0IHsg\nYWRkKCJzeXNfZXhpdF90cF9mdW5jc19vZmYiIHRvIGl0KSB9CiAgICB9Cgog\nICAgb3ZlcnJpZGUgZnVuIGFwcGx5KGtleTogU3RyaW5nLCB2YWx1ZTogVUxv\nbmcpOiBSb3V0ZUNvbmZpZyA9IHdoZW4gKGtleSkgewogICAgICAgICJ0aW1l\ncl9jcmVhdGVfbG93IiAtPiBjb3B5KHRpbWVyQ3JlYXRlTG93ID0gdmFsdWUp\nCiAgICAgICAgInRpbWVyX3NpdGVfb2Zmc2V0IiAtPiBjb3B5KHRpbWVyU2l0\nZU9mZnNldCA9IHZhbHVlKQogICAgICAgICJ0aW1lcl9hbGxvY19zaXplIiAt\nPiBjb3B5KHRpbWVyQWxsb2NTaXplID0gdmFsdWUudG9VSW50Q2hlY2tlZCgp\nKQogICAgICAgICJjcmVkX3JlcV9zaXplIiAtPiBjb3B5KGNyZWRSZXFTaXpl\nID0gdmFsdWUudG9VSW50Q2hlY2tlZCgpKQogICAgICAgICJjcmVkX2FsbG9j\nX3NpemUiIC0+IGNvcHkoY3JlZEFsbG9jU2l6ZSA9IHZhbHVlLnRvVUludENo\nZWNrZWQoKSkKICAgICAgICAidGFza19hbGxvY19zaXplIiAtPiBjb3B5KHRh\nc2tBbGxvY1NpemUgPSB2YWx1ZS50b1VJbnRDaGVja2VkKCkpCiAgICAgICAg\nImNvcHlfcHJvY2Vzc19sb3ciIC0+IGNvcHkoY29weVByb2Nlc3NMb3cgPSB2\nYWx1ZSkKICAgICAgICAicGFuaWNfb25fd2FybiIgLT4gY29weShwYW5pY09u\nV2FybiA9IHZhbHVlKQogICAgICAgICJyb290X3VzZXIiIC0+IGNvcHkocm9v\ndFVzZXIgPSB2YWx1ZSkKICAgICAgICAiaW5pdF91c2VyX25zIiAtPiBjb3B5\nKGluaXRVc2VyTnMgPSB2YWx1ZSkKICAgICAgICAiaW5pdF91Y291bnRzIiAt\nPiBjb3B5KGluaXRVY291bnRzID0gdmFsdWUpCiAgICAgICAgImluaXRfZ3Jv\ndXBzIiAtPiBjb3B5KGluaXRHcm91cHMgPSB2YWx1ZSkKICAgICAgICAiY3Jl\nZF91aWRfb2ZmIiAtPiBjb3B5KGNyZWRVaWRPZmYgPSB2YWx1ZS50b1VJbnRD\naGVja2VkKCkpCiAgICAgICAgImNyZWRfY2Fwc19vZmYiIC0+IGNvcHkoY3Jl\nZENhcHNPZmYgPSB2YWx1ZS50b1VJbnRDaGVja2VkKCkpCiAgICAgICAgImNy\nZWRfc2VjdXJpdHlfb2ZmIiAtPiBjb3B5KGNyZWRTZWN1cml0eU9mZiA9IHZh\nbHVlLnRvVUludENoZWNrZWQoKSkKICAgICAgICAiY3JlZF91c2VyX29mZiIg\nLT4gY29weShjcmVkVXNlck9mZiA9IHZhbHVlLnRvVUludENoZWNrZWQoKSkK\nICAgICAgICAiY3JlZF91c2VyX25zX29mZiIgLT4gY29weShjcmVkVXNlck5z\nT2ZmID0gdmFsdWUudG9VSW50Q2hlY2tlZCgpKQogICAgICAgICJjcmVkX3Vj\nb3VudHNfb2ZmIiAtPiBjb3B5KGNyZWRVY291bnRzT2ZmID0gdmFsdWUudG9V\nSW50Q2hlY2tlZCgpKQogICAgICAgICJjcmVkX2dyb3Vwc19vZmYiIC0+IGNv\ncHkoY3JlZEdyb3Vwc09mZiA9IHZhbHVlLnRvVUludENoZWNrZWQoKSkKICAg\nICAgICAiZmFrZV90c2VjX29mZiIgLT4gY29weShmYWtlVHNlY09mZiA9IHZh\nbHVlLnRvVUludENoZWNrZWQoKSkKICAgICAgICAic2VsaW51eF9ibG9iX29m\nZiIgLT4gY29weShzZWxpbnV4QmxvYk9mZiA9IHZhbHVlLnRvVUludENoZWNr\nZWQoKSkKICAgICAgICAic3lzX2V4aXRfdHBfZnVuY3Nfb2ZmIiAtPiBjb3B5\nKHN5c0V4aXRUcEZ1bmNzT2ZmID0gdmFsdWUpCiAgICAgICAgZWxzZSAtPiB0\naGlzCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFs\nIEVNUFRZID0gUG9zaXhUaW1lckNvbmZpZygpCgogICAgICAgIC8qKiBBcHAg\ndmFsaWRhdGlvbi9lZGl0b3IgbWV0YWRhdGE7IGtlZXAgaW4gc3luYyB3aXRo\nIFtlbnRyaWVzXS4KICAgICAgICAgKiBgc3lzX2V4aXRfdHBfZnVuY3Nfb2Zm\nYCBpcyBkZWxpYmVyYXRlbHkgYWJzZW50OiBpdCBpcyBvcHRpb25hbAogICAg\nICAgICAqIChhYnNlbnQgPSBubyB2ci5rbyBkZS10YWcgc3RhZ2UpIGFuZCBt\ndXN0IG5vdCBiZSBmb3JjZWQgbm9uLW51bGwuICovCiAgICAgICAgdmFsIEZp\nZWxkczogTGlzdDxSb3V0ZUZpZWxkU3BlYz4gPSBsaXN0T2YoCiAgICAgICAg\nICAgIFJvdXRlRmllbGRTcGVjKCJ0aW1lcl9jcmVhdGVfbG93IiwgdHJ1ZSks\nCiAgICAgICAgICAgIFJvdXRlRmllbGRTcGVjKCJ0aW1lcl9zaXRlX29mZnNl\ndCIsIHRydWUpLAogICAgICAgICAgICBSb3V0ZUZpZWxkU3BlYygidGltZXJf\nYWxsb2Nfc2l6ZSIsIGZhbHNlKSwKICAgICAgICAgICAgUm91dGVGaWVsZFNw\nZWMoImNyZWRfcmVxX3NpemUiLCBmYWxzZSksCiAgICAgICAgICAgIFJvdXRl\nRmllbGRTcGVjKCJjcmVkX2FsbG9jX3NpemUiLCBmYWxzZSksCiAgICAgICAg\nICAgIFJvdXRlRmllbGRTcGVjKCJ0YXNrX2FsbG9jX3NpemUiLCBmYWxzZSks\nCiAgICAgICAgICAgIFJvdXRlRmllbGRTcGVjKCJjb3B5X3Byb2Nlc3NfbG93\nIiwgdHJ1ZSksCiAgICAgICAgICAgIFJvdXRlRmllbGRTcGVjKCJwYW5pY19v\nbl93YXJuIiwgdHJ1ZSksCiAgICAgICAgICAgIFJvdXRlRmllbGRTcGVjKCJy\nb290X3VzZXIiLCB0cnVlKSwKICAgICAgICAgICAgUm91dGVGaWVsZFNwZWMo\nImluaXRfdXNlcl9ucyIsIHRydWUpLAogICAgICAgICAgICBSb3V0ZUZpZWxk\nU3BlYygiaW5pdF91Y291bnRzIiwgdHJ1ZSksCiAgICAgICAgICAgIFJvdXRl\nRmllbGRTcGVjKCJpbml0X2dyb3VwcyIsIHRydWUpLAogICAgICAgICAgICBS\nb3V0ZUZpZWxkU3BlYygiY3JlZF91aWRfb2ZmIiwgZmFsc2UpLAogICAgICAg\nICAgICBSb3V0ZUZpZWxkU3BlYygiY3JlZF9jYXBzX29mZiIsIGZhbHNlKSwK\nICAgICAgICAgICAgUm91dGVGaWVsZFNwZWMoImNyZWRfc2VjdXJpdHlfb2Zm\nIiwgZmFsc2UpLAogICAgICAgICAgICBSb3V0ZUZpZWxkU3BlYygiY3JlZF91\nc2VyX29mZiIsIGZhbHNlKSwKICAgICAgICAgICAgUm91dGVGaWVsZFNwZWMo\nImNyZWRfdXNlcl9uc19vZmYiLCBmYWxzZSksCiAgICAgICAgICAgIFJvdXRl\nRmllbGRTcGVjKCJjcmVkX3Vjb3VudHNfb2ZmIiwgZmFsc2UpLAogICAgICAg\nICAgICBSb3V0ZUZpZWxkU3BlYygiY3JlZF9ncm91cHNfb2ZmIiwgZmFsc2Up\nLAogICAgICAgICAgICBSb3V0ZUZpZWxkU3BlYygiZmFrZV90c2VjX29mZiIs\nIGZhbHNlKSwKICAgICAgICAgICAgUm91dGVGaWVsZFNwZWMoInNlbGludXhf\nYmxvYl9vZmYiLCB0cnVlKSwKICAgICAgICApCgogICAgICAgIGZ1biBmcm9t\nKHZhbHVlOiAoU3RyaW5nKSAtPiBMb25nPyk6IFBvc2l4VGltZXJDb25maWcg\nPSBQb3NpeFRpbWVyQ29uZmlnKAogICAgICAgICAgICB0aW1lckNyZWF0ZUxv\ndyA9IHZhbHVlKCJyb3V0ZS5wb3NpeF90aW1lcl91YWYudGltZXJfY3JlYXRl\nX2xvdyIpPy50b1VMb25nKCksCiAgICAgICAgICAgIHRpbWVyU2l0ZU9mZnNl\ndCA9IHZhbHVlKCJyb3V0ZS5wb3NpeF90aW1lcl91YWYudGltZXJfc2l0ZV9v\nZmZzZXQiKT8udG9VTG9uZygpLAogICAgICAgICAgICB0aW1lckFsbG9jU2l6\nZSA9IHZhbHVlKCJyb3V0ZS5wb3NpeF90aW1lcl91YWYudGltZXJfYWxsb2Nf\nc2l6ZSIpPy50b1VMb25nKCk/LnRvVUludENoZWNrZWQoKSwKICAgICAgICAg\nICAgY3JlZFJlcVNpemUgPSB2YWx1ZSgicm91dGUucG9zaXhfdGltZXJfdWFm\nLmNyZWRfcmVxX3NpemUiKT8udG9VTG9uZygpPy50b1VJbnRDaGVja2VkKCks\nCiAgICAgICAgICAgIGNyZWRBbGxvY1NpemUgPSB2YWx1ZSgicm91dGUucG9z\naXhfdGltZXJfdWFmLmNyZWRfYWxsb2Nfc2l6ZSIpPy50b1VMb25nKCk/LnRv\nVUludENoZWNrZWQoKSwKICAgICAgICAgICAgdGFza0FsbG9jU2l6ZSA9IHZh\nbHVlKCJyb3V0ZS5wb3NpeF90aW1lcl91YWYudGFza19hbGxvY19zaXplIik/\nLnRvVUxvbmcoKT8udG9VSW50Q2hlY2tlZCgpLAogICAgICAgICAgICBjb3B5\nUHJvY2Vzc0xvdyA9IHZhbHVlKCJyb3V0ZS5wb3NpeF90aW1lcl91YWYuY29w\neV9wcm9jZXNzX2xvdyIpPy50b1VMb25nKCksCiAgICAgICAgICAgIHBhbmlj\nT25XYXJuID0gdmFsdWUoInJvdXRlLnBvc2l4X3RpbWVyX3VhZi5wYW5pY19v\nbl93YXJuIik/LnRvVUxvbmcoKSwKICAgICAgICAgICAgcm9vdFVzZXIgPSB2\nYWx1ZSgicm91dGUucG9zaXhfdGltZXJfdWFmLnJvb3RfdXNlciIpPy50b1VM\nb25nKCksCiAgICAgICAgICAgIGluaXRVc2VyTnMgPSB2YWx1ZSgicm91dGUu\ncG9zaXhfdGltZXJfdWFmLmluaXRfdXNlcl9ucyIpPy50b1VMb25nKCksCiAg\nICAgICAgICAgIGluaXRVY291bnRzID0gdmFsdWUoInJvdXRlLnBvc2l4X3Rp\nbWVyX3VhZi5pbml0X3Vjb3VudHMiKT8udG9VTG9uZygpLAogICAgICAgICAg\nICBpbml0R3JvdXBzID0gdmFsdWUoInJvdXRlLnBvc2l4X3RpbWVyX3VhZi5p\nbml0X2dyb3VwcyIpPy50b1VMb25nKCksCiAgICAgICAgICAgIGNyZWRVaWRP\nZmYgPSB2YWx1ZSgicm91dGUucG9zaXhfdGltZXJfdWFmLmNyZWRfdWlkX29m\nZiIpPy50b1VMb25nKCk/LnRvVUludENoZWNrZWQoKSwKICAgICAgICAgICAg\nY3JlZENhcHNPZmYgPSB2YWx1ZSgicm91dGUucG9zaXhfdGltZXJfdWFmLmNy\nZWRfY2Fwc19vZmYiKT8udG9VTG9uZygpPy50b1VJbnRDaGVja2VkKCksCiAg\nICAgICAgICAgIGNyZWRTZWN1cml0eU9mZiA9IHZhbHVlKCJyb3V0ZS5wb3Np\neF90aW1lcl91YWYuY3JlZF9zZWN1cml0eV9vZmYiKT8udG9VTG9uZygpPy50\nb1VJbnRDaGVja2VkKCksCiAgICAgICAgICAgIGNyZWRVc2VyT2ZmID0gdmFs\ndWUoInJvdXRlLnBvc2l4X3RpbWVyX3VhZi5jcmVkX3VzZXJfb2ZmIik/LnRv\nVUxvbmcoKT8udG9VSW50Q2hlY2tlZCgpLAogICAgICAgICAgICBjcmVkVXNl\nck5zT2ZmID0gdmFsdWUoInJvdXRlLnBvc2l4X3RpbWVyX3VhZi5jcmVkX3Vz\nZXJfbnNfb2ZmIik/LnRvVUxvbmcoKT8udG9VSW50Q2hlY2tlZCgpLAogICAg\nICAgICAgICBjcmVkVWNvdW50c09mZiA9IHZhbHVlKCJyb3V0ZS5wb3NpeF90\naW1lcl91YWYuY3JlZF91Y291bnRzX29mZiIpPy50b1VMb25nKCk/LnRvVUlu\ndENoZWNrZWQoKSwKICAgICAgICAgICAgY3JlZEdyb3Vwc09mZiA9IHZhbHVl\nKCJyb3V0ZS5wb3NpeF90aW1lcl91YWYuY3JlZF9ncm91cHNfb2ZmIik/LnRv\nVUxvbmcoKT8udG9VSW50Q2hlY2tlZCgpLAogICAgICAgICAgICBmYWtlVHNl\nY09mZiA9IHZhbHVlKCJyb3V0ZS5wb3NpeF90aW1lcl91YWYuZmFrZV90c2Vj\nX29mZiIpPy50b1VMb25nKCk/LnRvVUludENoZWNrZWQoKSwKICAgICAgICAg\nICAgc2VsaW51eEJsb2JPZmYgPSB2YWx1ZSgicm91dGUucG9zaXhfdGltZXJf\ndWFmLnNlbGludXhfYmxvYl9vZmYiKT8udG9VTG9uZygpPy50b1VJbnRDaGVj\na2VkKCksCiAgICAgICAgICAgIHN5c0V4aXRUcEZ1bmNzT2ZmID0gdmFsdWUo\nInJvdXRlLnBvc2l4X3RpbWVyX3VhZi5zeXNfZXhpdF90cF9mdW5jc19vZmYi\nKT8udG9VTG9uZygpLAogICAgICAgICkKICAgIH0KfQoKcHJpdmF0ZSBmdW4g\nVUxvbmcudG9VSW50Q2hlY2tlZCgpOiBVSW50IHsKICAgIHJlcXVpcmUodGhp\ncyA8PSBVSW50Lk1BWF9WQUxVRS50b1VMb25nKCkpIHsgIlBPU0lYIHRpbWVy\nIGFsbG9jYXRpb24gc2l6ZSBleGNlZWRzIFVJbnQgcmFuZ2UiIH0KICAgIHJl\ndHVybiB0b1VJbnQoKQp9Cg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/berkedel/ghostlock-app/contents/profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/route/PosixTimerConfig.kt?ref=vivo-iQOO12-I2220","git":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/22d5dfcb61813fa58ca6e309a8ecaf2d9556af04","html":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/profile-core/src/main/kotlin/org/lsposed/lsprivilege/data/route/PosixTimerConfig.kt"}}
+package org.lsposed.lsprivilege.data.route
+
+/** One profile field and its unsigned width. */
+data class RouteFieldSpec(val name: String, val wide: Boolean)
+
+/** Preserves optional native `route.posix_timer_uaf` fields without deriving layout values. */
+data class PosixTimerConfig(
+    val timerCreateLow: ULong? = null,
+    val timerSiteOffset: ULong? = null,
+    val timerAllocSize: UInt? = null,
+    val credReqSize: UInt? = null,
+    val credAllocSize: UInt? = null,
+    val taskAllocSize: UInt? = null,
+    val copyProcessLow: ULong? = null,
+    val panicOnWarn: ULong? = null,
+    val rootUser: ULong? = null,
+    val initUserNs: ULong? = null,
+    val initUcounts: ULong? = null,
+    val initGroups: ULong? = null,
+    val credUidOff: UInt? = null,
+    val credCapsOff: UInt? = null,
+    val credSecurityOff: UInt? = null,
+    val credUserOff: UInt? = null,
+    val credUserNsOff: UInt? = null,
+    val credUcountsOff: UInt? = null,
+    val credGroupsOff: UInt? = null,
+    val fakeTsecOff: UInt? = null,
+    val selinuxBlobOff: UInt? = null,
+    val sysExitTpFuncsOff: ULong? = null,
+) : RouteConfig {
+    override fun entries(): List<Pair<String, ULong>> = buildList {
+        timerCreateLow?.let { add("timer_create_low" to it) }
+        timerSiteOffset?.let { add("timer_site_offset" to it) }
+        timerAllocSize?.let { add("timer_alloc_size" to it.toULong()) }
+        credReqSize?.let { add("cred_req_size" to it.toULong()) }
+        credAllocSize?.let { add("cred_alloc_size" to it.toULong()) }
+        taskAllocSize?.let { add("task_alloc_size" to it.toULong()) }
+        copyProcessLow?.let { add("copy_process_low" to it) }
+        panicOnWarn?.let { add("panic_on_warn" to it) }
+        rootUser?.let { add("root_user" to it) }
+        initUserNs?.let { add("init_user_ns" to it) }
+        initUcounts?.let { add("init_ucounts" to it) }
+        initGroups?.let { add("init_groups" to it) }
+        credUidOff?.let { add("cred_uid_off" to it.toULong()) }
+        credCapsOff?.let { add("cred_caps_off" to it.toULong()) }
+        credSecurityOff?.let { add("cred_security_off" to it.toULong()) }
+        credUserOff?.let { add("cred_user_off" to it.toULong()) }
+        credUserNsOff?.let { add("cred_user_ns_off" to it.toULong()) }
+        credUcountsOff?.let { add("cred_ucounts_off" to it.toULong()) }
+        credGroupsOff?.let { add("cred_groups_off" to it.toULong()) }
+        fakeTsecOff?.let { add("fake_tsec_off" to it.toULong()) }
+        selinuxBlobOff?.let { add("selinux_blob_off" to it.toULong()) }
+        sysExitTpFuncsOff?.let { add("sys_exit_tp_funcs_off" to it) }
+    }
+
+    override fun apply(key: String, value: ULong): RouteConfig = when (key) {
+        "timer_create_low" -> copy(timerCreateLow = value)
+        "timer_site_offset" -> copy(timerSiteOffset = value)
+        "timer_alloc_size" -> copy(timerAllocSize = value.toUIntChecked())
+        "cred_req_size" -> copy(credReqSize = value.toUIntChecked())
+        "cred_alloc_size" -> copy(credAllocSize = value.toUIntChecked())
+        "task_alloc_size" -> copy(taskAllocSize = value.toUIntChecked())
+        "copy_process_low" -> copy(copyProcessLow = value)
+        "panic_on_warn" -> copy(panicOnWarn = value)
+        "root_user" -> copy(rootUser = value)
+        "init_user_ns" -> copy(initUserNs = value)
+        "init_ucounts" -> copy(initUcounts = value)
+        "init_groups" -> copy(initGroups = value)
+        "cred_uid_off" -> copy(credUidOff = value.toUIntChecked())
+        "cred_caps_off" -> copy(credCapsOff = value.toUIntChecked())
+        "cred_security_off" -> copy(credSecurityOff = value.toUIntChecked())
+        "cred_user_off" -> copy(credUserOff = value.toUIntChecked())
+        "cred_user_ns_off" -> copy(credUserNsOff = value.toUIntChecked())
+        "cred_ucounts_off" -> copy(credUcountsOff = value.toUIntChecked())
+        "cred_groups_off" -> copy(credGroupsOff = value.toUIntChecked())
+        "fake_tsec_off" -> copy(fakeTsecOff = value.toUIntChecked())
+        "selinux_blob_off" -> copy(selinuxBlobOff = value.toUIntChecked())
+        "sys_exit_tp_funcs_off" -> copy(sysExitTpFuncsOff = value)
+        else -> this
+    }
+
+    companion object {
+        val EMPTY = PosixTimerConfig()
+
+        /** App validation/editor metadata; keep in sync with [entries].
+         * `sys_exit_tp_funcs_off` is deliberately absent: it is optional
+         * (absent = no vr.ko de-tag stage) and must not be forced non-null. */
+        val Fields: List<RouteFieldSpec> = listOf(
+            RouteFieldSpec("timer_create_low", true),
+            RouteFieldSpec("timer_site_offset", true),
+            RouteFieldSpec("timer_alloc_size", false),
+            RouteFieldSpec("cred_req_size", false),
+            RouteFieldSpec("cred_alloc_size", false),
+            RouteFieldSpec("task_alloc_size", false),
+            RouteFieldSpec("copy_process_low", true),
+            RouteFieldSpec("panic_on_warn", true),
+            RouteFieldSpec("root_user", true),
+            RouteFieldSpec("init_user_ns", true),
+            RouteFieldSpec("init_ucounts", true),
+            RouteFieldSpec("init_groups", true),
+            RouteFieldSpec("cred_uid_off", false),
+            RouteFieldSpec("cred_caps_off", false),
+            RouteFieldSpec("cred_security_off", false),
+            RouteFieldSpec("cred_user_off", false),
+            RouteFieldSpec("cred_user_ns_off", false),
+            RouteFieldSpec("cred_ucounts_off", false),
+            RouteFieldSpec("cred_groups_off", false),
+            RouteFieldSpec("fake_tsec_off", false),
+            RouteFieldSpec("selinux_blob_off", true),
+        )
+
+        fun from(value: (String) -> Long?): PosixTimerConfig = PosixTimerConfig(
+            timerCreateLow = value("route.posix_timer_uaf.timer_create_low")?.toULong(),
+            timerSiteOffset = value("route.posix_timer_uaf.timer_site_offset")?.toULong(),
+            timerAllocSize = value("route.posix_timer_uaf.timer_alloc_size")?.toULong()?.toUIntChecked(),
+            credReqSize = value("route.posix_timer_uaf.cred_req_size")?.toULong()?.toUIntChecked(),
+            credAllocSize = value("route.posix_timer_uaf.cred_alloc_size")?.toULong()?.toUIntChecked(),
+            taskAllocSize = value("route.posix_timer_uaf.task_alloc_size")?.toULong()?.toUIntChecked(),
+            copyProcessLow = value("route.posix_timer_uaf.copy_process_low")?.toULong(),
+            panicOnWarn = value("route.posix_timer_uaf.panic_on_warn")?.toULong(),
+            rootUser = value("route.posix_timer_uaf.root_user")?.toULong(),
+            initUserNs = value("route.posix_timer_uaf.init_user_ns")?.toULong(),
+            initUcounts = value("route.posix_timer_uaf.init_ucounts")?.toULong(),
+            initGroups = value("route.posix_timer_uaf.init_groups")?.toULong(),
+            credUidOff = value("route.posix_timer_uaf.cred_uid_off")?.toULong()?.toUIntChecked(),
+            credCapsOff = value("route.posix_timer_uaf.cred_caps_off")?.toULong()?.toUIntChecked(),
+            credSecurityOff = value("route.posix_timer_uaf.cred_security_off")?.toULong()?.toUIntChecked(),
+            credUserOff = value("route.posix_timer_uaf.cred_user_off")?.toULong()?.toUIntChecked(),
+            credUserNsOff = value("route.posix_timer_uaf.cred_user_ns_off")?.toULong()?.toUIntChecked(),
+            credUcountsOff = value("route.posix_timer_uaf.cred_ucounts_off")?.toULong()?.toUIntChecked(),
+            credGroupsOff = value("route.posix_timer_uaf.cred_groups_off")?.toULong()?.toUIntChecked(),
+            fakeTsecOff = value("route.posix_timer_uaf.fake_tsec_off")?.toULong()?.toUIntChecked(),
+            selinuxBlobOff = value("route.posix_timer_uaf.selinux_blob_off")?.toULong()?.toUIntChecked(),
+            sysExitTpFuncsOff = value("route.posix_timer_uaf.sys_exit_tp_funcs_off")?.toULong(),
+        )
+    }
+}
+
+private fun ULong.toUIntChecked(): UInt {
+    require(this <= UInt.MAX_VALUE.toULong()) { "POSIX timer allocation size exceeds UInt range" }
+    return toUInt()
+}
