@@ -350,11 +350,7 @@ fn run(cli: &Cli) -> Result<i32> {
              (remove_waiter@{remove_waiter:#x} still uses current)"
         ),
         Err(err) => {
-            if !cli.analysis {
-                eprintln!("error: {err}");
-                return Ok(6);
-            }
-            eprintln!("warning: analysis continues: {err}");
+            eprintln!("warning: continuing without the CVE-2026-43499 primitive: {err}");
         }
     }
 
