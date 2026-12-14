@@ -1,1 +1,157 @@
-{"name":"LSPrivilegeModels.kt","path":"app/src/main/kotlin/org/lsposed/lsprivilege/domain/model/LSPrivilegeModels.kt","sha":"7bda90a55cf17c9d7bfd4eadcdb3752a3c7e14e2","size":6072,"url":"https://api.github.com/repos/berkedel/ghostlock-app/contents/app/src/main/kotlin/org/lsposed/lsprivilege/domain/model/LSPrivilegeModels.kt?ref=vivo-iQOO12-I2220","html_url":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/app/src/main/kotlin/org/lsposed/lsprivilege/domain/model/LSPrivilegeModels.kt","git_url":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/7bda90a55cf17c9d7bfd4eadcdb3752a3c7e14e2","download_url":"https://raw.githubusercontent.com/berkedel/ghostlock-app/vivo-iQOO12-I2220/app/src/main/kotlin/org/lsposed/lsprivilege/domain/model/LSPrivilegeModels.kt","type":"file","content":"cGFja2FnZSBvcmcubHNwb3NlZC5sc3ByaXZpbGVnZS5kb21haW4ubW9kZWwK\nCmRhdGEgY2xhc3MgQ3B1UGFpcih2YWwgcHJpbWFyeTogSW50LCB2YWwgY29u\nc3VtZXI6IEludCkgewogICAgb3ZlcnJpZGUgZnVuIHRvU3RyaW5nKCk6IFN0\ncmluZyA9ICIkcHJpbWFyeSwkY29uc3VtZXIiCn0KCmRhdGEgY2xhc3MgS2Vy\nbmVsU25hcHNob3QoCiAgICB2YWwgZGV2aWNlTmFtZTogU3RyaW5nLAogICAg\ndmFsIGtlcm5lbFJlbGVhc2U6IFN0cmluZywKICAgIHZhbCBzb2NOYW1lOiBT\ndHJpbmcgPSAiIiwKICAgIHZhbCBrZXJuZWxTdXBwb3J0ZWQ6IEJvb2xlYW4s\nCiAgICB2YWwgY3B1UGFpcnM6IExpc3Q8Q3B1UGFpcj4sCiAgICB2YWwgY3B1\nUGFpckxhYmVsczogTGlzdDxTdHJpbmc+LAogICAgdmFsIHNlbGVjdGVkQ3B1\nUGFpcjogSW50LAogICAgdmFsIHNhZmVNb2RlRW5hYmxlZDogQm9vbGVhbiwK\nICAgIC8qKiBTa2lwIHRoZSBwcmUtYXR0YWNrIEtlcm5lbFNVIGNoZWNrIGFu\nZCBydW4gdGhlIGV4cGxvaXQgYXMgYSB0ZXN0LiAqLwogICAgdmFsIGZvcmNl\nQXR0YWNrVGVzdDogQm9vbGVhbiA9IGZhbHNlLAogICAgLyoqIFByZWZlciAv\nZGF0YS9sb2NhbC90bXAva3N1ZCBvdmVyIHRoZSBtYW5hZ2VyIGRhZW1vbiBh\ndCBoYW5kb2ZmLiAqLwogICAgdmFsIHByZWZlclRtcEtzdWRFbmFibGVkOiBC\nb29sZWFuID0gZmFsc2UsCiAgICAvKiogUHJvZmlsZS9pbXBvcnRlZCBvZmZz\nZXRzIGZvcmNlIHRoZSBTaGl6dWt1IHBhdGguICovCiAgICB2YWwgcmVjb21t\nZW5kU2hpenVrdTogQm9vbGVhbiwKICAgIC8qKiBVc2VyLXNlbGVjdGVkIFNo\naXp1a3UgcGF0aCBmb3Iga2VybmVscyB0aGF0IGRvIG5vdCByZXF1aXJlIGl0\nLiAqLwogICAgdmFsIHNoaXp1a3VFbmFibGVkOiBCb29sZWFuID0gZmFsc2Us\nCiAgICB2YWwgc2hpenVrdVN0YXR1czogU2hpenVrdVN0YXR1cywKKQoKZW51\nbSBjbGFzcyBTaGl6dWt1U3RhdHVzIHsgTk9UX1JFUVVJUkVELCBOT1RfUlVO\nTklORywgUEVSTUlTU0lPTl9SRVFVSVJFRCwgUkVBRFkgfQoKZW51bSBjbGFz\ncyBMb2dUb25lIHsgRGVmYXVsdCwgRXJyb3IsIFN1Y2Nlc3MsIFdhcm5pbmcs\nIFByb2dyZXNzLCBLb3RsaW4sIFNoaXp1a3UgfQoKZGF0YSBjbGFzcyBMb2dF\nbnRyeSh2YWwgdGV4dDogU3RyaW5nLCB2YWwgdG9uZTogTG9nVG9uZSkKCmRh\ndGEgY2xhc3MgT2Zmc2V0Q2FuZGlkYXRlKHZhbCByZWxlYXNlOiBTdHJpbmcs\nIHZhbCBkb2N1bWVudDogU3RyaW5nKQoKLyoqIE9uZSB2ZXJiYXRpbSB1c2Vy\nLWltcG9ydGVkIGRvY3VtZW50IGluIHRoZSB1c2VyIHByb2ZpbGUgZm9sZGVy\nLiAqLwpkYXRhIGNsYXNzIFVzZXJQcm9maWxlRmlsZSgKICAgIHZhbCBuYW1l\nOiBTdHJpbmcsCiAgICB2YWwgcmVsZWFzZXM6IExpc3Q8U3RyaW5nPiwKICAg\nIHZhbCBpbXBvcnRlZEF0OiBMb25nLAogICAgdmFsIHNpemVCeXRlczogTG9u\nZywKICAgIHZhbCBwYXJzZUVycm9yOiBCb29sZWFuLAogICAgLyoqIDEgPSBs\nZWdhY3kgbGF5b3V0IChsb2FkIG9ubHkpLCAyID0gY3VycmVudCBsYXlvdXQg\nKGVkaXRhYmxlKS4gKi8KICAgIHZhbCB2ZXJzaW9uOiBJbnQgPSAyLAopCgov\nKiogT25lIGVkaXRhYmxlIGFkdmlzb3J5IGV4ZWN1dGlvbiB2YWx1ZSAoUFJP\nRklMRS1TVUdHRVNULTAxIC8gcHJvZmlsZS11aSkuICovCmRhdGEgY2xhc3Mg\nRXhlY3V0aW9uRmllbGRWYWx1ZSgKICAgIHZhbCBwYXRoOiBTdHJpbmcsCiAg\nICB2YWwgdmFsdWU6IExvbmcsCiAgICB2YWwgb3ZlcnJpZGRlbjogQm9vbGVh\nbiwKKQoKLyoqIERlYnVnLW9ubHkgZXhwb3J0IHByZWZlcmVuY2VzIHNob3du\nIGJ5IHRoZSBoaWRkZW4gZGVidWcgc2NyZWVuLiAqLwpkYXRhIGNsYXNzIERl\nYnVnU2V0dGluZ3MoCiAgICB2YWwgZXhwb3J0RW5hYmxlZDogQm9vbGVhbiA9\nIHRydWUsCiAgICB2YWwgZXhwb3J0TG9jYXRpb246IFN0cmluZyA9ICJEb3du\nbG9hZC9sc3ByaXZpbGVnZS1kZWJ1Zy1sb2ciLAogICAgdmFsIGtlcm5lbExv\nZ0VuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAopCgovKiogT25lIG5vZGUgb2Yg\ndGhlIHJlc29sdmVkIHByb2ZpbGUgdHJlZTogYSBKU09OIGdyb3VwIG9yIGEg\nbnVtZXJpYyBsZWFmLiAqLwpkYXRhIGNsYXNzIFByb2ZpbGVGaWVsZE5vZGUo\nCiAgICB2YWwgcGF0aDogU3RyaW5nLAogICAgdmFsIG5hbWU6IFN0cmluZywK\nICAgIHZhbCB2YWx1ZTogTG9uZz8gPSBudWxsLAogICAgLyoqIFRydWUgd2hl\nbiB0aGlzIGZpZWxkIG9yIGFueSBkZXNjZW5kYW50IGhhcyBhbiBleHBsaWNp\ndCBvdmVycmlkZS4gKi8KICAgIHZhbCBvdmVycmlkZGVuOiBCb29sZWFuID0g\nZmFsc2UsCiAgICB2YWwgY2hpbGRyZW46IExpc3Q8UHJvZmlsZUZpZWxkTm9k\nZT4gPSBlbXB0eUxpc3QoKSwKKSB7CiAgICB2YWwgaXNHcm91cDogQm9vbGVh\nbiBnZXQoKSA9IGNoaWxkcmVuLmlzTm90RW1wdHkoKQp9CgovKiogUmVzb2x2\nZWQgZXhlY3V0aW9uIHZpZXcgZm9yIHRoZSBhZHZhbmNlZCBlZGl0b3IgKGNv\nbnRyb2xsZXItb3duZWQpLiAqLwpkYXRhIGNsYXNzIFByb2ZpbGVDb25maWco\nCiAgICB2YWwgcmVsZWFzZTogU3RyaW5nLAogICAgdmFsIGhhc1Byb2ZpbGU6\nIEJvb2xlYW4sCiAgICAvKiogSGllcmFyY2hpY2FsIHZpZXcgb2YgZXZlcnkg\nbnVtZXJpYyBsZWFmLCBvdmVycmlkZSBmbGFncyBpbmNsdWRlZC4gKi8KICAg\nIHZhbCByb290czogTGlzdDxQcm9maWxlRmllbGROb2RlPiA9IGVtcHR5TGlz\ndCgpLAogICAgLyoqIEdlbmVyYWwgKGV4ZWN1dGlvbiB0dW5pbmcpIHN1YnNl\ndCBleHBvc2VkIGJ5IHRoZSBwYXJhbWV0ZXJzIHNjcmVlbi4gKi8KICAgIHZh\nbCBnZW5lcmFsOiBMaXN0PEV4ZWN1dGlvbkZpZWxkVmFsdWU+ID0gZW1wdHlM\naXN0KCksCiAgICAvKiogRXhwbGljaXQgcm91dGUgZnJvbSB0aGUgcHJvZmls\nZTsgbnVsbCBtZWFucyBnZW9tZXRyeSBpbmZlcmVuY2UuICovCiAgICB2YWwg\ncm91dGU6IFN0cmluZz8gPSBudWxsLAogICAgLyoqIERlY2xhcmVkIGZhbGxi\nYWNrIHJvdXRlICgibm9uZSIvIjxyb3V0ZT4iKTsgbnVsbCBtZWFucyB1bnNl\ndC4gKi8KICAgIHZhbCBmYWxsYmFja1RvOiBTdHJpbmc/ID0gbnVsbCwKICAg\nIC8qKiBEb3R0ZWQgcGF0aHMgd2hvc2UgcmVzb2x2ZWQgdmFsdWUgdmlvbGF0\nZXMgdGhlIGdlb21ldHJ5IHJ1bGVzLiAqLwogICAgdmFsIGludmFsaWRQYXRo\nczogU2V0PFN0cmluZz4gPSBlbXB0eVNldCgpLAopIHsKICAgIGNvbXBhbmlv\nbiBvYmplY3QgewogICAgICAgIC8qKiBSb3V0ZXMgYSBwcm9maWxlIG1heSBk\nZWNsYXJlICgiIiBpcyB0aGUgaW5mZXJlbmNlIGZhbGxiYWNrKS4gKi8KICAg\nICAgICB2YWwgUm91dGVzID0gbGlzdE9mKCJ0Y3BfemVyb2NvcHkiLCAic2Vs\nZWN0X3N0YWNrIiwgIm11bHRpY2FzdF93YWl0ZXIiLCAicG9zaXhfdGltZXJf\ndWFmIikKCiAgICAgICAgLyoqCiAgICAgICAgICogUm91dGUtaW5kZXBlbmRl\nbnQgZXhlY3V0aW9uIHR1bmluZyBwYXRocyB0aGUgZ2VuZXJhbCBlZGl0b3Ig\nYWx3YXlzCiAgICAgICAgICogZXhwb3Nlcy4gUm91dGUtc3BlY2lmaWMgdHVu\naW5nIGlzIGFwcGVuZGVkIGR5bmFtaWNhbGx5IGZyb20gdGhlCiAgICAgICAg\nICogcmVzb2x2ZWQgcHJvZmlsZSBmb3IgdGhlIGFjdGl2ZSByb3V0ZSAocGx1\ncyBpdHMgZmFsbGJhY2spLCBzbyBhCiAgICAgICAgICogcHJvZmlsZSBuZXZl\nciBzaG93cyBhbm90aGVyIHJvdXRlJ3Mga25vYnMuCiAgICAgICAgICovCiAg\nICAgICAgdmFsIEdlbmVyYWxQYXRocyA9IGxpc3RPZigKICAgICAgICAgICAg\nImV4ZWN1dGlvbi5zZWxlY3RlZF9jcHVzLm1haW4iLAogICAgICAgICAgICAi\nZXhlY3V0aW9uLnNlbGVjdGVkX2NwdXMuY29uc3VtZXIiLAogICAgICAgICAg\nICAiZXhlY3V0aW9uLmhlYXAucHJlcGFyZV9tYXhfYXR0ZW1wdHMiLAogICAg\nICAgICAgICAiZXhlY3V0aW9uLmhlYXAucHJlcGFyZV90aW1lb3V0X21zIiwK\nICAgICAgICAgICAgImV4ZWN1dGlvbi5oZWFwLmtlcm5lbHNuaXRjaF90aW1l\nb3V0X21zIiwKICAgICAgICAgICAgImV4ZWN1dGlvbi5yYWNlLnJvdXRlX3dh\naXRfbXMiLAogICAgICAgICAgICAiZXhlY3V0aW9uLnJhY2Uucm91dGVfZG9u\nZV90aW1lb3V0X21zIiwKICAgICAgICAgICAgImV4ZWN1dGlvbi5yYWNlLnNl\ndHVwX3NldHRsZV91cyIsCiAgICAgICAgICAgICJleGVjdXRpb24ucmFjZS5z\ndGF0ZV9wb2xsX2ludGVydmFsX3VzIiwKICAgICAgICAgICAgImV4ZWN1dGlv\nbi5zdGFnZXMudzFfYXR0ZW1wdHMiLAogICAgICAgICAgICAiZXhlY3V0aW9u\nLnN0YWdlcy53MV9zZXR0bGVfdXMiLAogICAgICAgICAgICAiZXhlY3V0aW9u\nLnN0YWdlcy53MV9zY3JhdGNoX3JlcGFpcl9hdHRlbXB0cyIsCiAgICAgICAg\nICAgICJleGVjdXRpb24uc3RhZ2VzLncyX2F0dGVtcHRzIiwKICAgICAgICAg\nICAgImV4ZWN1dGlvbi5zdGFnZXMudzJfc2V0dGxlX3VzIiwKICAgICAgICAg\nICAgImV4ZWN1dGlvbi5zdGFnZXMudzNfY2hhaW5fcm91bmRzIiwKICAgICAg\nICAgICAgImV4ZWN1dGlvbi5zdGFnZXMudzNfYXR0ZW1wdHMiLAogICAgICAg\nICAgICAiZXhlY3V0aW9uLnN0YWdlcy53M19zZXR0bGVfdXMiLAogICAgICAg\nICAgICAiZXhlY3V0aW9uLmhhbmRvZmYucHJlX2Rpc3BhdGNoX3NldHRsZV9t\ncyIsCiAgICAgICAgICAgICJleGVjdXRpb24uaGFuZG9mZi5tb2R1bGVfcG9s\nbF9hdHRlbXB0cyIsCiAgICAgICAgICAgICJleGVjdXRpb24uaGFuZG9mZi5t\nb2R1bGVfcG9sbF9pbnRlcnZhbF9tcyIsCiAgICAgICAgICAgICJleGVjdXRp\nb24uaGFuZG9mZi5lbmZvcmNlX3BvbGxfYXR0ZW1wdHMiLAogICAgICAgICAg\nICAiZXhlY3V0aW9uLmhhbmRvZmYuZW5mb3JjZV9wb2xsX2ludGVydmFsX21z\nIiwKICAgICAgICApCiAgICB9Cn0KCmRhdGEgY2xhc3MgS2VybmVsT2Zmc2V0\ncygKICAgIHZhbCByZWxlYXNlOiBTdHJpbmcsCiAgICB2YWwgc2NhbGFyczog\nTWFwPFN0cmluZywgTG9uZz8+LAogICAgdmFsIHN5bWJvbHM6IE1hcDxTdHJp\nbmcsIExvbmc/PiwKICAgIHZhbCBzdHJ1Y3RGaWVsZHM6IE1hcDxTdHJpbmcs\nIExvbmc/PiwKKQoKc2VhbGVkIGludGVyZmFjZSBPZmZzZXRJbXBvcnRSZXN1\nbHQgewogICAgZGF0YSBjbGFzcyBJbXBvcnRlZCh2YWwgcmVsZWFzZXM6IExp\nc3Q8U3RyaW5nPikgOiBPZmZzZXRJbXBvcnRSZXN1bHQKICAgIGRhdGEgY2xh\nc3MgUmVxdWlyZXNPdmVyd3JpdGUodmFsIHJlbGVhc2VzOiBMaXN0PFN0cmlu\nZz4pIDogT2Zmc2V0SW1wb3J0UmVzdWx0CiAgICBkYXRhIG9iamVjdCBBbHJl\nYWR5UHJlc2VudCA6IE9mZnNldEltcG9ydFJlc3VsdAogICAgZGF0YSBjbGFz\ncyBNaXNzaW5nSW5jbHVkZXModmFsIGZpbGVzOiBMaXN0PFN0cmluZz4pIDog\nT2Zmc2V0SW1wb3J0UmVzdWx0CiAgICBkYXRhIGNsYXNzIEZhaWxlZCh2YWwg\ncmVhc29uOiBTdHJpbmcpIDogT2Zmc2V0SW1wb3J0UmVzdWx0Cn0KCnNlYWxl\nZCBpbnRlcmZhY2UgUGFyc2VSZXN1bHQgewogICAgLyoqIEZpZWxkcyBvbmx5\nIGFuIHhibF9jb25maWcvdWVmaSBzaWRlY2FyIGNhbiBzdXBwbHkgKGUuZy4K\nICAgICAqIGBrZXJuZWxfcGh5c19sb2FkYCkgdGhhdCB0aGUgcGFyc2VkIHBy\nb2ZpbGUgaXMgc3RpbGwgbWlzc2luZy4gKi8KICAgIGRhdGEgY2xhc3MgUGFy\nc2VkKAogICAgICAgIHZhbCByZWxlYXNlczogTGlzdDxTdHJpbmc+LAogICAg\nICAgIHZhbCBtaXNzaW5nOiBTZXQ8U3RyaW5nPiA9IGVtcHR5U2V0KCksCiAg\nICAgICAgLyoqIE5hbWUgb2YgdGhlIHN0b3JlZCBkb2N1bWVudCwgc28gdGhl\nIGNhbGxlciBjYW4gYXV0by1sb2FkIGl0LiAqLwogICAgICAgIHZhbCBkb2N1\nbWVudE5hbWU6IFN0cmluZz8gPSBudWxsLAogICAgKSA6IFBhcnNlUmVzdWx0\nCgogICAgZGF0YSBjbGFzcyBSZXF1aXJlc092ZXJ3cml0ZSgKICAgICAgICB2\nYWwgcmVsZWFzZXM6IExpc3Q8U3RyaW5nPiwKICAgICAgICB2YWwgbWlzc2lu\nZzogU2V0PFN0cmluZz4gPSBlbXB0eVNldCgpLAogICAgKSA6IFBhcnNlUmVz\ndWx0CgogICAgZGF0YSBvYmplY3QgQWxyZWFkeVByZXNlbnQgOiBQYXJzZVJl\nc3VsdAoKICAgIGRhdGEgY2xhc3MgRmFpbGVkKHZhbCBjb2RlOiBJbnQsIHZh\nbCByZWFzb246IFN0cmluZz8gPSBudWxsKSA6IFBhcnNlUmVzdWx0Cn0K\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/berkedel/ghostlock-app/contents/app/src/main/kotlin/org/lsposed/lsprivilege/domain/model/LSPrivilegeModels.kt?ref=vivo-iQOO12-I2220","git":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/7bda90a55cf17c9d7bfd4eadcdb3752a3c7e14e2","html":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/app/src/main/kotlin/org/lsposed/lsprivilege/domain/model/LSPrivilegeModels.kt"}}
+package org.lsposed.lsprivilege.domain.model
+
+data class CpuPair(val primary: Int, val consumer: Int) {
+    override fun toString(): String = "$primary,$consumer"
+}
+
+data class KernelSnapshot(
+    val deviceName: String,
+    val kernelRelease: String,
+    val socName: String = "",
+    val kernelSupported: Boolean,
+    val cpuPairs: List<CpuPair>,
+    val cpuPairLabels: List<String>,
+    val selectedCpuPair: Int,
+    val safeModeEnabled: Boolean,
+    /** Skip the pre-attack KernelSU check and run the exploit as a test. */
+    val forceAttackTest: Boolean = false,
+    /** Prefer /data/local/tmp/ksud over the manager daemon at handoff. */
+    val preferTmpKsudEnabled: Boolean = false,
+    /** Profile/imported offsets force the Shizuku path. */
+    val recommendShizuku: Boolean,
+    /** User-selected Shizuku path for kernels that do not require it. */
+    val shizukuEnabled: Boolean = false,
+    val shizukuStatus: ShizukuStatus,
+)
+
+enum class ShizukuStatus { NOT_REQUIRED, NOT_RUNNING, PERMISSION_REQUIRED, READY }
+
+enum class LogTone { Default, Error, Success, Warning, Progress, Kotlin, Shizuku }
+
+data class LogEntry(val text: String, val tone: LogTone)
+
+data class OffsetCandidate(val release: String, val document: String)
+
+/** One verbatim user-imported document in the user profile folder. */
+data class UserProfileFile(
+    val name: String,
+    val releases: List<String>,
+    val importedAt: Long,
+    val sizeBytes: Long,
+    val parseError: Boolean,
+    /** 1 = legacy layout (load only), 2 = current layout (editable). */
+    val version: Int = 2,
+)
+
+/** One editable advisory execution value (PROFILE-SUGGEST-01 / profile-ui). */
+data class ExecutionFieldValue(
+    val path: String,
+    val value: Long,
+    val overridden: Boolean,
+)
+
+/** Debug-only export preferences shown by the hidden debug screen. */
+data class DebugSettings(
+    val exportEnabled: Boolean = true,
+    val exportLocation: String = "Download/lsprivilege-debug-log",
+    val kernelLogEnabled: Boolean = true,
+)
+
+/** One node of the resolved profile tree: a JSON group or a numeric leaf. */
+data class ProfileFieldNode(
+    val path: String,
+    val name: String,
+    val value: Long? = null,
+    /** True when this field or any descendant has an explicit override. */
+    val overridden: Boolean = false,
+    val children: List<ProfileFieldNode> = emptyList(),
+) {
+    val isGroup: Boolean get() = children.isNotEmpty()
+}
+
+/** Resolved execution view for the advanced editor (controller-owned). */
+data class ProfileConfig(
+    val release: String,
+    val hasProfile: Boolean,
+    /** Hierarchical view of every numeric leaf, override flags included. */
+    val roots: List<ProfileFieldNode> = emptyList(),
+    /** General (execution tuning) subset exposed by the parameters screen. */
+    val general: List<ExecutionFieldValue> = emptyList(),
+    /** Explicit route from the profile; null means geometry inference. */
+    val route: String? = null,
+    /** Declared fallback route ("none"/"<route>"); null means unset. */
+    val fallbackTo: String? = null,
+    /** Dotted paths whose resolved value violates the geometry rules. */
+    val invalidPaths: Set<String> = emptySet(),
+) {
+    companion object {
+        /** Routes a profile may declare ("" is the inference fallback). */
+        val Routes = listOf("tcp_zerocopy", "select_stack", "multicast_waiter", "posix_timer_uaf")
+
+        /**
+         * Route-independent execution tuning paths the general editor always
+         * exposes. Route-specific tuning is appended dynamically from the
+         * resolved profile for the active route (plus its fallback), so a
+         * profile never shows another route's knobs.
+         */
+        val GeneralPaths = listOf(
+            "execution.selected_cpus.main",
+            "execution.selected_cpus.consumer",
+            "execution.heap.prepare_max_attempts",
+            "execution.heap.prepare_timeout_ms",
+            "execution.heap.kernelsnitch_timeout_ms",
+            "execution.race.route_wait_ms",
+            "execution.race.route_done_timeout_ms",
+            "execution.race.setup_settle_us",
+            "execution.race.state_poll_interval_us",
+            "execution.stages.w1_attempts",
+            "execution.stages.w1_settle_us",
+            "execution.stages.w1_scratch_repair_attempts",
+            "execution.stages.w2_attempts",
+            "execution.stages.w2_settle_us",
+            "execution.stages.w3_chain_rounds",
+            "execution.stages.w3_attempts",
+            "execution.stages.w3_settle_us",
+            "execution.handoff.pre_dispatch_settle_ms",
+            "execution.handoff.module_poll_attempts",
+            "execution.handoff.module_poll_interval_ms",
+            "execution.handoff.enforce_poll_attempts",
+            "execution.handoff.enforce_poll_interval_ms",
+        )
+    }
+}
+
+data class KernelOffsets(
+    val release: String,
+    val scalars: Map<String, Long?>,
+    val symbols: Map<String, Long?>,
+    val structFields: Map<String, Long?>,
+)
+
+sealed interface OffsetImportResult {
+    data class Imported(val releases: List<String>) : OffsetImportResult
+    data class RequiresOverwrite(val releases: List<String>) : OffsetImportResult
+    data object AlreadyPresent : OffsetImportResult
+    data class MissingIncludes(val files: List<String>) : OffsetImportResult
+    data class Failed(val reason: String) : OffsetImportResult
+}
+
+sealed interface ParseResult {
+    /** Fields only an xbl_config/uefi sidecar can supply (e.g.
+     * `kernel_phys_load`) that the parsed profile is still missing. */
+    data class Parsed(
+        val releases: List<String>,
+        val missing: Set<String> = emptySet(),
+        /** Name of the stored document, so the caller can auto-load it. */
+        val documentName: String? = null,
+    ) : ParseResult
+
+    data class RequiresOverwrite(
+        val releases: List<String>,
+        val missing: Set<String> = emptySet(),
+    ) : ParseResult
+
+    data object AlreadyPresent : ParseResult
+
+    data class Failed(val code: Int, val reason: String? = null) : ParseResult
+}
