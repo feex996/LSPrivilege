@@ -1,1 +1,426 @@
-{"name":"binary.cpp","path":"src/core/profile/binary.cpp","sha":"557c3d725de23ceb5d9d8897ca0899803c213d9b","size":19977,"url":"https://api.github.com/repos/berkedel/ghostlock-app/contents/src/core/profile/binary.cpp?ref=vivo-iQOO12-I2220","html_url":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/src/core/profile/binary.cpp","git_url":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/557c3d725de23ceb5d9d8897ca0899803c213d9b","download_url":"https://raw.githubusercontent.com/berkedel/ghostlock-app/vivo-iQOO12-I2220/src/core/profile/binary.cpp","type":"file","content":"I2luY2x1ZGUgInByb2ZpbGUvYmluYXJ5LmgiCgojaW5jbHVkZSA8Y3N0cmlu\nZz4KI2luY2x1ZGUgPGl0ZXJhdG9yPgojaW5jbHVkZSA8c3RyaW5nX3ZpZXc+\nCiNpbmNsdWRlIDx0eXBlX3RyYWl0cz4KCm5hbWVzcGFjZSBsc3ByaXZpbGVn\nZTo6YmluYXJ5X3Byb2ZpbGUgewogICAgbmFtZXNwYWNlIHsKICAgICAgICAv\nKiBSZWludGVycHJldCBvbmUgdHJhbnNwb3J0IG1lbWJlciBhcyB0aGUgd2ly\nZSdzIHJhdyA2NC1iaXQgcmVjb3JkLgogICAgICAgICAqIFNpZ25lZCBtZW1i\nZXJzIHVzZSB0d28ncyBjb21wbGVtZW50OyB1bnNpZ25lZCB1c2UgdGhlIGV4\nYWN0IGJpdHMuICovCiAgICAgICAgdGVtcGxhdGU8dHlwZW5hbWUgVD4KICAg\nICAgICBjb25zdGV4cHIgdWludDY0X3QgdG9fcmF3KFQgdmFsdWUpIG5vZXhj\nZXB0IHsKICAgICAgICAgICAgaWYgY29uc3RleHByIChzdGQ6OmlzX3NpZ25l\nZF92PFQ+KSB7CiAgICAgICAgICAgICAgICByZXR1cm4gc3RhdGljX2Nhc3Q8\ndWludDY0X3Q+KHN0YXRpY19jYXN0PGludDY0X3Q+KHZhbHVlKSk7CiAgICAg\nICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICByZXR1cm4gc3RhdGlj\nX2Nhc3Q8dWludDY0X3Q+KHZhbHVlKTsKICAgICAgICAgICAgfQogICAgICAg\nIH0KCiAgICAgICAgdGVtcGxhdGU8dHlwZW5hbWUgVD4KICAgICAgICBjb25z\ndGV4cHIgVCBmcm9tX3Jhdyh1aW50NjRfdCByYXcpIG5vZXhjZXB0IHsKICAg\nICAgICAgICAgaWYgY29uc3RleHByIChzdGQ6OmlzX3NpZ25lZF92PFQ+KSB7\nCiAgICAgICAgICAgICAgICByZXR1cm4gc3RhdGljX2Nhc3Q8VD4oc3RhdGlj\nX2Nhc3Q8aW50NjRfdD4ocmF3KSk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAg\nICAgICAgICAgICAgICByZXR1cm4gc3RhdGljX2Nhc3Q8VD4ocmF3KTsKICAg\nICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgLyogT25lIHR5cGVkIHJl\nYWQvd3JpdGUgcGFpciBvdmVyIHRoZSB0cmFuc3BvcnQgc3RydWN0LiBgaGFz\nYCBpcyB0aGUKICAgICAgICAgKiBwcmVzZW5jZSBwcmVkaWNhdGU6IGEgUExB\nSU4gZmllbGQgaXMgYWx3YXlzIHByZXNlbnQsIGFuIE9QVCBmaWVsZCBpcwog\nICAgICAgICAqIHByZXNlbnQgb25seSB3aGVuIGl0cyBzdGQ6Om9wdGlvbmFs\nIGhvbGRzIGEgdmFsdWUuIFRoaXMgbWFrZXMgYQogICAgICAgICAqIHByb3Zp\nZGVkIDAgZGlzdGluY3QgZnJvbSBhbiBvbWl0dGVkIGZpZWxkLiAqLwogICAg\nICAgIHN0cnVjdCBGaWVsZCB7CiAgICAgICAgICAgIHN0ZDo6c3RyaW5nX3Zp\nZXcga2V5OwogICAgICAgICAgICBib29sICgqaGFzKShjb25zdCBwcm9maWxl\nOjprZXJuZWxfb2Zmc2V0cyAmKTsKICAgICAgICAgICAgdWludDY0X3QgKCps\nb2FkKShjb25zdCBwcm9maWxlOjprZXJuZWxfb2Zmc2V0cyAmKTsKICAgICAg\nICAgICAgdm9pZCAoKnN0b3JlKShwcm9maWxlOjprZXJuZWxfb2Zmc2V0cyAm\nLCB1aW50NjRfdCk7CiAgICAgICAgfTsKCiNkZWZpbmUgUExBSU4oa2V5LCBt\nZW1iZXIpICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgIFwKICAgIHsgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgXAogICAgICAgIGtleSwgW10oY29uc3QgcHJvZmlsZTo6a2Vy\nbmVsX29mZnNldHMgJm8pIHsgcmV0dXJuIHRydWU7IH0sICAgICAgICAgICAg\nICBcCiAgICAgICAgICAgICAgICBbXShjb25zdCBwcm9maWxlOjprZXJuZWxf\nb2Zmc2V0cyAmbykgeyByZXR1cm4gdG9fcmF3KG8ubWVtYmVyKTsgfSxcCiAg\nICAgICAgICAgICAgICBbXShwcm9maWxlOjprZXJuZWxfb2Zmc2V0cyAmbywg\ndWludDY0X3QgcikgeyAgICAgICAgICAgICAgICAgICAgXAogICAgICAgICAg\nICAgICAgICAgIG8ubWVtYmVyID0gZnJvbV9yYXc8ZGVjbHR5cGUoby5tZW1i\nZXIpPihyKTsgICAgICAgICAgICAgICAgIFwKICAgICAgICAgICAgICAgIH0g\nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICBcCiAgICB9CiNkZWZpbmUgT1BUKGtleSwgbWVtYmVy\nKSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgIFwKICAgIHsgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgXAogICAgICAgIGtleSwgW10oY29uc3QgcHJvZmlsZTo6a2VybmVs\nX29mZnNldHMgJm8pIHsgcmV0dXJuIG8ubWVtYmVyLmhhc192YWx1ZSgpOyB9\nLFwKICAgICAgICAgICAgICAgIFtdKGNvbnN0IHByb2ZpbGU6Omtlcm5lbF9v\nZmZzZXRzICZvKSB7ICAgICAgICAgICAgICAgICAgICAgICAgICBcCiAgICAg\nICAgICAgICAgICAgICAgcmV0dXJuIG8ubWVtYmVyID8gdG9fcmF3KCpvLm1l\nbWJlcikgOiB1aW50NjRfdHswfTsgICAgICAgICAgXAogICAgICAgICAgICAg\nICAgfSwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgIFwKICAgICAgICAgICAgICAgIFtdKHByb2Zp\nbGU6Omtlcm5lbF9vZmZzZXRzICZvLCB1aW50NjRfdCByKSB7ICAgICAgICAg\nICAgICAgICAgICBcCiAgICAgICAgICAgICAgICAgICAgby5tZW1iZXIgPSBm\ncm9tX3JhdzwgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgXAogICAgICAgICAgICAgICAgICAgICAgICBzdGQ6OnJlbW92ZV9y\nZWZlcmVuY2VfdDxkZWNsdHlwZSgqby5tZW1iZXIpPj4ocik7ICAgICAgICBc\nCiAgICAgICAgICAgICAgICB9ICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgXAogICAgfQoKICAg\nICAgICBjb25zdGV4cHIgRmllbGQga01ldGFbXSA9IHsKICAgICAgICAgICAg\nUExBSU4oImtlcm5lbF9tYWpvciIsIG1ldGEua2VybmVsX21ham9yKSwKICAg\nICAgICAgICAgUExBSU4oInJlY29tbWVuZF9zaGl6dWt1IiwgbWV0YS5yZWNv\nbW1lbmRfc2hpenVrdSksCiAgICAgICAgICAgIFBMQUlOKCJmYWxsYmFja19y\nb3V0ZSIsIG1ldGEuZmFsbGJhY2tfcm91dGUpLAogICAgICAgICAgICBQTEFJ\nTigic2FmZV9tb2RlIiwgbWV0YS5zYWZlX21vZGUpLAogICAgICAgIH07Cgog\nICAgICAgIGNvbnN0ZXhwciBGaWVsZCBrVGFza1tdID0gewogICAgICAgICAg\nICBQTEFJTigicHJpbyIsIHRhc2sucHJpbyksIFBMQUlOKCJub3JtYWxfcHJp\nbyIsIHRhc2subm9ybWFsX3ByaW8pLAogICAgICAgICAgICBQTEFJTigic2No\nZWRfdGFza19ncm91cCIsIHRhc2suc2NoZWRfdGFza19ncm91cCksCiAgICAg\nICAgICAgIFBMQUlOKCJwaV9sb2NrIiwgdGFzay5waV9sb2NrKSwgUExBSU4o\nInBpX3dhaXRlcnMiLCB0YXNrLnBpX3dhaXRlcnMpLAogICAgICAgICAgICBQ\nTEFJTigicGlfdG9wX3Rhc2siLCB0YXNrLnBpX3RvcF90YXNrKSwKICAgICAg\nICAgICAgUExBSU4oInBpX2Jsb2NrZWRfb24iLCB0YXNrLnBpX2Jsb2NrZWRf\nb24pLAogICAgICAgICAgICBQTEFJTigicGlkIiwgdGFzay5waWQpLCBQTEFJ\nTigidGdpZCIsIHRhc2sudGdpZCksCiAgICAgICAgICAgIFBMQUlOKCJhdG9t\naWNfZmxhZ3MiLCB0YXNrLmF0b21pY19mbGFncyksCiAgICAgICAgICAgIFBM\nQUlOKCJyZWFsX2NyZWQiLCB0YXNrLnJlYWxfY3JlZCksIFBMQUlOKCJjcmVk\nIiwgdGFzay5jcmVkKSwKICAgICAgICAgICAgUExBSU4oImNvbW0iLCB0YXNr\nLmNvbW0pLCBQTEFJTigidGFza3MiLCB0YXNrLnRhc2tzKSwKICAgICAgICAg\nICAgUExBSU4oInNlY2NvbXAiLCB0YXNrLnNlY2NvbXApLAogICAgICAgIH07\nCgogICAgICAgIGNvbnN0ZXhwciBGaWVsZCBrQ3JlZFtdID0gewogICAgICAg\nICAgICBQTEFJTigiY29weV9zaXplIiwgY3JlZGVudGlhbC5jb3B5X3NpemUp\nLAogICAgICAgICAgICBQTEFJTigidXNhZ2Vfb2Zmc2V0IiwgY3JlZGVudGlh\nbC51c2FnZV9vZmZzZXQpLAogICAgICAgICAgICBQTEFJTigidXNhZ2VfdmFs\ndWUiLCBjcmVkZW50aWFsLnVzYWdlX3ZhbHVlKSwKICAgICAgICAgICAgUExB\nSU4oImNhcHNfb2Zmc2V0IiwgY3JlZGVudGlhbC5jYXBzX29mZnNldCksCiAg\nICAgICAgICAgIFBMQUlOKCJjYXBzX2NvdW50IiwgY3JlZGVudGlhbC5jYXBz\nX2NvdW50KSwKICAgICAgICAgICAgUExBSU4oImNhcHNfdmFsdWUiLCBjcmVk\nZW50aWFsLmNhcHNfdmFsdWUpLAogICAgICAgICAgICBQTEFJTigicmVmX2Nv\ndW50IiwgY3JlZGVudGlhbC5yZWZfY291bnQpLAogICAgICAgICAgICBQTEFJ\nTigicmVmMF9vZmZzZXQiLCBjcmVkZW50aWFsLnJlZjBfb2Zmc2V0KSwKICAg\nICAgICAgICAgUExBSU4oInJlZjFfb2Zmc2V0IiwgY3JlZGVudGlhbC5yZWYx\nX29mZnNldCksCiAgICAgICAgICAgIFBMQUlOKCJyZWYyX29mZnNldCIsIGNy\nZWRlbnRpYWwucmVmMl9vZmZzZXQpLAogICAgICAgICAgICBQTEFJTigicmVm\nM19vZmZzZXQiLCBjcmVkZW50aWFsLnJlZjNfb2Zmc2V0KSwKICAgICAgICAg\nICAgUExBSU4oInJlZjBfaW1hZ2UiLCBjcmVkZW50aWFsLnJlZjBfaW1hZ2Up\nLAogICAgICAgICAgICBQTEFJTigicmVmMV9pbWFnZSIsIGNyZWRlbnRpYWwu\ncmVmMV9pbWFnZSksCiAgICAgICAgICAgIFBMQUlOKCJyZWYyX2ltYWdlIiwg\nY3JlZGVudGlhbC5yZWYyX2ltYWdlKSwKICAgICAgICAgICAgUExBSU4oInJl\nZjNfaW1hZ2UiLCBjcmVkZW50aWFsLnJlZjNfaW1hZ2UpLAogICAgICAgIH07\nCgogICAgICAgIGNvbnN0ZXhwciBGaWVsZCBrT2Zmc2V0W10gPSB7CiAgICAg\nICAgICAgIFBMQUlOKCJpbml0X3Rhc2siLCBvZmZzZXRzLmluaXRfdGFzayks\nCiAgICAgICAgICAgIFBMQUlOKCJpbml0X2NyZWQiLCBvZmZzZXRzLmluaXRf\nY3JlZCksCiAgICAgICAgICAgIFBMQUlOKCJlbXB0eV96ZXJvX3BhZ2UiLCBv\nZmZzZXRzLmVtcHR5X3plcm9fcGFnZSksCiAgICAgICAgICAgIFBMQUlOKCJy\nb290X3Rhc2tfZ3JvdXAiLCBvZmZzZXRzLnJvb3RfdGFza19ncm91cCksCiAg\nICAgICAgICAgIFBMQUlOKCJzZWxpbnV4X2VuZm9yY2luZyIsIG9mZnNldHMu\nc2VsaW51eF9lbmZvcmNpbmcpLAogICAgICAgICAgICBQTEFJTigic2VsaW51\neF9ibG9iX3NpemVzIiwgb2Zmc2V0cy5zZWxpbnV4X2Jsb2Jfc2l6ZXMpLAog\nICAgICAgICAgICBQTEFJTigic2VjdXJpdHlfaG9va19oZWFkcyIsIG9mZnNl\ndHMuc2VjdXJpdHlfaG9va19oZWFkcyksCiAgICAgICAgICAgIFBMQUlOKCJz\nbGlkZV9uZnVsbmxfbG9nZ2VyIiwgb2Zmc2V0cy5zbGlkZV9uZnVsbmxfbG9n\nZ2VyKSwKICAgICAgICAgICAgUExBSU4oInNsaWRlX2xvZ2dlcnNfMF8xIiwg\nb2Zmc2V0cy5zbGlkZV9sb2dnZXJzXzBfMSksCiAgICAgICAgICAgIFBMQUlO\nKCJzbGlkZV9ib290X2lkIiwgb2Zmc2V0cy5zbGlkZV9ib290X2lkKSwKICAg\nICAgICB9OwoKICAgICAgICBjb25zdGV4cHIgRmllbGQga0tlcm5lbFtdID0g\newogICAgICAgICAgICBPUFQoImtlcm5lbF9waHlzX2xvYWQiLCBtaXNjLmtl\ncm5lbF9waHlzX2xvYWQpLAogICAgICAgICAgICBPUFQoImtlcm5lbF9waHlz\nX29mZnNldCIsIG1pc2Mua2VybmVsX3BoeXNfb2Zmc2V0KSwKICAgICAgICAg\nICAgT1BUKCJjb21wYWN0X3dhaXRlciIsIG1pc2MuY29tcGFjdF93YWl0ZXIp\nLAogICAgICAgICAgICBPUFQoImtlcm5lbHNuaXRjaF9jb2xsaXNpb25zIiwg\nbWlzYy5rZXJuZWxzbml0Y2hfY29sbGlzaW9ucyksCiAgICAgICAgICAgIE9Q\nVCgibW1fc3RydWN0X3N6IiwgbWlzYy5tbV9zdHJ1Y3Rfc3opLAogICAgICAg\nIH07CgogICAgICAgIGNvbnN0ZXhwciBGaWVsZCBrRXhlY0NwdXNbXSA9IHsK\nICAgICAgICAgICAgUExBSU4oIm1haW4iLCBleGVjdXRpb24ucmVjb21tZW5k\nZWRfbWFpbl9jcHUpLAogICAgICAgICAgICBQTEFJTigiY29uc3VtZXIiLCBl\neGVjdXRpb24ucmVjb21tZW5kZWRfY29uc3VtZXJfY3B1KSwKICAgICAgICB9\nOwoKICAgICAgICBjb25zdGV4cHIgRmllbGQga0V4ZWNIZWFwW10gPSB7CiAg\nICAgICAgICAgIFBMQUlOKCJwcmVwYXJlX21heF9hdHRlbXB0cyIsIGV4ZWN1\ndGlvbi5oZWFwX3ByZXBhcmVfbWF4X2F0dGVtcHRzKSwKICAgICAgICAgICAg\nUExBSU4oInByZXBhcmVfdGltZW91dF9tcyIsIGV4ZWN1dGlvbi5oZWFwX3By\nZXBhcmVfdGltZW91dF9tcyksCiAgICAgICAgICAgIFBMQUlOKCJrZXJuZWxz\nbml0Y2hfdGltZW91dF9tcyIsCiAgICAgICAgICAgICAgICAgIGV4ZWN1dGlv\nbi5oZWFwX2tlcm5lbHNuaXRjaF90aW1lb3V0X21zKSwKICAgICAgICB9OwoK\nICAgICAgICBjb25zdGV4cHIgRmllbGQga0V4ZWNSYWNlW10gPSB7CiAgICAg\nICAgICAgIFBMQUlOKCJyb3V0ZV93YWl0X21zIiwgZXhlY3V0aW9uLnJhY2Vf\ncm91dGVfd2FpdF9tcyksCiAgICAgICAgICAgIFBMQUlOKCJyb3V0ZV9kb25l\nX3RpbWVvdXRfbXMiLCBleGVjdXRpb24ucmFjZV9yb3V0ZV9kb25lX3RpbWVv\ndXRfbXMpLAogICAgICAgICAgICBQTEFJTigic2V0dXBfc2V0dGxlX3VzIiwg\nZXhlY3V0aW9uLnJhY2Vfc2V0dXBfc2V0dGxlX3VzKSwKICAgICAgICAgICAg\nUExBSU4oInN0YXRlX3BvbGxfaW50ZXJ2YWxfdXMiLAogICAgICAgICAgICAg\nICAgICBleGVjdXRpb24ucmFjZV9zdGF0ZV9wb2xsX2ludGVydmFsX3VzKSwK\nICAgICAgICB9OwoKICAgICAgICBjb25zdGV4cHIgRmllbGQga0V4ZWNTdGFn\nZXNbXSA9IHsKICAgICAgICAgICAgUExBSU4oIncxX2F0dGVtcHRzIiwgZXhl\nY3V0aW9uLncxX2F0dGVtcHRzKSwKICAgICAgICAgICAgUExBSU4oIncxX3Nl\ndHRsZV91cyIsIGV4ZWN1dGlvbi53MV9zZXR0bGVfdXMpLAogICAgICAgICAg\nICBQTEFJTigidzFfc2NyYXRjaF9yZXBhaXJfYXR0ZW1wdHMiLAogICAgICAg\nICAgICAgICAgICBleGVjdXRpb24udzFfc2NyYXRjaF9yZXBhaXJfYXR0ZW1w\ndHMpLAogICAgICAgICAgICBQTEFJTigidzJfYXR0ZW1wdHMiLCBleGVjdXRp\nb24udzJfYXR0ZW1wdHMpLAogICAgICAgICAgICBQTEFJTigidzJfc2V0dGxl\nX3VzIiwgZXhlY3V0aW9uLncyX3NldHRsZV91cyksCiAgICAgICAgICAgIFBM\nQUlOKCJ3M19jaGFpbl9yb3VuZHMiLCBleGVjdXRpb24udzNfY2hhaW5fcm91\nbmRzKSwKICAgICAgICAgICAgUExBSU4oInczX2F0dGVtcHRzIiwgZXhlY3V0\naW9uLnczX2F0dGVtcHRzKSwKICAgICAgICAgICAgUExBSU4oInczX3NldHRs\nZV91cyIsIGV4ZWN1dGlvbi53M19zZXR0bGVfdXMpLAogICAgICAgIH07Cgog\nICAgICAgIGNvbnN0ZXhwciBGaWVsZCBrRXhlY0hhbmRvZmZbXSA9IHsKICAg\nICAgICAgICAgUExBSU4oInByZV9kaXNwYXRjaF9zZXR0bGVfbXMiLAogICAg\nICAgICAgICAgICAgICBleGVjdXRpb24uaGFuZG9mZl9wcmVfZGlzcGF0Y2hf\nc2V0dGxlX21zKSwKICAgICAgICAgICAgUExBSU4oIm1vZHVsZV9wb2xsX2F0\ndGVtcHRzIiwKICAgICAgICAgICAgICAgICAgZXhlY3V0aW9uLmhhbmRvZmZf\nbW9kdWxlX3BvbGxfYXR0ZW1wdHMpLAogICAgICAgICAgICBQTEFJTigibW9k\ndWxlX3BvbGxfaW50ZXJ2YWxfbXMiLAogICAgICAgICAgICAgICAgICBleGVj\ndXRpb24uaGFuZG9mZl9tb2R1bGVfcG9sbF9pbnRlcnZhbF9tcyksCiAgICAg\nICAgICAgIFBMQUlOKCJlbmZvcmNlX3BvbGxfYXR0ZW1wdHMiLAogICAgICAg\nICAgICAgICAgICBleGVjdXRpb24uaGFuZG9mZl9lbmZvcmNlX3BvbGxfYXR0\nZW1wdHMpLAogICAgICAgICAgICBQTEFJTigiZW5mb3JjZV9wb2xsX2ludGVy\ndmFsX21zIiwKICAgICAgICAgICAgICAgICAgZXhlY3V0aW9uLmhhbmRvZmZf\nZW5mb3JjZV9wb2xsX2ludGVydmFsX21zKSwKICAgICAgICB9OwoKICAgICAg\nICBjb25zdGV4cHIgRmllbGQga0V4ZWNDb25zdW1lcltdID0gewogICAgICAg\nICAgICBQTEFJTigibWF4X2NhbGxzIiwgZXhlY3V0aW9uLnNlbGVjdF9jb25z\ndW1lcl9tYXhfY2FsbHMpLAogICAgICAgICAgICBQTEFJTigiYnVyc3RfY2Fs\nbHMiLCBleGVjdXRpb24uc2VsZWN0X2NvbnN1bWVyX2J1cnN0X2NhbGxzKSwK\nICAgICAgICB9OwoKICAgICAgICBjb25zdGV4cHIgRmllbGQga1JvdXRlVGNw\nW10gPSB7CiAgICAgICAgICAgIFBMQUlOKCJhdHRlbXB0cyIsIGV4ZWN1dGlv\nbi50Y3BfYXR0ZW1wdHMpLAogICAgICAgICAgICBQTEFJTigiYXJtX3NlcXVl\nbmNlIiwgZXhlY3V0aW9uLnRjcF9hcm1fc2VxdWVuY2UpLAogICAgICAgICAg\nICBQTEFJTigicG9zdF9yZWNlaXZlX2hvbGRfaXRlcmF0aW9ucyIsCiAgICAg\nICAgICAgICAgICAgIGV4ZWN1dGlvbi50Y3BfcG9zdF9yZWNlaXZlX2hvbGRf\naXRlcmF0aW9ucyksCiAgICAgICAgfTsKCiAgICAgICAgY29uc3RleHByIEZp\nZWxkIGtSb3V0ZVNlbGVjdFtdID0gewogICAgICAgICAgICBPUFQoIndhaXRl\ncl9zaGlmdCIsIGdlb21ldHJ5LnBzZWxlY3Rfd2FpdGVyX3NoaWZ0KSwKICAg\nICAgICAgICAgT1BUKCJjb21wYWN0X3dhaXRlciIsIG1pc2MuY29tcGFjdF93\nYWl0ZXIpLAogICAgICAgICAgICBQTEFJTigiZW50ZXJfZGVsYXlfdXMiLCBl\neGVjdXRpb24uc2VsZWN0X2VudGVyX2RlbGF5X3VzKSwKICAgICAgICAgICAg\nUExBSU4oInRpbWVvdXRfdXMiLCBleGVjdXRpb24uc2VsZWN0X3RpbWVvdXRf\ndXMpLAogICAgICAgIH07CgogICAgICAgIGNvbnN0ZXhwciBGaWVsZCBrUm91\ndGVNdWx0aWNhc3RbXSA9IHsKICAgICAgICAgICAgT1BUKCJ3YWl0ZXJfb2Zm\nIiwgZ2VvbWV0cnkubWNhc3Rfd2FpdGVyX29mZiksCiAgICAgICAgICAgIE9Q\nVCgiYnVmZmVyX3NpemUiLCBnZW9tZXRyeS5tY2FzdF9idWZmZXJfc2l6ZSks\nCiAgICAgICAgICAgIE9QVCgidGFza19vZmZzZXQiLCBnZW9tZXRyeS5tY2Fz\ndF90YXNrX29mZnNldCksCiAgICAgICAgICAgIE9QVCgibG9ja19vZmZzZXQi\nLCBnZW9tZXRyeS5tY2FzdF9sb2NrX29mZnNldCksCiAgICAgICAgfTsKCiAg\nICAgICAgY29uc3RleHByIEZpZWxkIGtSb3V0ZVBvc2l4VGltZXJbXSA9IHsK\nICAgICAgICAgICAgT1BUKCJ0aW1lcl9jcmVhdGVfbG93IiwgZ2VvbWV0cnku\ncHRpbWVyX2NyZWF0ZV9sb3cpLAogICAgICAgICAgICBPUFQoInRpbWVyX3Np\ndGVfb2Zmc2V0IiwgZ2VvbWV0cnkucHRpbWVyX3RpbWVyX3NpdGVfb2Zmc2V0\nKSwKICAgICAgICAgICAgT1BUKCJ0aW1lcl9hbGxvY19zaXplIiwgZ2VvbWV0\ncnkucHRpbWVyX2FsbG9jX3NpemUpLAogICAgICAgICAgICBPUFQoImNyZWRf\ncmVxX3NpemUiLCBnZW9tZXRyeS5wdGltZXJfY3JlZF9yZXFfc2l6ZSksCiAg\nICAgICAgICAgIE9QVCgiY3JlZF9hbGxvY19zaXplIiwgZ2VvbWV0cnkucHRp\nbWVyX2NyZWRfYWxsb2Nfc2l6ZSksCiAgICAgICAgICAgIE9QVCgidGFza19h\nbGxvY19zaXplIiwgZ2VvbWV0cnkucHRpbWVyX3Rhc2tfYWxsb2Nfc2l6ZSks\nCiAgICAgICAgICAgIE9QVCgiY29weV9wcm9jZXNzX2xvdyIsIGdlb21ldHJ5\nLnB0aW1lcl9jb3B5X3Byb2Nlc3NfbG93KSwKICAgICAgICAgICAgT1BUKCJw\nYW5pY19vbl93YXJuIiwgZ2VvbWV0cnkucHRpbWVyX3BhbmljX29uX3dhcm4p\nLAogICAgICAgICAgICBPUFQoInJvb3RfdXNlciIsIGdlb21ldHJ5LnB0aW1l\ncl9yb290X3VzZXIpLAogICAgICAgICAgICBPUFQoImluaXRfdXNlcl9ucyIs\nIGdlb21ldHJ5LnB0aW1lcl9pbml0X3VzZXJfbnMpLAogICAgICAgICAgICBP\nUFQoImluaXRfdWNvdW50cyIsIGdlb21ldHJ5LnB0aW1lcl9pbml0X3Vjb3Vu\ndHMpLAogICAgICAgICAgICBPUFQoImluaXRfZ3JvdXBzIiwgZ2VvbWV0cnku\ncHRpbWVyX2luaXRfZ3JvdXBzKSwKICAgICAgICAgICAgT1BUKCJjcmVkX3Vp\nZF9vZmYiLCBnZW9tZXRyeS5wdGltZXJfY3JlZF91aWRfb2ZmKSwKICAgICAg\nICAgICAgT1BUKCJjcmVkX2NhcHNfb2ZmIiwgZ2VvbWV0cnkucHRpbWVyX2Ny\nZWRfY2Fwc19vZmYpLAogICAgICAgICAgICBPUFQoImNyZWRfc2VjdXJpdHlf\nb2ZmIiwgZ2VvbWV0cnkucHRpbWVyX2NyZWRfc2VjdXJpdHlfb2ZmKSwKICAg\nICAgICAgICAgT1BUKCJjcmVkX3VzZXJfb2ZmIiwgZ2VvbWV0cnkucHRpbWVy\nX2NyZWRfdXNlcl9vZmYpLAogICAgICAgICAgICBPUFQoImNyZWRfdXNlcl9u\nc19vZmYiLCBnZW9tZXRyeS5wdGltZXJfY3JlZF91c2VyX25zX29mZiksCiAg\nICAgICAgICAgIE9QVCgiY3JlZF91Y291bnRzX29mZiIsIGdlb21ldHJ5LnB0\naW1lcl9jcmVkX3Vjb3VudHNfb2ZmKSwKICAgICAgICAgICAgT1BUKCJjcmVk\nX2dyb3Vwc19vZmYiLCBnZW9tZXRyeS5wdGltZXJfY3JlZF9ncm91cHNfb2Zm\nKSwKICAgICAgICAgICAgT1BUKCJmYWtlX3RzZWNfb2ZmIiwgZ2VvbWV0cnku\ncHRpbWVyX2Zha2VfdHNlY19vZmYpLAogICAgICAgICAgICBPUFQoInNlbGlu\ndXhfYmxvYl9vZmYiLCBnZW9tZXRyeS5wdGltZXJfc2VsaW51eF9ibG9iX29m\nZiksCiAgICAgICAgICAgIE9QVCgic3lzX2V4aXRfdHBfZnVuY3Nfb2ZmIiwg\nZ2VvbWV0cnkucHRpbWVyX3N5c19leGl0X3RwX2Z1bmNzX29mZiksCiAgICAg\nICAgfTsKCiAgICAgICAgc3RydWN0IFNlY3Rpb24gewogICAgICAgICAgICBz\ndGQ6OnN0cmluZ192aWV3IG5hbWU7CiAgICAgICAgICAgIGNvbnN0IEZpZWxk\nICpmaWVsZHM7CiAgICAgICAgICAgIHNpemVfdCBjb3VudDsKICAgICAgICB9\nOwoKICAgICAgICBjb25zdGV4cHIgU2VjdGlvbiBrU2VjdGlvbnNbXSA9IHsK\nICAgICAgICAgICAgeyJtZXRhIiwga01ldGEsIHN0ZDo6c2l6ZShrTWV0YSl9\nLAogICAgICAgICAgICB7InRhc2tfc3RydWN0Iiwga1Rhc2ssIHN0ZDo6c2l6\nZShrVGFzayl9LAogICAgICAgICAgICB7ImNyZWQiLCBrQ3JlZCwgc3RkOjpz\naXplKGtDcmVkKX0sCiAgICAgICAgICAgIHsib2Zmc2V0Iiwga09mZnNldCwg\nc3RkOjpzaXplKGtPZmZzZXQpfSwKICAgICAgICAgICAgeyJrZXJuZWwiLCBr\nS2VybmVsLCBzdGQ6OnNpemUoa0tlcm5lbCl9LAogICAgICAgICAgICB7ImV4\nZWN1dGlvbi5yZWNvbW1lbmRlZF9jcHVzIiwga0V4ZWNDcHVzLCBzdGQ6OnNp\nemUoa0V4ZWNDcHVzKX0sCiAgICAgICAgICAgIHsiZXhlY3V0aW9uLmhlYXAi\nLCBrRXhlY0hlYXAsIHN0ZDo6c2l6ZShrRXhlY0hlYXApfSwKICAgICAgICAg\nICAgeyJleGVjdXRpb24ucmFjZSIsIGtFeGVjUmFjZSwgc3RkOjpzaXplKGtF\neGVjUmFjZSl9LAogICAgICAgICAgICB7ImV4ZWN1dGlvbi5zdGFnZXMiLCBr\nRXhlY1N0YWdlcywgc3RkOjpzaXplKGtFeGVjU3RhZ2VzKX0sCiAgICAgICAg\nICAgIHsiZXhlY3V0aW9uLmhhbmRvZmYiLCBrRXhlY0hhbmRvZmYsIHN0ZDo6\nc2l6ZShrRXhlY0hhbmRvZmYpfSwKICAgICAgICAgICAgeyJleGVjdXRpb24u\nY29uc3VtZXIiLCBrRXhlY0NvbnN1bWVyLCBzdGQ6OnNpemUoa0V4ZWNDb25z\ndW1lcil9LAogICAgICAgICAgICB7InJvdXRlLnRjcF96ZXJvY29weSIsIGtS\nb3V0ZVRjcCwgc3RkOjpzaXplKGtSb3V0ZVRjcCl9LAogICAgICAgICAgICB7\nInJvdXRlLnNlbGVjdF9zdGFjayIsIGtSb3V0ZVNlbGVjdCwgc3RkOjpzaXpl\nKGtSb3V0ZVNlbGVjdCl9LAogICAgICAgICAgICB7InJvdXRlLm11bHRpY2Fz\ndF93YWl0ZXIiLCBrUm91dGVNdWx0aWNhc3QsIHN0ZDo6c2l6ZShrUm91dGVN\ndWx0aWNhc3QpfSwKICAgICAgICAgICAgeyJyb3V0ZS5wb3NpeF90aW1lcl91\nYWYiLCBrUm91dGVQb3NpeFRpbWVyLCBzdGQ6OnNpemUoa1JvdXRlUG9zaXhU\naW1lcil9LAogICAgICAgIH07CiN1bmRlZiBQTEFJTgojdW5kZWYgT1BUCgog\nICAgICAgIGNvbnN0IHNpemVfdCBrSGVhZGVyU2l6ZSA9IDE2OwoKICAgICAg\nICBzdGQ6OnN0cmluZ192aWV3IHJvdXRlX3NlY3Rpb25fbmFtZSh1aW50OF90\nIHJvdXRlKSB7CiAgICAgICAgICAgIHN3aXRjaCAocm91dGUpIHsKICAgICAg\nICAgICAgICAgIGNhc2UgcHJvZmlsZTo6a1JvdXRlVGNwWmVyb2NvcHk6CiAg\nICAgICAgICAgICAgICAgICAgcmV0dXJuICJyb3V0ZS50Y3BfemVyb2NvcHki\nOwogICAgICAgICAgICAgICAgY2FzZSBwcm9maWxlOjprUm91dGVTZWxlY3RT\ndGFjazoKICAgICAgICAgICAgICAgICAgICByZXR1cm4gInJvdXRlLnNlbGVj\ndF9zdGFjayI7CiAgICAgICAgICAgICAgICBjYXNlIHByb2ZpbGU6OmtSb3V0\nZU11bHRpY2FzdFdhaXRlcjoKICAgICAgICAgICAgICAgICAgICByZXR1cm4g\nInJvdXRlLm11bHRpY2FzdF93YWl0ZXIiOwogICAgICAgICAgICAgICAgY2Fz\nZSBwcm9maWxlOjprUm91dGVQb3NpeFRpbWVyVWFmOgogICAgICAgICAgICAg\nICAgICAgIHJldHVybiAicm91dGUucG9zaXhfdGltZXJfdWFmIjsKICAgICAg\nICAgICAgICAgIGRlZmF1bHQ6CiAgICAgICAgICAgICAgICAgICAgcmV0dXJu\nIHt9OwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICB1aW50NjRf\ndCByZWFkX2xlKGNvbnN0IHVpbnQ4X3QgKmJ5dGVzLCBzaXplX3Qgd2lkdGgp\nIHsKICAgICAgICAgICAgdWludDY0X3QgdmFsdWUgPSAwOwogICAgICAgICAg\nICBmb3IgKHNpemVfdCBpID0gMDsgaSA8IHdpZHRoOyBpKyspIHsKICAgICAg\nICAgICAgICAgIHZhbHVlIHw9IHN0YXRpY19jYXN0PHVpbnQ2NF90PihieXRl\nc1tpXSkgPDwgKDggKiBpKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBy\nZXR1cm4gdmFsdWU7CiAgICAgICAgfQoKICAgICAgICB2b2lkIHdyaXRlX2xl\nKHVpbnQ4X3QgKmJ5dGVzLCB1aW50NjRfdCB2YWx1ZSwgc2l6ZV90IHdpZHRo\nKSB7CiAgICAgICAgICAgIGZvciAoc2l6ZV90IGkgPSAwOyBpIDwgd2lkdGg7\nIGkrKykgewogICAgICAgICAgICAgICAgYnl0ZXNbaV0gPSBzdGF0aWNfY2Fz\ndDx1aW50OF90Pih2YWx1ZSA+PiAoOCAqIGkpKTsKICAgICAgICAgICAgfQog\nICAgICAgIH0KCiAgICAgICAgc2l6ZV90IHByZXNlbnRfY291bnQoY29uc3Qg\nU2VjdGlvbiAmc2VjdGlvbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICBjb25zdCBwcm9maWxlOjprZXJuZWxfb2Zmc2V0cyAmaW4pIHsKICAgICAg\nICAgICAgc2l6ZV90IG4gPSAwOwogICAgICAgICAgICBmb3IgKHNpemVfdCBp\nID0gMDsgaSA8IHNlY3Rpb24uY291bnQ7IGkrKykgewogICAgICAgICAgICAg\nICAgaWYgKHNlY3Rpb24uZmllbGRzW2ldLmhhcyhpbikpIG4rKzsKICAgICAg\nICAgICAgfQogICAgICAgICAgICByZXR1cm4gbjsKICAgICAgICB9CgogICAg\nICAgIGludDMyX3QgcGFyc2VfdjIoc3RkOjpzdHJpbmdfdmlldyBkb2N1bWVu\ndCwgcHJvZmlsZTo6a2VybmVsX29mZnNldHMgKm91dCwKICAgICAgICAgICAg\nICAgICAgICAgICAgIGNoYXIgKnJlbGVhc2VfYnVmLCBzaXplX3QgcmVsZWFz\nZV9idWZfY2FwLAogICAgICAgICAgICAgICAgICAgICAgICAgY29tcG9uZW50\nX2lkcyAqaWRzKSB7CiAgICAgICAgICAgIGNvbnN0IGF1dG8gKmJ5dGVzID0g\ncmVpbnRlcnByZXRfY2FzdDxjb25zdCB1aW50OF90ICo+KGRvY3VtZW50LmRh\ndGEoKSk7CiAgICAgICAgICAgIGNvbnN0IGF1dG8gKmVuZCA9IGJ5dGVzICsg\nZG9jdW1lbnQuc2l6ZSgpOwogICAgICAgICAgICBpZiAoZG9jdW1lbnQuc2l6\nZSgpIDwga0hlYWRlclNpemUpIHJldHVybiAtMTsKICAgICAgICAgICAgaWYg\nKHJlYWRfbGUoYnl0ZXMsIDQpICE9IGtNYWdpYykgcmV0dXJuIC0xOwogICAg\nICAgICAgICBpZiAocmVhZF9sZShieXRlcyArIDQsIDIpICE9IGtWZXJzaW9u\nKSByZXR1cm4gLTE7CiAgICAgICAgICAgIGNvbnN0IHVpbnQxNl90IGZyb250\nZW5kID0gc3RhdGljX2Nhc3Q8dWludDE2X3Q+KHJlYWRfbGUoYnl0ZXMgKyA2\nLCAyKSk7CiAgICAgICAgICAgIGNvbnN0IHVpbnQxNl90IGJhY2tlbmQgPSBz\ndGF0aWNfY2FzdDx1aW50MTZfdD4ocmVhZF9sZShieXRlcyArIDgsIDIpKTsK\nICAgICAgICAgICAgY29uc3QgdWludDE2X3QgbWlkZGxld2FyZSA9IHN0YXRp\nY19jYXN0PHVpbnQxNl90PihyZWFkX2xlKGJ5dGVzICsgMTAsIDIpKTsKICAg\nICAgICAgICAgaWYgKCFmcm9udGVuZF9rbm93bihmcm9udGVuZCkgfHwgIWJh\nY2tlbmRfa25vd24oYmFja2VuZCkpIHJldHVybiAtMTsKICAgICAgICAgICAg\naWYgKG1pZGRsZXdhcmUgPiAweGZmKSByZXR1cm4gLTE7CiAgICAgICAgICAg\nIGNvbnN0IHNpemVfdCByZWxlYXNlX2xlbmd0aCA9IHN0YXRpY19jYXN0PHNp\nemVfdD4ocmVhZF9sZShieXRlcyArIDEyLCAyKSk7CiAgICAgICAgICAgIGlm\nIChrSGVhZGVyU2l6ZSArIHJlbGVhc2VfbGVuZ3RoID4gZG9jdW1lbnQuc2l6\nZSgpKSByZXR1cm4gLTE7CiAgICAgICAgICAgIGlmIChyZWxlYXNlX2xlbmd0\naCArIDEgPiByZWxlYXNlX2J1Zl9jYXApIHJldHVybiAtMTsKICAgICAgICAg\nICAgbWVtY3B5KHJlbGVhc2VfYnVmLCBieXRlcyArIGtIZWFkZXJTaXplLCBy\nZWxlYXNlX2xlbmd0aCk7CiAgICAgICAgICAgIHJlbGVhc2VfYnVmW3JlbGVh\nc2VfbGVuZ3RoXSA9ICdcMCc7CgogICAgICAgICAgICAqb3V0ID0gcHJvZmls\nZTo6a2VybmVsX29mZnNldHN7fTsKICAgICAgICAgICAgb3V0LT51bmFtZV9y\nID0gcmVsZWFzZV9idWY7CiAgICAgICAgICAgIG91dC0+cm91dGUgPSBzdGF0\naWNfY2FzdDx1aW50OF90PihtaWRkbGV3YXJlICYgMHhmZik7CiAgICAgICAg\nICAgIC8qIFRoZSByb3V0ZSBpcyBwcm9maWxlLWNvbnRyb2xsZWQ6IGFuIHVu\ncmVzb2x2ZWQgb3IgdW5rbm93biByb3V0ZQogICAgICAgICAgICAgKiBpcyBy\nZWplY3RlZCBpbnN0ZWFkIG9mIGJlaW5nIGluZmVycmVkLiAqLwogICAgICAg\nICAgICBpZiAob3V0LT5yb3V0ZSAhPSBwcm9maWxlOjprUm91dGVUY3BaZXJv\nY29weSAmJgogICAgICAgICAgICAgICAgb3V0LT5yb3V0ZSAhPSBwcm9maWxl\nOjprUm91dGVTZWxlY3RTdGFjayAmJgogICAgICAgICAgICAgICAgb3V0LT5y\nb3V0ZSAhPSBwcm9maWxlOjprUm91dGVNdWx0aWNhc3RXYWl0ZXIgJiYKICAg\nICAgICAgICAgICAgIG91dC0+cm91dGUgIT0gcHJvZmlsZTo6a1JvdXRlUG9z\naXhUaW1lclVhZikgewogICAgICAgICAgICAgICAgcmV0dXJuIC0xOwogICAg\nICAgICAgICB9CgogICAgICAgICAgICBjb25zdCB1aW50OF90ICpwID0gYnl0\nZXMgKyBrSGVhZGVyU2l6ZSArIHJlbGVhc2VfbGVuZ3RoOwogICAgICAgICAg\nICBpZiAocCArIDIgPiBlbmQpIHJldHVybiAtMTsKICAgICAgICAgICAgc2l6\nZV90IHNlY3Rpb25zID0gc3RhdGljX2Nhc3Q8c2l6ZV90PihyZWFkX2xlKHAs\nIDIpKTsKICAgICAgICAgICAgcCArPSAyOwogICAgICAgICAgICBmb3IgKHNp\nemVfdCBzID0gMDsgcyA8IHNlY3Rpb25zOyBzKyspIHsKICAgICAgICAgICAg\nICAgIGlmIChwICsgMSA+IGVuZCkgcmV0dXJuIC0xOwogICAgICAgICAgICAg\nICAgY29uc3Qgc2l6ZV90IG5hbWVfbGVuID0gKnArKzsKICAgICAgICAgICAg\nICAgIGlmIChwICsgbmFtZV9sZW4gKyA0ID4gZW5kKSByZXR1cm4gLTE7CiAg\nICAgICAgICAgICAgICBjb25zdCBzdGQ6OnN0cmluZ192aWV3IG5hbWUocmVp\nbnRlcnByZXRfY2FzdDxjb25zdCBjaGFyICo+KHApLAogICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG5hbWVfbGVuKTsKICAg\nICAgICAgICAgICAgIHAgKz0gbmFtZV9sZW47CiAgICAgICAgICAgICAgICBj\nb25zdCBzaXplX3QgZW50cmllcyA9IHN0YXRpY19jYXN0PHNpemVfdD4ocmVh\nZF9sZShwLCA0KSk7CiAgICAgICAgICAgICAgICBwICs9IDQ7CiAgICAgICAg\nICAgICAgICBjb25zdCBTZWN0aW9uICpzZWN0aW9uID0gbnVsbHB0cjsKICAg\nICAgICAgICAgICAgIC8qIEEgcm91dGUgc2VjdGlvbiBvbmx5IGFwcGxpZXMg\ndG8gdGhlIGRvY3VtZW50J3Mgb3duIHJvdXRlOwogICAgICAgICAgICAgICAg\nICogb3RoZXItcm91dGUgc2VjdGlvbnMgYXJlIGlnbm9yZWQgKG5ldmVyIHNp\nbGVudGx5IG1lcmdlZCkuICovCiAgICAgICAgICAgICAgICBpZiAoIW5hbWUu\nc3RhcnRzX3dpdGgoInJvdXRlLiIpIHx8CiAgICAgICAgICAgICAgICAgICAg\nbmFtZSA9PSByb3V0ZV9zZWN0aW9uX25hbWUob3V0LT5yb3V0ZSkpIHsKICAg\nICAgICAgICAgICAgICAgICBmb3IgKGNvbnN0IFNlY3Rpb24gJmNhbmRpZGF0\nZToga1NlY3Rpb25zKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChj\nYW5kaWRhdGUubmFtZSA9PSBuYW1lKSB7CiAgICAgICAgICAgICAgICAgICAg\nICAgICAgICBzZWN0aW9uID0gJmNhbmRpZGF0ZTsKICAgICAgICAgICAgICAg\nICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgICAgICAgICB9\nCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAg\nICAgICAgICAgICAgZm9yIChzaXplX3QgZSA9IDA7IGUgPCBlbnRyaWVzOyBl\nKyspIHsKICAgICAgICAgICAgICAgICAgICBpZiAocCArIDEgPiBlbmQpIHJl\ndHVybiAtMTsKICAgICAgICAgICAgICAgICAgICBjb25zdCBzaXplX3Qga2V5\nX2xlbiA9ICpwKys7CiAgICAgICAgICAgICAgICAgICAgaWYgKHAgKyBrZXlf\nbGVuICsgOCA+IGVuZCkgcmV0dXJuIC0xOwogICAgICAgICAgICAgICAgICAg\nIGNvbnN0IHN0ZDo6c3RyaW5nX3ZpZXcga2V5KHJlaW50ZXJwcmV0X2Nhc3Q8\nY29uc3QgY2hhciAqPihwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICBrZXlfbGVuKTsKICAgICAgICAgICAgICAg\nICAgICBjb25zdCB1aW50NjRfdCByYXcgPSByZWFkX2xlKHAgKyBrZXlfbGVu\nLCA4KTsKICAgICAgICAgICAgICAgICAgICBwICs9IGtleV9sZW4gKyA4Owog\nICAgICAgICAgICAgICAgICAgIGlmICghc2VjdGlvbikgY29udGludWU7CiAg\nICAgICAgICAgICAgICAgICAgZm9yIChzaXplX3QgaSA9IDA7IGkgPCBzZWN0\naW9uLT5jb3VudDsgaSsrKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlm\nIChzZWN0aW9uLT5maWVsZHNbaV0ua2V5ID09IGtleSkgewogICAgICAgICAg\nICAgICAgICAgICAgICAgICAgc2VjdGlvbi0+ZmllbGRzW2ldLnN0b3JlKCpv\ndXQsIHJhdyk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBicmVhazsK\nICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAg\nIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAg\nICBpZiAoaWRzKSAqaWRzID0ge2Zyb250ZW5kLCBiYWNrZW5kLCBtaWRkbGV3\nYXJlfTsKICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQogICAgfSAv\nLyBuYW1lc3BhY2UKCiAgICBpbnQzMl90IHBhcnNlKHN0ZDo6c3RyaW5nX3Zp\nZXcgZG9jdW1lbnQsIHByb2ZpbGU6Omtlcm5lbF9vZmZzZXRzICpvdXQsCiAg\nICAgICAgICAgICAgICAgIGNoYXIgKnJlbGVhc2VfYnVmLCBzaXplX3QgcmVs\nZWFzZV9idWZfY2FwLCBjb21wb25lbnRfaWRzICppZHMpIHsKICAgICAgICBp\nZiAoIW91dCB8fCAhcmVsZWFzZV9idWYgfHwgZG9jdW1lbnQuc2l6ZSgpIDwg\na0hlYWRlclNpemUpIHJldHVybiAtMTsKICAgICAgICByZXR1cm4gcGFyc2Vf\ndjIoZG9jdW1lbnQsIG91dCwgcmVsZWFzZV9idWYsIHJlbGVhc2VfYnVmX2Nh\ncCwgaWRzKTsKICAgIH0KCiAgICBpbnQzMl90IHNlcmlhbGl6ZShjb25zdCBw\ncm9maWxlOjprZXJuZWxfb2Zmc2V0cyAqaW4sIGNoYXIgKmJ1ZmZlciwKICAg\nICAgICAgICAgICAgICAgICAgIHNpemVfdCBjYXBhY2l0eSkgewogICAgICAg\nIGlmICghaW4gfHwgIWJ1ZmZlciB8fCAhaW4tPnVuYW1lX3IpIHJldHVybiAt\nMTsKICAgICAgICBpZiAoaW4tPnJvdXRlID09IHByb2ZpbGU6OmtSb3V0ZUF1\ndG8pIHJldHVybiAtMTsKICAgICAgICBjb25zdCBzaXplX3QgcmVsZWFzZV9s\nZW5ndGggPSBzdHJsZW4oaW4tPnVuYW1lX3IpOwogICAgICAgIGlmIChyZWxl\nYXNlX2xlbmd0aCA+IDB4ZmZmZikgcmV0dXJuIC0xOwoKICAgICAgICAvKiBT\nZWN0aW9ucyB3aXRoIGF0IGxlYXN0IG9uZSBwcmVzZW50IGZpZWxkLCBhbmQg\ndGhlaXIgYnl0ZSBjb3N0LiAqLwogICAgICAgIGNvbnN0IFNlY3Rpb24gKmVt\naXR0ZWRbc3RkOjpzaXplKGtTZWN0aW9ucyldOwogICAgICAgIHNpemVfdCBl\nbWl0dGVkX2NvdW50ID0gMDsKICAgICAgICBzaXplX3QgdG90YWwgPSBrSGVh\nZGVyU2l6ZSArIHJlbGVhc2VfbGVuZ3RoICsgMjsKICAgICAgICBmb3IgKGNv\nbnN0IFNlY3Rpb24gJnNlY3Rpb246IGtTZWN0aW9ucykgewogICAgICAgICAg\nICAvKiBPbmx5IHRoZSBhY3RpdmUgcm91dGUncyBzZWN0aW9uIGlzIHdyaXR0\nZW4uICovCiAgICAgICAgICAgIGlmIChzZWN0aW9uLm5hbWUuc3RhcnRzX3dp\ndGgoInJvdXRlLiIpICYmCiAgICAgICAgICAgICAgICBzZWN0aW9uLm5hbWUg\nIT0gcm91dGVfc2VjdGlvbl9uYW1lKGluLT5yb3V0ZSkpIHsKICAgICAgICAg\nICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGNv\nbnN0IHNpemVfdCBuID0gcHJlc2VudF9jb3VudChzZWN0aW9uLCAqaW4pOwog\nICAgICAgICAgICBpZiAobiA9PSAwKSBjb250aW51ZTsKICAgICAgICAgICAg\nZW1pdHRlZFtlbWl0dGVkX2NvdW50KytdID0gJnNlY3Rpb247CiAgICAgICAg\nICAgIHRvdGFsICs9IDEgKyBzZWN0aW9uLm5hbWUuc2l6ZSgpICsgNDsKICAg\nICAgICAgICAgZm9yIChzaXplX3QgaSA9IDA7IGkgPCBzZWN0aW9uLmNvdW50\nOyBpKyspIHsKICAgICAgICAgICAgICAgIGlmICghc2VjdGlvbi5maWVsZHNb\naV0uaGFzKCppbikpIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgdG90YWwg\nKz0gMSArIHNlY3Rpb24uZmllbGRzW2ldLmtleS5zaXplKCkgKyA4OwogICAg\nICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmICh0b3RhbCA+IGNhcGFj\naXR5KSByZXR1cm4gLTE7CgogICAgICAgIGF1dG8gKmJ5dGVzID0gcmVpbnRl\ncnByZXRfY2FzdDx1aW50OF90ICo+KGJ1ZmZlcik7CiAgICAgICAgbWVtc2V0\nKGJ5dGVzLCAwLCBrSGVhZGVyU2l6ZSk7CiAgICAgICAgd3JpdGVfbGUoYnl0\nZXMsIGtNYWdpYywgNCk7CiAgICAgICAgd3JpdGVfbGUoYnl0ZXMgKyA0LCBr\nVmVyc2lvbiwgMik7CiAgICAgICAgd3JpdGVfbGUoYnl0ZXMgKyA2LCBrRnJv\nbnRlbmRSb290Q2hpbGQsIDIpOwogICAgICAgIHdyaXRlX2xlKGJ5dGVzICsg\nOCwga0JhY2tlbmRDdmUyMDI2NDM0OTksIDIpOwogICAgICAgIHdyaXRlX2xl\nKGJ5dGVzICsgMTAsIGluLT5yb3V0ZSwgMik7CiAgICAgICAgd3JpdGVfbGUo\nYnl0ZXMgKyAxMiwgcmVsZWFzZV9sZW5ndGgsIDIpOwogICAgICAgIG1lbWNw\neShieXRlcyArIGtIZWFkZXJTaXplLCBpbi0+dW5hbWVfciwgcmVsZWFzZV9s\nZW5ndGgpOwoKICAgICAgICB1aW50OF90ICpwID0gYnl0ZXMgKyBrSGVhZGVy\nU2l6ZSArIHJlbGVhc2VfbGVuZ3RoOwogICAgICAgIHdyaXRlX2xlKHAsIGVt\naXR0ZWRfY291bnQsIDIpOwogICAgICAgIHAgKz0gMjsKICAgICAgICBmb3Ig\nKHNpemVfdCBzID0gMDsgcyA8IGVtaXR0ZWRfY291bnQ7IHMrKykgewogICAg\nICAgICAgICBjb25zdCBTZWN0aW9uICZzZWN0aW9uID0gKmVtaXR0ZWRbc107\nCiAgICAgICAgICAgICpwKysgPSBzdGF0aWNfY2FzdDx1aW50OF90PihzZWN0\naW9uLm5hbWUuc2l6ZSgpKTsKICAgICAgICAgICAgbWVtY3B5KHAsIHNlY3Rp\nb24ubmFtZS5kYXRhKCksIHNlY3Rpb24ubmFtZS5zaXplKCkpOwogICAgICAg\nICAgICBwICs9IHNlY3Rpb24ubmFtZS5zaXplKCk7CiAgICAgICAgICAgIHdy\naXRlX2xlKHAsIHByZXNlbnRfY291bnQoc2VjdGlvbiwgKmluKSwgNCk7CiAg\nICAgICAgICAgIHAgKz0gNDsKICAgICAgICAgICAgZm9yIChzaXplX3QgaSA9\nIDA7IGkgPCBzZWN0aW9uLmNvdW50OyBpKyspIHsKICAgICAgICAgICAgICAg\nIGNvbnN0IEZpZWxkICZmaWVsZCA9IHNlY3Rpb24uZmllbGRzW2ldOwogICAg\nICAgICAgICAgICAgaWYgKCFmaWVsZC5oYXMoKmluKSkgY29udGludWU7CiAg\nICAgICAgICAgICAgICAqcCsrID0gc3RhdGljX2Nhc3Q8dWludDhfdD4oZmll\nbGQua2V5LnNpemUoKSk7CiAgICAgICAgICAgICAgICBtZW1jcHkocCwgZmll\nbGQua2V5LmRhdGEoKSwgZmllbGQua2V5LnNpemUoKSk7CiAgICAgICAgICAg\nICAgICBwICs9IGZpZWxkLmtleS5zaXplKCk7CiAgICAgICAgICAgICAgICB3\ncml0ZV9sZShwLCBmaWVsZC5sb2FkKCppbiksIDgpOwogICAgICAgICAgICAg\nICAgcCArPSA4OwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJl\ndHVybiBzdGF0aWNfY2FzdDxpbnQzMl90PihwIC0gYnl0ZXMpOwogICAgfQp9\nIC8vIG5hbWVzcGFjZSBsc3ByaXZpbGVnZTo6YmluYXJ5X3Byb2ZpbGUK\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/berkedel/ghostlock-app/contents/src/core/profile/binary.cpp?ref=vivo-iQOO12-I2220","git":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/557c3d725de23ceb5d9d8897ca0899803c213d9b","html":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/src/core/profile/binary.cpp"}}
+#include "profile/binary.h"
+
+#include <cstring>
+#include <iterator>
+#include <string_view>
+#include <type_traits>
+
+namespace lsprivilege::binary_profile {
+    namespace {
+        /* Reinterpret one transport member as the wire's raw 64-bit record.
+         * Signed members use two's complement; unsigned use the exact bits. */
+        template<typename T>
+        constexpr uint64_t to_raw(T value) noexcept {
+            if constexpr (std::is_signed_v<T>) {
+                return static_cast<uint64_t>(static_cast<int64_t>(value));
+            } else {
+                return static_cast<uint64_t>(value);
+            }
+        }
+
+        template<typename T>
+        constexpr T from_raw(uint64_t raw) noexcept {
+            if constexpr (std::is_signed_v<T>) {
+                return static_cast<T>(static_cast<int64_t>(raw));
+            } else {
+                return static_cast<T>(raw);
+            }
+        }
+
+        /* One typed read/write pair over the transport struct. `has` is the
+         * presence predicate: a PLAIN field is always present, an OPT field is
+         * present only when its std::optional holds a value. This makes a
+         * provided 0 distinct from an omitted field. */
+        struct Field {
+            std::string_view key;
+            bool (*has)(const profile::kernel_offsets &);
+            uint64_t (*load)(const profile::kernel_offsets &);
+            void (*store)(profile::kernel_offsets &, uint64_t);
+        };
+
+#define PLAIN(key, member)                                                       \
+    {                                                                            \
+        key, [](const profile::kernel_offsets &o) { return true; },              \
+                [](const profile::kernel_offsets &o) { return to_raw(o.member); },\
+                [](profile::kernel_offsets &o, uint64_t r) {                    \
+                    o.member = from_raw<decltype(o.member)>(r);                 \
+                }                                                            \
+    }
+#define OPT(key, member)                                                         \
+    {                                                                            \
+        key, [](const profile::kernel_offsets &o) { return o.member.has_value(); },\
+                [](const profile::kernel_offsets &o) {                          \
+                    return o.member ? to_raw(*o.member) : uint64_t{0};          \
+                },                                                           \
+                [](profile::kernel_offsets &o, uint64_t r) {                    \
+                    o.member = from_raw<                                           \
+                        std::remove_reference_t<decltype(*o.member)>>(r);        \
+                }                                                            \
+    }
+
+        constexpr Field kMeta[] = {
+            PLAIN("kernel_major", meta.kernel_major),
+            PLAIN("recommend_shizuku", meta.recommend_shizuku),
+            PLAIN("fallback_route", meta.fallback_route),
+            PLAIN("safe_mode", meta.safe_mode),
+        };
+
+        constexpr Field kTask[] = {
+            PLAIN("prio", task.prio), PLAIN("normal_prio", task.normal_prio),
+            PLAIN("sched_task_group", task.sched_task_group),
+            PLAIN("pi_lock", task.pi_lock), PLAIN("pi_waiters", task.pi_waiters),
+            PLAIN("pi_top_task", task.pi_top_task),
+            PLAIN("pi_blocked_on", task.pi_blocked_on),
+            PLAIN("pid", task.pid), PLAIN("tgid", task.tgid),
+            PLAIN("atomic_flags", task.atomic_flags),
+            PLAIN("real_cred", task.real_cred), PLAIN("cred", task.cred),
+            PLAIN("comm", task.comm), PLAIN("tasks", task.tasks),
+            PLAIN("seccomp", task.seccomp),
+        };
+
+        constexpr Field kCred[] = {
+            PLAIN("copy_size", credential.copy_size),
+            PLAIN("usage_offset", credential.usage_offset),
+            PLAIN("usage_value", credential.usage_value),
+            PLAIN("caps_offset", credential.caps_offset),
+            PLAIN("caps_count", credential.caps_count),
+            PLAIN("caps_value", credential.caps_value),
+            PLAIN("ref_count", credential.ref_count),
+            PLAIN("ref0_offset", credential.ref0_offset),
+            PLAIN("ref1_offset", credential.ref1_offset),
+            PLAIN("ref2_offset", credential.ref2_offset),
+            PLAIN("ref3_offset", credential.ref3_offset),
+            PLAIN("ref0_image", credential.ref0_image),
+            PLAIN("ref1_image", credential.ref1_image),
+            PLAIN("ref2_image", credential.ref2_image),
+            PLAIN("ref3_image", credential.ref3_image),
+        };
+
+        constexpr Field kOffset[] = {
+            PLAIN("init_task", offsets.init_task),
+            PLAIN("init_cred", offsets.init_cred),
+            PLAIN("empty_zero_page", offsets.empty_zero_page),
+            PLAIN("root_task_group", offsets.root_task_group),
+            PLAIN("selinux_enforcing", offsets.selinux_enforcing),
+            PLAIN("selinux_blob_sizes", offsets.selinux_blob_sizes),
+            PLAIN("security_hook_heads", offsets.security_hook_heads),
+            PLAIN("slide_nfulnl_logger", offsets.slide_nfulnl_logger),
+            PLAIN("slide_loggers_0_1", offsets.slide_loggers_0_1),
+            PLAIN("slide_boot_id", offsets.slide_boot_id),
+        };
+
+        constexpr Field kKernel[] = {
+            OPT("kernel_phys_load", misc.kernel_phys_load),
+            OPT("kernel_phys_offset", misc.kernel_phys_offset),
+            OPT("compact_waiter", misc.compact_waiter),
+            OPT("kernelsnitch_collisions", misc.kernelsnitch_collisions),
+            OPT("mm_struct_sz", misc.mm_struct_sz),
+        };
+
+        constexpr Field kExecCpus[] = {
+            PLAIN("main", execution.recommended_main_cpu),
+            PLAIN("consumer", execution.recommended_consumer_cpu),
+        };
+
+        constexpr Field kExecHeap[] = {
+            PLAIN("prepare_max_attempts", execution.heap_prepare_max_attempts),
+            PLAIN("prepare_timeout_ms", execution.heap_prepare_timeout_ms),
+            PLAIN("kernelsnitch_timeout_ms",
+                  execution.heap_kernelsnitch_timeout_ms),
+        };
+
+        constexpr Field kExecRace[] = {
+            PLAIN("route_wait_ms", execution.race_route_wait_ms),
+            PLAIN("route_done_timeout_ms", execution.race_route_done_timeout_ms),
+            PLAIN("setup_settle_us", execution.race_setup_settle_us),
+            PLAIN("state_poll_interval_us",
+                  execution.race_state_poll_interval_us),
+        };
+
+        constexpr Field kExecStages[] = {
+            PLAIN("w1_attempts", execution.w1_attempts),
+            PLAIN("w1_settle_us", execution.w1_settle_us),
+            PLAIN("w1_scratch_repair_attempts",
+                  execution.w1_scratch_repair_attempts),
+            PLAIN("w2_attempts", execution.w2_attempts),
+            PLAIN("w2_settle_us", execution.w2_settle_us),
+            PLAIN("w3_chain_rounds", execution.w3_chain_rounds),
+            PLAIN("w3_attempts", execution.w3_attempts),
+            PLAIN("w3_settle_us", execution.w3_settle_us),
+        };
+
+        constexpr Field kExecHandoff[] = {
+            PLAIN("pre_dispatch_settle_ms",
+                  execution.handoff_pre_dispatch_settle_ms),
+            PLAIN("module_poll_attempts",
+                  execution.handoff_module_poll_attempts),
+            PLAIN("module_poll_interval_ms",
+                  execution.handoff_module_poll_interval_ms),
+            PLAIN("enforce_poll_attempts",
+                  execution.handoff_enforce_poll_attempts),
+            PLAIN("enforce_poll_interval_ms",
+                  execution.handoff_enforce_poll_interval_ms),
+        };
+
+        constexpr Field kExecConsumer[] = {
+            PLAIN("max_calls", execution.select_consumer_max_calls),
+            PLAIN("burst_calls", execution.select_consumer_burst_calls),
+        };
+
+        constexpr Field kRouteTcp[] = {
+            PLAIN("attempts", execution.tcp_attempts),
+            PLAIN("arm_sequence", execution.tcp_arm_sequence),
+            PLAIN("post_receive_hold_iterations",
+                  execution.tcp_post_receive_hold_iterations),
+        };
+
+        constexpr Field kRouteSelect[] = {
+            OPT("waiter_shift", geometry.pselect_waiter_shift),
+            OPT("compact_waiter", misc.compact_waiter),
+            PLAIN("enter_delay_us", execution.select_enter_delay_us),
+            PLAIN("timeout_us", execution.select_timeout_us),
+        };
+
+        constexpr Field kRouteMulticast[] = {
+            OPT("waiter_off", geometry.mcast_waiter_off),
+            OPT("buffer_size", geometry.mcast_buffer_size),
+            OPT("task_offset", geometry.mcast_task_offset),
+            OPT("lock_offset", geometry.mcast_lock_offset),
+        };
+
+        constexpr Field kRoutePosixTimer[] = {
+            OPT("timer_create_low", geometry.ptimer_create_low),
+            OPT("timer_site_offset", geometry.ptimer_timer_site_offset),
+            OPT("timer_alloc_size", geometry.ptimer_alloc_size),
+            OPT("cred_req_size", geometry.ptimer_cred_req_size),
+            OPT("cred_alloc_size", geometry.ptimer_cred_alloc_size),
+            OPT("task_alloc_size", geometry.ptimer_task_alloc_size),
+            OPT("copy_process_low", geometry.ptimer_copy_process_low),
+            OPT("panic_on_warn", geometry.ptimer_panic_on_warn),
+            OPT("root_user", geometry.ptimer_root_user),
+            OPT("init_user_ns", geometry.ptimer_init_user_ns),
+            OPT("init_ucounts", geometry.ptimer_init_ucounts),
+            OPT("init_groups", geometry.ptimer_init_groups),
+            OPT("cred_uid_off", geometry.ptimer_cred_uid_off),
+            OPT("cred_caps_off", geometry.ptimer_cred_caps_off),
+            OPT("cred_security_off", geometry.ptimer_cred_security_off),
+            OPT("cred_user_off", geometry.ptimer_cred_user_off),
+            OPT("cred_user_ns_off", geometry.ptimer_cred_user_ns_off),
+            OPT("cred_ucounts_off", geometry.ptimer_cred_ucounts_off),
+            OPT("cred_groups_off", geometry.ptimer_cred_groups_off),
+            OPT("fake_tsec_off", geometry.ptimer_fake_tsec_off),
+            OPT("selinux_blob_off", geometry.ptimer_selinux_blob_off),
+            OPT("sys_exit_tp_funcs_off", geometry.ptimer_sys_exit_tp_funcs_off),
+        };
+
+        struct Section {
+            std::string_view name;
+            const Field *fields;
+            size_t count;
+        };
+
+        constexpr Section kSections[] = {
+            {"meta", kMeta, std::size(kMeta)},
+            {"task_struct", kTask, std::size(kTask)},
+            {"cred", kCred, std::size(kCred)},
+            {"offset", kOffset, std::size(kOffset)},
+            {"kernel", kKernel, std::size(kKernel)},
+            {"execution.recommended_cpus", kExecCpus, std::size(kExecCpus)},
+            {"execution.heap", kExecHeap, std::size(kExecHeap)},
+            {"execution.race", kExecRace, std::size(kExecRace)},
+            {"execution.stages", kExecStages, std::size(kExecStages)},
+            {"execution.handoff", kExecHandoff, std::size(kExecHandoff)},
+            {"execution.consumer", kExecConsumer, std::size(kExecConsumer)},
+            {"route.tcp_zerocopy", kRouteTcp, std::size(kRouteTcp)},
+            {"route.select_stack", kRouteSelect, std::size(kRouteSelect)},
+            {"route.multicast_waiter", kRouteMulticast, std::size(kRouteMulticast)},
+            {"route.posix_timer_uaf", kRoutePosixTimer, std::size(kRoutePosixTimer)},
+        };
+#undef PLAIN
+#undef OPT
+
+        const size_t kHeaderSize = 16;
+
+        std::string_view route_section_name(uint8_t route) {
+            switch (route) {
+                case profile::kRouteTcpZerocopy:
+                    return "route.tcp_zerocopy";
+                case profile::kRouteSelectStack:
+                    return "route.select_stack";
+                case profile::kRouteMulticastWaiter:
+                    return "route.multicast_waiter";
+                case profile::kRoutePosixTimerUaf:
+                    return "route.posix_timer_uaf";
+                default:
+                    return {};
+            }
+        }
+
+        uint64_t read_le(const uint8_t *bytes, size_t width) {
+            uint64_t value = 0;
+            for (size_t i = 0; i < width; i++) {
+                value |= static_cast<uint64_t>(bytes[i]) << (8 * i);
+            }
+            return value;
+        }
+
+        void write_le(uint8_t *bytes, uint64_t value, size_t width) {
+            for (size_t i = 0; i < width; i++) {
+                bytes[i] = static_cast<uint8_t>(value >> (8 * i));
+            }
+        }
+
+        size_t present_count(const Section &section,
+                             const profile::kernel_offsets &in) {
+            size_t n = 0;
+            for (size_t i = 0; i < section.count; i++) {
+                if (section.fields[i].has(in)) n++;
+            }
+            return n;
+        }
+
+        int32_t parse_v2(std::string_view document, profile::kernel_offsets *out,
+                         char *release_buf, size_t release_buf_cap,
+                         component_ids *ids) {
+            const auto *bytes = reinterpret_cast<const uint8_t *>(document.data());
+            const auto *end = bytes + document.size();
+            if (document.size() < kHeaderSize) return -1;
+            if (read_le(bytes, 4) != kMagic) return -1;
+            if (read_le(bytes + 4, 2) != kVersion) return -1;
+            const uint16_t frontend = static_cast<uint16_t>(read_le(bytes + 6, 2));
+            const uint16_t backend = static_cast<uint16_t>(read_le(bytes + 8, 2));
+            const uint16_t middleware = static_cast<uint16_t>(read_le(bytes + 10, 2));
+            if (!frontend_known(frontend) || !backend_known(backend)) return -1;
+            if (middleware > 0xff) return -1;
+            const size_t release_length = static_cast<size_t>(read_le(bytes + 12, 2));
+            if (kHeaderSize + release_length > document.size()) return -1;
+            if (release_length + 1 > release_buf_cap) return -1;
+            memcpy(release_buf, bytes + kHeaderSize, release_length);
+            release_buf[release_length] = '\0';
+
+            *out = profile::kernel_offsets{};
+            out->uname_r = release_buf;
+            out->route = static_cast<uint8_t>(middleware & 0xff);
+            /* The route is profile-controlled: an unresolved or unknown route
+             * is rejected instead of being inferred. */
+            if (out->route != profile::kRouteTcpZerocopy &&
+                out->route != profile::kRouteSelectStack &&
+                out->route != profile::kRouteMulticastWaiter &&
+                out->route != profile::kRoutePosixTimerUaf) {
+                return -1;
+            }
+
+            const uint8_t *p = bytes + kHeaderSize + release_length;
+            if (p + 2 > end) return -1;
+            size_t sections = static_cast<size_t>(read_le(p, 2));
+            p += 2;
+            for (size_t s = 0; s < sections; s++) {
+                if (p + 1 > end) return -1;
+                const size_t name_len = *p++;
+                if (p + name_len + 4 > end) return -1;
+                const std::string_view name(reinterpret_cast<const char *>(p),
+                                            name_len);
+                p += name_len;
+                const size_t entries = static_cast<size_t>(read_le(p, 4));
+                p += 4;
+                const Section *section = nullptr;
+                /* A route section only applies to the document's own route;
+                 * other-route sections are ignored (never silently merged). */
+                if (!name.starts_with("route.") ||
+                    name == route_section_name(out->route)) {
+                    for (const Section &candidate: kSections) {
+                        if (candidate.name == name) {
+                            section = &candidate;
+                            break;
+                        }
+                    }
+                }
+                for (size_t e = 0; e < entries; e++) {
+                    if (p + 1 > end) return -1;
+                    const size_t key_len = *p++;
+                    if (p + key_len + 8 > end) return -1;
+                    const std::string_view key(reinterpret_cast<const char *>(p),
+                                               key_len);
+                    const uint64_t raw = read_le(p + key_len, 8);
+                    p += key_len + 8;
+                    if (!section) continue;
+                    for (size_t i = 0; i < section->count; i++) {
+                        if (section->fields[i].key == key) {
+                            section->fields[i].store(*out, raw);
+                            break;
+                        }
+                    }
+                }
+            }
+            if (ids) *ids = {frontend, backend, middleware};
+            return 0;
+        }
+    } // namespace
+
+    int32_t parse(std::string_view document, profile::kernel_offsets *out,
+                  char *release_buf, size_t release_buf_cap, component_ids *ids) {
+        if (!out || !release_buf || document.size() < kHeaderSize) return -1;
+        return parse_v2(document, out, release_buf, release_buf_cap, ids);
+    }
+
+    int32_t serialize(const profile::kernel_offsets *in, char *buffer,
+                      size_t capacity) {
+        if (!in || !buffer || !in->uname_r) return -1;
+        if (in->route == profile::kRouteAuto) return -1;
+        const size_t release_length = strlen(in->uname_r);
+        if (release_length > 0xffff) return -1;
+
+        /* Sections with at least one present field, and their byte cost. */
+        const Section *emitted[std::size(kSections)];
+        size_t emitted_count = 0;
+        size_t total = kHeaderSize + release_length + 2;
+        for (const Section &section: kSections) {
+            /* Only the active route's section is written. */
+            if (section.name.starts_with("route.") &&
+                section.name != route_section_name(in->route)) {
+                continue;
+            }
+            const size_t n = present_count(section, *in);
+            if (n == 0) continue;
+            emitted[emitted_count++] = &section;
+            total += 1 + section.name.size() + 4;
+            for (size_t i = 0; i < section.count; i++) {
+                if (!section.fields[i].has(*in)) continue;
+                total += 1 + section.fields[i].key.size() + 8;
+            }
+        }
+        if (total > capacity) return -1;
+
+        auto *bytes = reinterpret_cast<uint8_t *>(buffer);
+        memset(bytes, 0, kHeaderSize);
+        write_le(bytes, kMagic, 4);
+        write_le(bytes + 4, kVersion, 2);
+        write_le(bytes + 6, kFrontendRootChild, 2);
+        write_le(bytes + 8, kBackendCve202643499, 2);
+        write_le(bytes + 10, in->route, 2);
+        write_le(bytes + 12, release_length, 2);
+        memcpy(bytes + kHeaderSize, in->uname_r, release_length);
+
+        uint8_t *p = bytes + kHeaderSize + release_length;
+        write_le(p, emitted_count, 2);
+        p += 2;
+        for (size_t s = 0; s < emitted_count; s++) {
+            const Section &section = *emitted[s];
+            *p++ = static_cast<uint8_t>(section.name.size());
+            memcpy(p, section.name.data(), section.name.size());
+            p += section.name.size();
+            write_le(p, present_count(section, *in), 4);
+            p += 4;
+            for (size_t i = 0; i < section.count; i++) {
+                const Field &field = section.fields[i];
+                if (!field.has(*in)) continue;
+                *p++ = static_cast<uint8_t>(field.key.size());
+                memcpy(p, field.key.data(), field.key.size());
+                p += field.key.size();
+                write_le(p, field.load(*in), 8);
+                p += 8;
+            }
+        }
+        return static_cast<int32_t>(p - bytes);
+    }
+} // namespace lsprivilege::binary_profile
