@@ -1,1 +1,370 @@
-{"name":"model.h","path":"src/core/profile/model.h","sha":"76e0b8f4537a763ae3eb242c3e6ce002fce69262","size":15449,"url":"https://api.github.com/repos/berkedel/ghostlock-app/contents/src/core/profile/model.h?ref=vivo-iQOO12-I2220","html_url":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/src/core/profile/model.h","git_url":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/76e0b8f4537a763ae3eb242c3e6ce002fce69262","download_url":"https://raw.githubusercontent.com/berkedel/ghostlock-app/vivo-iQOO12-I2220/src/core/profile/model.h","type":"file","content":"I2lmbmRlZiBMU1BSSVZJTEVHRV9QUk9GSUxFX0gKI2RlZmluZSBMU1BSSVZJ\nTEVHRV9QUk9GSUxFX0gKCiNpbmNsdWRlIDxjc3RkZGVmPgojaW5jbHVkZSA8\nY3N0ZGludD4KCiNpbmNsdWRlIDxhcnJheT4KI2luY2x1ZGUgPGNzdHJpbmc+\nCiNpbmNsdWRlIDxvcHRpb25hbD4KI2luY2x1ZGUgPHN0cmluZ192aWV3Pgoj\naW5jbHVkZSA8dXRpbGl0eT4KCm5hbWVzcGFjZSBsc3ByaXZpbGVnZTo6cHJv\nZmlsZSB7CiAgICAvKiBQUk9GSUxFLVNVR0dFU1QtMDE6IG9ubHkga2VybmVs\nIGdlb21ldHJ5IChrZXJuZWxfbWFqb3IsIHN5bWJvbCBhbmQgc3RydWN0CiAg\nICAgKiBvZmZzZXRzLCB3YWl0ZXIgbGF5b3V0LCBjcmVkZW50aWFsIHRlbXBs\nYXRlKSBpcyB0cnVseSByZXF1aXJlZC4gS290bGluIG1lcmdlcwogICAgICog\ndGhlIHNoaXBwZWQgZXhlY3V0aW9uIGRlZmF1bHRzIGFuZCB1c2VyIG92ZXJy\naWRlcyBiZWZvcmUgdGhlIHByb2ZpbGUgcmVhY2hlcwogICAgICogbmF0aXZl\nOyBzZWUgZG9jcy9rZXJuZWxfcHJvZmlsZXMvZGVmYXVsdHMqLm1kLiAqLwog\nICAgc3RydWN0IGV4ZWN1dGlvbl9zZXR0aW5ncyB7CiAgICAgICAgdWludDMy\nX3QgcmVjb21tZW5kZWRfbWFpbl9jcHUsIHJlY29tbWVuZGVkX2NvbnN1bWVy\nX2NwdTsKICAgICAgICB1aW50MzJfdCBoZWFwX3ByZXBhcmVfbWF4X2F0dGVt\ncHRzLCBoZWFwX3ByZXBhcmVfdGltZW91dF9tczsKICAgICAgICB1aW50MzJf\ndCBoZWFwX2tlcm5lbHNuaXRjaF90aW1lb3V0X21zOwogICAgICAgIHVpbnQz\nMl90IHJhY2Vfcm91dGVfd2FpdF9tcywgcmFjZV9yb3V0ZV9kb25lX3RpbWVv\ndXRfbXM7CiAgICAgICAgdWludDMyX3QgcmFjZV9zZXR1cF9zZXR0bGVfdXM7\nCiAgICAgICAgdWludDMyX3QgcmFjZV9zdGF0ZV9wb2xsX2ludGVydmFsX3Vz\nOwogICAgICAgIHVpbnQzMl90IHcxX2F0dGVtcHRzLCB3MV9zZXR0bGVfdXMs\nIHcxX3NjcmF0Y2hfcmVwYWlyX2F0dGVtcHRzOwogICAgICAgIHVpbnQzMl90\nIHcyX2F0dGVtcHRzLCB3Ml9zZXR0bGVfdXM7CiAgICAgICAgdWludDMyX3Qg\ndzNfY2hhaW5fcm91bmRzLCB3M19hdHRlbXB0cywgdzNfc2V0dGxlX3VzOwog\nICAgICAgIHVpbnQzMl90IHRjcF9hdHRlbXB0cywgdGNwX2FybV9zZXF1ZW5j\nZTsKICAgICAgICB1aW50MzJfdCB0Y3BfcG9zdF9yZWNlaXZlX2hvbGRfaXRl\ncmF0aW9uczsKICAgICAgICB1aW50MzJfdCBzZWxlY3RfZW50ZXJfZGVsYXlf\ndXMsIHNlbGVjdF90aW1lb3V0X3VzOwogICAgICAgIHVpbnQzMl90IHNlbGVj\ndF9jb25zdW1lcl9tYXhfY2FsbHMsIHNlbGVjdF9jb25zdW1lcl9idXJzdF9j\nYWxsczsKICAgICAgICB1aW50MzJfdCBoYW5kb2ZmX3ByZV9kaXNwYXRjaF9z\nZXR0bGVfbXMsIGhhbmRvZmZfbW9kdWxlX3BvbGxfYXR0ZW1wdHM7CiAgICAg\nICAgdWludDMyX3QgaGFuZG9mZl9tb2R1bGVfcG9sbF9pbnRlcnZhbF9tcywg\naGFuZG9mZl9lbmZvcmNlX3BvbGxfYXR0ZW1wdHM7CiAgICAgICAgdWludDMy\nX3QgaGFuZG9mZl9lbmZvcmNlX3BvbGxfaW50ZXJ2YWxfbXM7CiAgICB9OwoK\nCiAgICAvKiBFeHBsaWNpdCByb3V0ZSBzZWxlY3Rpb24gd3JpdHRlbiBieSB0\naGUgcHJvZmlsZSAoInJvdXRlIjogIjxuYW1lPiIpLgogICAgICogR2VvbWV0\ncnkgaW5mZXJlbmNlIGJlbG93IGV4aXN0cyBvbmx5IGZvciBwcm9maWxlcyBw\ncmVkYXRpbmcgdGhlIGZpZWxkLiAqLwogICAgZW51bSBjbGFzcyBSb3V0ZUtp\nbmQgOiB1aW50OF90IHsKICAgICAgICBBdXRvID0gMCwKICAgICAgICBUY3Ba\nZXJvY29weSA9IDEsCiAgICAgICAgU2VsZWN0U3RhY2sgPSAyLAogICAgICAg\nIE11bHRpY2FzdFdhaXRlciA9IDMsCiAgICAgICAgUG9zaXhUaW1lclVhZiA9\nIDQsCiAgICB9OwoKICAgIC8qIFdpcmUgdmFsdWVzIGZvciB0aGUgdjIgYmlu\nYXJ5IHRyYW5zcG9ydCBhbmQgdGhlIHYxIEpTT04gY29udmVydGVyLiAqLwog\nICAgaW5saW5lIGNvbnN0ZXhwciB1aW50OF90IGtSb3V0ZUF1dG8gPSBzdGQ6\nOnRvX3VuZGVybHlpbmcoUm91dGVLaW5kOjpBdXRvKTsKICAgIGlubGluZSBj\nb25zdGV4cHIgdWludDhfdCBrUm91dGVUY3BaZXJvY29weSA9CiAgICAgICAg\nICAgIHN0ZDo6dG9fdW5kZXJseWluZyhSb3V0ZUtpbmQ6OlRjcFplcm9jb3B5\nKTsKICAgIGlubGluZSBjb25zdGV4cHIgdWludDhfdCBrUm91dGVTZWxlY3RT\ndGFjayA9CiAgICAgICAgICAgIHN0ZDo6dG9fdW5kZXJseWluZyhSb3V0ZUtp\nbmQ6OlNlbGVjdFN0YWNrKTsKICAgIGlubGluZSBjb25zdGV4cHIgdWludDhf\ndCBrUm91dGVNdWx0aWNhc3RXYWl0ZXIgPQogICAgICAgICAgICBzdGQ6OnRv\nX3VuZGVybHlpbmcoUm91dGVLaW5kOjpNdWx0aWNhc3RXYWl0ZXIpOwogICAg\naW5saW5lIGNvbnN0ZXhwciB1aW50OF90IGtSb3V0ZVBvc2l4VGltZXJVYWYg\nPQogICAgICAgICAgICBzdGQ6OnRvX3VuZGVybHlpbmcoUm91dGVLaW5kOjpQ\nb3NpeFRpbWVyVWFmKTsKCiAgICAvKiBTaW5nbGUgbmF0aXZlIHJvdXRlIGNh\ndGFsb2c6IHRva2VuIDwtPiB3aXJlIHZhbHVlLiBBZGRpbmcgYSByb3V0ZSBt\nZWFucwogICAgICogb25lIGVudHJ5IGhlcmUgcGx1cyBpdHMgUm91dGVQb2xp\nY3kgLyBwcm9jZWR1cmUuICovCiAgICBzdHJ1Y3QgUm91dGVDYXRhbG9nRW50\ncnkgewogICAgICAgIHN0ZDo6c3RyaW5nX3ZpZXcgdG9rZW47CiAgICAgICAg\ndWludDhfdCB3aXJlOwogICAgfTsKCiAgICBpbmxpbmUgY29uc3RleHByIFJv\ndXRlQ2F0YWxvZ0VudHJ5IGtSb3V0ZUNhdGFsb2dbXSA9IHsKICAgICAgICB7\nInRjcF96ZXJvY29weSIsIGtSb3V0ZVRjcFplcm9jb3B5fSwKICAgICAgICB7\nInNlbGVjdF9zdGFjayIsIGtSb3V0ZVNlbGVjdFN0YWNrfSwKICAgICAgICB7\nIm11bHRpY2FzdF93YWl0ZXIiLCBrUm91dGVNdWx0aWNhc3RXYWl0ZXJ9LAog\nICAgICAgIHsicG9zaXhfdGltZXJfdWFmIiwga1JvdXRlUG9zaXhUaW1lclVh\nZn0sCiAgICB9OwoKICAgIFtbbm9kaXNjYXJkXV0gaW5saW5lIHVpbnQ4X3Qg\ncm91dGVfa2luZF9mcm9tX3N0cmluZyhzdGQ6OnN0cmluZ192aWV3IG5hbWUp\nIHsKICAgICAgICBmb3IgKGNvbnN0IFJvdXRlQ2F0YWxvZ0VudHJ5ICZlbnRy\neSA6IGtSb3V0ZUNhdGFsb2cpIHsKICAgICAgICAgICAgaWYgKG5hbWUgPT0g\nZW50cnkudG9rZW4pIHJldHVybiBlbnRyeS53aXJlOwogICAgICAgIH0KICAg\nICAgICByZXR1cm4ga1JvdXRlQXV0bzsKICAgIH0KCiAgICAvKiBXaXJlIHYy\nIG1vZGVsIG9iamVjdHMsIG9uZSBwZXIgdHJhbnNwb3J0IHNlY3Rpb24uIFNp\nZ25lZG5lc3Mvd2lkdGggbWlycm9yCiAgICAgKiBLb3RsaW4gKHVpbnQ4X3Qt\nPlVCeXRlLCB1aW50MzJfdC0+VUludCwgdWludDY0X3QtPlVMb25nLCBpbnQz\nMl90LT5JbnQpLgogICAgICogRmllbGRzIHdpdGggYSBydW50aW1lIGZhbGxi\nYWNrIGFyZSBzdGQ6Om9wdGlvbmFsOiBhYnNlbmNlIG1lYW5zICJub3QKICAg\nICAqIHByb3ZpZGVkIiwgZGlzdGluY3QgZnJvbSBhIHByb3ZpZGVkIDAgKGtl\ncm5lbF9waHlzX2xvYWQgPSAwIGlzCiAgICAgKiBtZWFuaW5nZnVsKS4gVGhl\nIHdpcmUgY2FycmllcyBwcmVzZW5jZSBieSBrZXkgb2NjdXJyZW5jZS4gKi8K\nICAgIHN0cnVjdCBQcm9maWxlTWV0YSB7CiAgICAgICAgdWludDhfdCBrZXJu\nZWxfbWFqb3IgPSAwOwogICAgICAgIHVpbnQ4X3QgcmVjb21tZW5kX3NoaXp1\na3UgPSAwOwogICAgICAgIHVpbnQ4X3QgZmFsbGJhY2tfcm91dGUgPSAwOwog\nICAgICAgIHVpbnQ4X3Qgc2FmZV9tb2RlID0gMDsKICAgIH07CgogICAgc3Ry\ndWN0IFRhc2tTdHJ1Y3RPZmZzZXRzIHsKICAgICAgICB1aW50MzJfdCBwcmlv\nID0gMCwgbm9ybWFsX3ByaW8gPSAwLCBzY2hlZF90YXNrX2dyb3VwID0gMDsK\nICAgICAgICB1aW50MzJfdCBwaV9sb2NrID0gMCwgcGlfd2FpdGVycyA9IDAs\nIHBpX3RvcF90YXNrID0gMCwgcGlfYmxvY2tlZF9vbiA9IDA7CiAgICAgICAg\ndWludDMyX3QgcGlkID0gMCwgdGdpZCA9IDAsIGF0b21pY19mbGFncyA9IDA7\nCiAgICAgICAgdWludDMyX3QgcmVhbF9jcmVkID0gMCwgY3JlZCA9IDAsIGNv\nbW0gPSAwLCB0YXNrcyA9IDAsIHNlY2NvbXAgPSAwOwogICAgfTsKCiAgICBz\ndHJ1Y3QgQ3JlZFRlbXBsYXRlIHsKICAgICAgICB1aW50MzJfdCBjb3B5X3Np\nemUgPSAwLCB1c2FnZV9vZmZzZXQgPSAwLCB1c2FnZV92YWx1ZSA9IDA7CiAg\nICAgICAgdWludDMyX3QgY2Fwc19vZmZzZXQgPSAwLCBjYXBzX2NvdW50ID0g\nMDsKICAgICAgICB1aW50NjRfdCBjYXBzX3ZhbHVlID0gMDsKICAgICAgICB1\naW50MzJfdCByZWZfY291bnQgPSAwOwogICAgICAgIHVpbnQzMl90IHJlZjBf\nb2Zmc2V0ID0gMCwgcmVmMV9vZmZzZXQgPSAwLCByZWYyX29mZnNldCA9IDAs\nIHJlZjNfb2Zmc2V0ID0gMDsKICAgICAgICB1aW50NjRfdCByZWYwX2ltYWdl\nID0gMCwgcmVmMV9pbWFnZSA9IDAsIHJlZjJfaW1hZ2UgPSAwLCByZWYzX2lt\nYWdlID0gMDsKICAgIH07CgogICAgc3RydWN0IEtlcm5lbE9mZnNldHMgewog\nICAgICAgIHVpbnQ2NF90IGluaXRfdGFzayA9IDAsIGluaXRfY3JlZCA9IDAs\nIGVtcHR5X3plcm9fcGFnZSA9IDA7CiAgICAgICAgdWludDY0X3Qgcm9vdF90\nYXNrX2dyb3VwID0gMCwgc2VsaW51eF9lbmZvcmNpbmcgPSAwOwogICAgICAg\nIHVpbnQ2NF90IHNlbGludXhfYmxvYl9zaXplcyA9IDAsIHNlY3VyaXR5X2hv\nb2tfaGVhZHMgPSAwOwogICAgICAgIHVpbnQ2NF90IHNsaWRlX25mdWxubF9s\nb2dnZXIgPSAwLCBzbGlkZV9sb2dnZXJzXzBfMSA9IDAsIHNsaWRlX2Jvb3Rf\naWQgPSAwOwogICAgfTsKCiAgICBzdHJ1Y3QgS2VybmVsTWlzYyB7CiAgICAg\nICAgc3RkOjpvcHRpb25hbDx1aW50NjRfdD4ga2VybmVsX3BoeXNfbG9hZDsK\nICAgICAgICAvKiBEUkFNIGJhc2UgKGxpbmVhci1tYXAgUEhZU19PRkZTRVQp\nIHVzZWQgZm9yIGltYWdlLT5kaXJlY3QtbWFwCiAgICAgICAgICogdHJhbnNs\nYXRpb24uIEFic2VuY2UgZmFsbHMgYmFjayB0byB0aGUgY29tcGlsZWQgUDBf\nUEhZU19PRkZTRVQsIHNvCiAgICAgICAgICogZGV2aWNlcyB3aG9zZSBEUkFN\nIGJhc2UgZGlmZmVycyBmcm9tIHRoZSBidWlsdC1pbiBkZWZhdWx0IGNhbgog\nICAgICAgICAqIG92ZXJyaWRlIGl0IHdpdGhvdXQgYSByZWJ1aWxkLiAqLwog\nICAgICAgIHN0ZDo6b3B0aW9uYWw8dWludDY0X3Q+IGtlcm5lbF9waHlzX29m\nZnNldDsKICAgICAgICBzdGQ6Om9wdGlvbmFsPHVpbnQ4X3Q+IGNvbXBhY3Rf\nd2FpdGVyOwogICAgICAgIHN0ZDo6b3B0aW9uYWw8dWludDMyX3Q+IGtlcm5l\nbHNuaXRjaF9jb2xsaXNpb25zOwogICAgICAgIHN0ZDo6b3B0aW9uYWw8dWlu\ndDMyX3Q+IG1tX3N0cnVjdF9zejsKICAgIH07CgogICAgc3RydWN0IFJvdXRl\nR2VvbWV0cnkgewogICAgICAgIHN0ZDo6b3B0aW9uYWw8aW50MzJfdD4gcHNl\nbGVjdF93YWl0ZXJfc2hpZnQ7CiAgICAgICAgc3RkOjpvcHRpb25hbDxpbnQz\nMl90PiBtY2FzdF93YWl0ZXJfb2ZmOwogICAgICAgIHN0ZDo6b3B0aW9uYWw8\ndWludDMyX3Q+IG1jYXN0X2J1ZmZlcl9zaXplOwogICAgICAgIHN0ZDo6b3B0\naW9uYWw8dWludDMyX3Q+IG1jYXN0X3Rhc2tfb2Zmc2V0OwogICAgICAgIHN0\nZDo6b3B0aW9uYWw8dWludDMyX3Q+IG1jYXN0X2xvY2tfb2Zmc2V0OwogICAg\nICAgIC8qIHBvc2l4X3RpbWVyX3VhZiByb3V0ZTogcGVyLWJ1aWxkIHRyYWNl\nIGNhbGwgc2l0ZXMgYW5kIGFsbG9jYXRpb24KICAgICAgICAgKiBzaXplcyBw\nbHVzIHRoZSBpbWFnZS1yZWxhdGl2ZSBzeW1ib2xzIHRoZSBmYWtlIGNyZWRl\nbnRpYWwgbmVlZHMuCiAgICAgICAgICogQWJzZW50IHZhbHVlcyBtZWFuICJu\nb3QgcHJvdmlkZWQiLCBuZXZlciAwLiAqLwogICAgICAgIHN0ZDo6b3B0aW9u\nYWw8dWludDY0X3Q+IHB0aW1lcl9jcmVhdGVfbG93OwogICAgICAgIHN0ZDo6\nb3B0aW9uYWw8dWludDY0X3Q+IHB0aW1lcl90aW1lcl9zaXRlX29mZnNldDsK\nICAgICAgICBzdGQ6Om9wdGlvbmFsPHVpbnQzMl90PiBwdGltZXJfYWxsb2Nf\nc2l6ZTsKICAgICAgICBzdGQ6Om9wdGlvbmFsPHVpbnQzMl90PiBwdGltZXJf\nY3JlZF9yZXFfc2l6ZTsKICAgICAgICBzdGQ6Om9wdGlvbmFsPHVpbnQzMl90\nPiBwdGltZXJfY3JlZF9hbGxvY19zaXplOwogICAgICAgIHN0ZDo6b3B0aW9u\nYWw8dWludDMyX3Q+IHB0aW1lcl90YXNrX2FsbG9jX3NpemU7CiAgICAgICAg\nc3RkOjpvcHRpb25hbDx1aW50NjRfdD4gcHRpbWVyX2NvcHlfcHJvY2Vzc19s\nb3c7CiAgICAgICAgc3RkOjpvcHRpb25hbDx1aW50NjRfdD4gcHRpbWVyX3Bh\nbmljX29uX3dhcm47CiAgICAgICAgc3RkOjpvcHRpb25hbDx1aW50NjRfdD4g\ncHRpbWVyX3Jvb3RfdXNlcjsKICAgICAgICBzdGQ6Om9wdGlvbmFsPHVpbnQ2\nNF90PiBwdGltZXJfaW5pdF91c2VyX25zOwogICAgICAgIHN0ZDo6b3B0aW9u\nYWw8dWludDY0X3Q+IHB0aW1lcl9pbml0X3Vjb3VudHM7CiAgICAgICAgc3Rk\nOjpvcHRpb25hbDx1aW50NjRfdD4gcHRpbWVyX2luaXRfZ3JvdXBzOwogICAg\nICAgIHN0ZDo6b3B0aW9uYWw8dWludDY0X3Q+IHB0aW1lcl9jcmVkX3VpZF9v\nZmY7CiAgICAgICAgc3RkOjpvcHRpb25hbDx1aW50NjRfdD4gcHRpbWVyX2Ny\nZWRfY2Fwc19vZmY7CiAgICAgICAgc3RkOjpvcHRpb25hbDx1aW50NjRfdD4g\ncHRpbWVyX2NyZWRfc2VjdXJpdHlfb2ZmOwogICAgICAgIHN0ZDo6b3B0aW9u\nYWw8dWludDY0X3Q+IHB0aW1lcl9jcmVkX3VzZXJfb2ZmOwogICAgICAgIHN0\nZDo6b3B0aW9uYWw8dWludDY0X3Q+IHB0aW1lcl9jcmVkX3VzZXJfbnNfb2Zm\nOwogICAgICAgIHN0ZDo6b3B0aW9uYWw8dWludDY0X3Q+IHB0aW1lcl9jcmVk\nX3Vjb3VudHNfb2ZmOwogICAgICAgIHN0ZDo6b3B0aW9uYWw8dWludDY0X3Q+\nIHB0aW1lcl9jcmVkX2dyb3Vwc19vZmY7CiAgICAgICAgc3RkOjpvcHRpb25h\nbDx1aW50NjRfdD4gcHRpbWVyX2Zha2VfdHNlY19vZmY7CiAgICAgICAgc3Rk\nOjpvcHRpb25hbDx1aW50NjRfdD4gcHRpbWVyX3NlbGludXhfYmxvYl9vZmY7\nCiAgICAgICAgc3RkOjpvcHRpb25hbDx1aW50NjRfdD4gcHRpbWVyX3N5c19l\neGl0X3RwX2Z1bmNzX29mZjsKICAgIH07CgogICAgLyogTmF0aXZlIHRyYW5z\ncG9ydCByZXByZXNlbnRhdGlvbiBvZiBvbmUgS290bGluLXJlc29sdmVkIHBy\nb2ZpbGUuICovCiAgICBzdHJ1Y3Qga2VybmVsX29mZnNldHMgewogICAgICAg\nIGNvbnN0IGNoYXIgKnVuYW1lX3I7CiAgICAgICAgdWludDhfdCByb3V0ZTsK\nICAgICAgICBQcm9maWxlTWV0YSBtZXRhOwogICAgICAgIFRhc2tTdHJ1Y3RP\nZmZzZXRzIHRhc2s7CiAgICAgICAgQ3JlZFRlbXBsYXRlIGNyZWRlbnRpYWw7\nCiAgICAgICAgS2VybmVsT2Zmc2V0cyBvZmZzZXRzOwogICAgICAgIEtlcm5l\nbE1pc2MgbWlzYzsKICAgICAgICBSb3V0ZUdlb21ldHJ5IGdlb21ldHJ5Owog\nICAgICAgIHN0cnVjdCBleGVjdXRpb25fc2V0dGluZ3MgZXhlY3V0aW9uOwoK\nICAgICAgICAvKiBUeXBlZCB2aWV3IG9mIHRoZSB3aXJlIHJvdXRlIGZpZWxk\nIHNvIGNhbGxlcnMgbmVlZCBubyBjYXN0LiAqLwogICAgICAgIFtbbm9kaXNj\nYXJkXV0gUm91dGVLaW5kIHJvdXRlX2tpbmQoKSBjb25zdCBub2V4Y2VwdCB7\nCiAgICAgICAgICAgIHJldHVybiBzdGF0aWNfY2FzdDxSb3V0ZUtpbmQ+KHJv\ndXRlKTsKICAgICAgICB9CiAgICB9OwoKICAgIHN0cnVjdCBNdWx0aWNhc3RX\nYWl0ZXJMYXlvdXQgewogICAgICAgIHN0ZDo6b3B0aW9uYWw8aW50MzJfdD4g\nd2FpdGVyX29mZnNldDsKICAgICAgICBzdGQ6Om9wdGlvbmFsPHVpbnQzMl90\nPiBidWZmZXJfc2l6ZSwgdGFza19vZmZzZXQsIGxvY2tfb2Zmc2V0OwogICAg\nfTsKCiAgICBzdHJ1Y3QgU2VsZWN0U3RhY2tMYXlvdXQgewogICAgICAgIHN0\nZDo6b3B0aW9uYWw8aW50MzJfdD4gd2FpdGVyX3NoaWZ0OwogICAgICAgIHN0\nZDo6b3B0aW9uYWw8dWludDhfdD4gY29tcGFjdF93YWl0ZXI7CiAgICB9OwoK\nICAgIHN0cnVjdCBUY3BaZXJvY29weUxheW91dCB7CiAgICAgICAgc3RkOjpv\ncHRpb25hbDx1aW50OF90PiBjb21wYWN0X3dhaXRlcjsKICAgIH07CgoKICAg\nIC8qIEltbXV0YWJsZSBydW50aW1lIHNuYXBzaG90IGNvcGllZCBmcm9tIHRo\nZSB0cmFuc3BvcnQgcmVwcmVzZW50YXRpb24uCiAgICAgKiBUaGUgQysrIHZh\nbHVlIG93bnMgdW5hbWVfciBhbmQgcmViaW5kcyB0aGUgdHJhbnNwb3J0IHBv\naW50ZXIgYWZ0ZXIgZXZlcnkKICAgICAqIGNvcHkvbW92ZS4gVGhlIEMgbGF5\nb3V0IHJlbWFpbnMgYXZhaWxhYmxlIGFzIGEgY29tcGF0aWJpbGl0eSBmYcOn\nYWRlLiAqLwogICAgY2xhc3MgVGFyZ2V0UHJvZmlsZSBmaW5hbCB7CiAgICBw\ndWJsaWM6CiAgICAgICAgVGFyZ2V0UHJvZmlsZSgpIG5vZXhjZXB0ID0gZGVm\nYXVsdDsKCiAgICAgICAgZXhwbGljaXQgVGFyZ2V0UHJvZmlsZShjb25zdCBz\ndHJ1Y3Qga2VybmVsX29mZnNldHMgJnRyYW5zcG9ydCkgbm9leGNlcHQKICAg\nICAgICAgICAgOiB2YWx1ZXNfKHRyYW5zcG9ydCksIGxvYWRlZF8odHJ1ZSkg\newogICAgICAgICAgICBjb3B5X3JlbGVhc2UodHJhbnNwb3J0LnVuYW1lX3Ip\nOwogICAgICAgIH0KCiAgICAgICAgVGFyZ2V0UHJvZmlsZShjb25zdCBUYXJn\nZXRQcm9maWxlICZvdGhlcikgbm9leGNlcHQKICAgICAgICAgICAgOiB2YWx1\nZXNfKG90aGVyLnZhbHVlc18pLCByZWxlYXNlXyhvdGhlci5yZWxlYXNlXyks\nCiAgICAgICAgICAgICAgbG9hZGVkXyhvdGhlci5sb2FkZWRfKSB7CiAgICAg\nICAgICAgIHJlYmluZF9yZWxlYXNlKCk7CiAgICAgICAgfQoKICAgICAgICBU\nYXJnZXRQcm9maWxlICZvcGVyYXRvcj0oY29uc3QgVGFyZ2V0UHJvZmlsZSAm\nb3RoZXIpIG5vZXhjZXB0IHsKICAgICAgICAgICAgaWYgKHRoaXMgIT0gJm90\naGVyKSB7CiAgICAgICAgICAgICAgICB2YWx1ZXNfID0gb3RoZXIudmFsdWVz\nXzsKICAgICAgICAgICAgICAgIHJlbGVhc2VfID0gb3RoZXIucmVsZWFzZV87\nCiAgICAgICAgICAgICAgICBsb2FkZWRfID0gb3RoZXIubG9hZGVkXzsKICAg\nICAgICAgICAgICAgIHJlYmluZF9yZWxlYXNlKCk7CiAgICAgICAgICAgIH0K\nICAgICAgICAgICAgcmV0dXJuICp0aGlzOwogICAgICAgIH0KCiAgICAgICAg\nLyogRGVsZWdhdGVzIHRvIHRoZSBjb3B5IGNvbnN0cnVjdG9yIG9uIHB1cnBv\nc2U6IHJlYmluZHMgdGhlIHJlbGVhc2UgYnVmZmVyCiAgICAgICAqIGFuZCBr\nZWVwcyB0aGUgbW92ZWQtZnJvbSBwcm9maWxlIHZhbGlkIGZvciB0aGUgcHJv\nY2Vzcy13aWRlIGFjY2Vzc29yLiAqLwogICAgICAgIFRhcmdldFByb2ZpbGUo\nVGFyZ2V0UHJvZmlsZSAmJm90aGVyKSBub2V4Y2VwdAogICAgICAgICAgICA6\nIFRhcmdldFByb2ZpbGUob3RoZXIpIHsgLy8gTk9MSU5UKHBlcmZvcm1hbmNl\nLW1vdmUtY29uc3RydWN0b3ItaW5pdCkKICAgICAgICB9CgogICAgICAgIFRh\ncmdldFByb2ZpbGUgJm9wZXJhdG9yPShUYXJnZXRQcm9maWxlICYmb3RoZXIp\nIG5vZXhjZXB0IHsKICAgICAgICAgICAgcmV0dXJuICp0aGlzID0gb3RoZXI7\nCiAgICAgICAgfQoKICAgICAgICBbW25vZGlzY2FyZF1dIGNvbnN0IHN0cnVj\ndCBrZXJuZWxfb2Zmc2V0cyAqdmFsdWVzKCkgY29uc3Qgbm9leGNlcHQgewog\nICAgICAgICAgICByZXR1cm4gbG9hZGVkXyA/ICZ2YWx1ZXNfIDogbnVsbHB0\ncjsKICAgICAgICB9CgogICAgICAgIFtbbm9kaXNjYXJkXV0gYm9vbCBsb2Fk\nZWQoKSBjb25zdCBub2V4Y2VwdCB7IHJldHVybiBsb2FkZWRfOyB9CgogICAg\nICAgIFtbbm9kaXNjYXJkXV0gUm91dGVLaW5kIHJvdXRlKCkgY29uc3Qgbm9l\neGNlcHQgewogICAgICAgICAgICByZXR1cm4gbG9hZGVkXyA/IHN0YXRpY19j\nYXN0PFJvdXRlS2luZD4odmFsdWVzXy5yb3V0ZSkgOiBSb3V0ZUtpbmQ6OkF1\ndG87CiAgICAgICAgfQoKICAgICAgICBbW25vZGlzY2FyZF1dIFJvdXRlS2lu\nZCBmYWxsYmFja19yb3V0ZSgpIGNvbnN0IG5vZXhjZXB0IHsKICAgICAgICAg\nICAgcmV0dXJuIGxvYWRlZF8gPyBzdGF0aWNfY2FzdDxSb3V0ZUtpbmQ+KHZh\nbHVlc18ubWV0YS5mYWxsYmFja19yb3V0ZSkgOiBSb3V0ZUtpbmQ6OkF1dG87\nCiAgICAgICAgfQoKICAgICAgICBbW25vZGlzY2FyZF1dIGJvb2wgc3VwcG9y\ndHMoUm91dGVLaW5kIGtpbmQpIGNvbnN0IG5vZXhjZXB0IHsKICAgICAgICAg\nICAgcmV0dXJuIHJvdXRlKCkgPT0ga2luZDsKICAgICAgICB9CgogICAgICAg\nIFtbbm9kaXNjYXJkXV0gY29uc3QgY2hhciAqcmVsZWFzZSgpIGNvbnN0IG5v\nZXhjZXB0IHsKICAgICAgICAgICAgcmV0dXJuIGxvYWRlZF8gJiYgdmFsdWVz\nXy51bmFtZV9yID8gdmFsdWVzXy51bmFtZV9yIDogIiI7CiAgICAgICAgfQoK\nICAgICAgICBbW25vZGlzY2FyZF1dIGNvbnN0IHN0cnVjdCBleGVjdXRpb25f\nc2V0dGluZ3MgKmV4ZWN1dGlvbigpIGNvbnN0IG5vZXhjZXB0IHsKICAgICAg\nICAgICAgcmV0dXJuIGxvYWRlZF8gPyAmdmFsdWVzXy5leGVjdXRpb24gOiBu\ndWxscHRyOwogICAgICAgIH0KCiAgICAgICAgLyogVHlwZWQgZXhlY3V0aW9u\nLWNvbmZpZyBnZXR0ZXJzLiBFdmVyeSBleGVjdXRpb24gZmllbGQgaXMgYW4g\ndW5zaWduZWQKICAgICAgICAgKiAzMi1iaXQgdmFsdWUgYm90aCBpbiBgZXhl\nY3V0aW9uX3NldHRpbmdzYCBhbmQgb24gdGhlIHdpcmUgKHRoZSBsZWdhY3kK\nICAgICAgICAgKiBKU09OIHBhcnNlciBhbHNvIHJlamVjdHMgbmVnYXRpdmVz\nKSwgc28gZWFjaCBnZXR0ZXIgcmV0dXJucyB1aW50MzJfdAogICAgICAgICAq\nIGFuZCBubyBzdGF0aWNfY2FzdCBpcyByZXF1aXJlZCBhdCB0aGUgY2FsbCBz\naXRlLiAqLwojZGVmaW5lIExTUFJJVklMRUdFX0VYRUNfVTMyKG5hbWUpIFwK\nICAgICAgICBbW25vZGlzY2FyZF1dIHVpbnQzMl90IG5hbWUoKSBjb25zdCBu\nb2V4Y2VwdCB7IHJldHVybiB2YWx1ZXNfLmV4ZWN1dGlvbi5uYW1lOyB9CiAg\nICAgICAgTFNQUklWSUxFR0VfRVhFQ19VMzIocmVjb21tZW5kZWRfbWFpbl9j\ncHUpCiAgICAgICAgTFNQUklWSUxFR0VfRVhFQ19VMzIocmVjb21tZW5kZWRf\nY29uc3VtZXJfY3B1KQogICAgICAgIExTUFJJVklMRUdFX0VYRUNfVTMyKGhl\nYXBfcHJlcGFyZV9tYXhfYXR0ZW1wdHMpCiAgICAgICAgTFNQUklWSUxFR0Vf\nRVhFQ19VMzIoaGVhcF9wcmVwYXJlX3RpbWVvdXRfbXMpCiAgICAgICAgTFNQ\nUklWSUxFR0VfRVhFQ19VMzIoaGVhcF9rZXJuZWxzbml0Y2hfdGltZW91dF9t\ncykKICAgICAgICBMU1BSSVZJTEVHRV9FWEVDX1UzMihyYWNlX3JvdXRlX3dh\naXRfbXMpCiAgICAgICAgW1tub2Rpc2NhcmRdXSB1aW50MzJfdCByYWNlX3Jv\ndXRlX2RvbmVfdGltZW91dF9tcygpIGNvbnN0IG5vZXhjZXB0IHsKICAgICAg\nICAgICAgY29uc3RleHByIHVpbnQzMl90IGtEZWZhdWx0Um91dGVEb25lVGlt\nZW91dE1zID0gMzAwMDAwOwogICAgICAgICAgICByZXR1cm4gb3JfZGVmYXVs\ndCh2YWx1ZXNfLmV4ZWN1dGlvbi5yYWNlX3JvdXRlX2RvbmVfdGltZW91dF9t\ncywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga0RlZmF1bHRSb3V0\nZURvbmVUaW1lb3V0TXMpOwogICAgICAgIH0KICAgICAgICBMU1BSSVZJTEVH\nRV9FWEVDX1UzMihyYWNlX3NldHVwX3NldHRsZV91cykKICAgICAgICBMU1BS\nSVZJTEVHRV9FWEVDX1UzMihyYWNlX3N0YXRlX3BvbGxfaW50ZXJ2YWxfdXMp\nCiAgICAgICAgTFNQUklWSUxFR0VfRVhFQ19VMzIodzFfYXR0ZW1wdHMpCiAg\nICAgICAgTFNQUklWSUxFR0VfRVhFQ19VMzIodzFfc2V0dGxlX3VzKQogICAg\nICAgIExTUFJJVklMRUdFX0VYRUNfVTMyKHcxX3NjcmF0Y2hfcmVwYWlyX2F0\ndGVtcHRzKQogICAgICAgIExTUFJJVklMRUdFX0VYRUNfVTMyKHcyX2F0dGVt\ncHRzKQogICAgICAgIExTUFJJVklMRUdFX0VYRUNfVTMyKHcyX3NldHRsZV91\ncykKICAgICAgICBMU1BSSVZJTEVHRV9FWEVDX1UzMih3M19jaGFpbl9yb3Vu\nZHMpCiAgICAgICAgTFNQUklWSUxFR0VfRVhFQ19VMzIodzNfYXR0ZW1wdHMp\nCiAgICAgICAgTFNQUklWSUxFR0VfRVhFQ19VMzIodzNfc2V0dGxlX3VzKQog\nICAgICAgIExTUFJJVklMRUdFX0VYRUNfVTMyKHRjcF9hdHRlbXB0cykKICAg\nICAgICBMU1BSSVZJTEVHRV9FWEVDX1UzMih0Y3BfYXJtX3NlcXVlbmNlKQog\nICAgICAgIExTUFJJVklMRUdFX0VYRUNfVTMyKHRjcF9wb3N0X3JlY2VpdmVf\naG9sZF9pdGVyYXRpb25zKQogICAgICAgIExTUFJJVklMRUdFX0VYRUNfVTMy\nKHNlbGVjdF9lbnRlcl9kZWxheV91cykKICAgICAgICBMU1BSSVZJTEVHRV9F\nWEVDX1UzMihzZWxlY3RfdGltZW91dF91cykKICAgICAgICBMU1BSSVZJTEVH\nRV9FWEVDX1UzMihzZWxlY3RfY29uc3VtZXJfbWF4X2NhbGxzKQogICAgICAg\nIExTUFJJVklMRUdFX0VYRUNfVTMyKHNlbGVjdF9jb25zdW1lcl9idXJzdF9j\nYWxscykKICAgICAgICBMU1BSSVZJTEVHRV9FWEVDX1UzMihoYW5kb2ZmX3By\nZV9kaXNwYXRjaF9zZXR0bGVfbXMpCiAgICAgICAgTFNQUklWSUxFR0VfRVhF\nQ19VMzIoaGFuZG9mZl9tb2R1bGVfcG9sbF9hdHRlbXB0cykKICAgICAgICBM\nU1BSSVZJTEVHRV9FWEVDX1UzMihoYW5kb2ZmX21vZHVsZV9wb2xsX2ludGVy\ndmFsX21zKQogICAgICAgIExTUFJJVklMRUdFX0VYRUNfVTMyKGhhbmRvZmZf\nZW5mb3JjZV9wb2xsX2F0dGVtcHRzKQogICAgICAgIExTUFJJVklMRUdFX0VY\nRUNfVTMyKGhhbmRvZmZfZW5mb3JjZV9wb2xsX2ludGVydmFsX21zKQojdW5k\nZWYgTFNQUklWSUxFR0VfRVhFQ19VMzIKCiAgICAgICAgW1tub2Rpc2NhcmRd\nXSBib29sIGhhc19jb21wYWN0X3dhaXRlcigpIGNvbnN0IG5vZXhjZXB0IHsK\nICAgICAgICAgICAgcmV0dXJuIGxvYWRlZF8gJiYgdmFsdWVzXy5taXNjLmNv\nbXBhY3Rfd2FpdGVyLnZhbHVlX29yKDApICE9IDA7CiAgICAgICAgfQoKICAg\nICAgICBbW25vZGlzY2FyZF1dIGJvb2wgc2FmZV9tb2RlKCkgY29uc3Qgbm9l\neGNlcHQgewogICAgICAgICAgICByZXR1cm4gbG9hZGVkXyAmJiB2YWx1ZXNf\nLm1ldGEuc2FmZV9tb2RlOwogICAgICAgIH0KCiAgICAgICAgW1tub2Rpc2Nh\ncmRdXSBNdWx0aWNhc3RXYWl0ZXJMYXlvdXQgbXVsdGljYXN0X2xheW91dCgp\nIGNvbnN0IG5vZXhjZXB0IHsKICAgICAgICAgICAgcmV0dXJuIGxvYWRlZF8K\nICAgICAgICAgICAgICAgICAgICAgICA/IChNdWx0aWNhc3RXYWl0ZXJMYXlv\ndXQpewogICAgICAgICAgICAgICAgICAgICAgICAgICAud2FpdGVyX29mZnNl\ndCA9IHZhbHVlc18uZ2VvbWV0cnkubWNhc3Rfd2FpdGVyX29mZiwKICAgICAg\nICAgICAgICAgICAgICAgICAgICAgLmJ1ZmZlcl9zaXplID0gdmFsdWVzXy5n\nZW9tZXRyeS5tY2FzdF9idWZmZXJfc2l6ZSwKICAgICAgICAgICAgICAgICAg\nICAgICAgICAgLnRhc2tfb2Zmc2V0ID0gdmFsdWVzXy5nZW9tZXRyeS5tY2Fz\ndF90YXNrX29mZnNldCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgLmxv\nY2tfb2Zmc2V0ID0gdmFsdWVzXy5nZW9tZXRyeS5tY2FzdF9sb2NrX29mZnNl\ndCwKICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAg\nICAgICAgOiBNdWx0aWNhc3RXYWl0ZXJMYXlvdXR7fTsKICAgICAgICB9Cgog\nICAgICAgIFtbbm9kaXNjYXJkXV0gU2VsZWN0U3RhY2tMYXlvdXQgc2VsZWN0\nX3N0YWNrX2xheW91dCgpIGNvbnN0IG5vZXhjZXB0IHsKICAgICAgICAgICAg\ncmV0dXJuIGxvYWRlZF8KICAgICAgICAgICAgICAgICAgICAgICA/IChTZWxl\nY3RTdGFja0xheW91dCl7CiAgICAgICAgICAgICAgICAgICAgICAgICAgIC53\nYWl0ZXJfc2hpZnQgPSB2YWx1ZXNfLmdlb21ldHJ5LnBzZWxlY3Rfd2FpdGVy\nX3NoaWZ0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAuY29tcGFjdF93\nYWl0ZXIgPSB2YWx1ZXNfLm1pc2MuY29tcGFjdF93YWl0ZXIsCiAgICAgICAg\nICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgIDogU2Vs\nZWN0U3RhY2tMYXlvdXR7fTsKICAgICAgICB9CgogICAgICAgIFtbbm9kaXNj\nYXJkXV0gVGNwWmVyb2NvcHlMYXlvdXQgdGNwX3plcm9jb3B5X2xheW91dCgp\nIGNvbnN0IG5vZXhjZXB0IHsKICAgICAgICAgICAgcmV0dXJuIChUY3BaZXJv\nY29weUxheW91dCl7LmNvbXBhY3Rfd2FpdGVyID0gdmFsdWVzXy5taXNjLmNv\nbXBhY3Rfd2FpdGVyfTsKICAgICAgICB9CgogICAgICAgIFtbbm9kaXNjYXJk\nXV0gdWludDMyX3Qgb3JfZGVmYXVsdCh1aW50MzJfdCB2YWx1ZSwgdWludDMy\nX3QgZmFsbGJhY2spCiAgICAgICAgY29uc3Qgbm9leGNlcHQgewogICAgICAg\nICAgICByZXR1cm4gKGxvYWRlZF8gJiYgdmFsdWUpID8gdmFsdWUgOiBmYWxs\nYmFjazsKICAgICAgICB9CgogICAgICAgIFtbbm9kaXNjYXJkXV0gdWludDMy\nX3QgbW1fc3RydWN0X3N0cmlkZSh1aW50MzJfdCBmYWxsYmFjaykgY29uc3Qg\nbm9leGNlcHQgewogICAgICAgICAgICByZXR1cm4gb3JfZGVmYXVsdChsb2Fk\nZWRfID8gdmFsdWVzXy5taXNjLm1tX3N0cnVjdF9zei52YWx1ZV9vcigwKSA6\nIDAsIGZhbGxiYWNrKTsKICAgICAgICB9CgogICAgICAgIFtbbm9kaXNjYXJk\nXV0gdWludDY0X3QgaW1hZ2UodWludDY0X3Qgb2Zmc2V0LCB1aW50NjRfdCBp\nbWFnZV9iYXNlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgdWludDY0X3QgZmFsbGJhY2tfb2Zmc2V0KSBjb25zdCBub2V4Y2VwdCB7\nCiAgICAgICAgICAgIHJldHVybiBpbWFnZV9iYXNlICsgKChsb2FkZWRfICYm\nIG9mZnNldCkgPyBvZmZzZXQgOiBmYWxsYmFja19vZmZzZXQpOwogICAgICAg\nIH0KCiAgICAgICAgc3RhdGljIFRhcmdldFByb2ZpbGUgZnJvbShjb25zdCBz\ndHJ1Y3Qga2VybmVsX29mZnNldHMgKnZhbHVlcykgewogICAgICAgICAgICBy\nZXR1cm4gdmFsdWVzID8gVGFyZ2V0UHJvZmlsZSgqdmFsdWVzKSA6IFRhcmdl\ndFByb2ZpbGUoKTsKICAgICAgICB9CgogICAgcHJpdmF0ZToKICAgICAgICB2\nb2lkIGNvcHlfcmVsZWFzZShjb25zdCBjaGFyICpyZWxlYXNlKSBub2V4Y2Vw\ndCB7CiAgICAgICAgICAgIHJlbGVhc2VfLmZpbGwoJ1wwJyk7CiAgICAgICAg\nICAgIGlmIChyZWxlYXNlKSB7CiAgICAgICAgICAgICAgICBjb25zdCBzaXpl\nX3QgbGVuZ3RoID0gc3RkOjpzdHJsZW4ocmVsZWFzZSk7CiAgICAgICAgICAg\nICAgICBjb25zdCBzaXplX3QgY29waWVkID0KICAgICAgICAgICAgICAgICAg\nICAgICAgbGVuZ3RoIDwgcmVsZWFzZV8uc2l6ZSgpID8gbGVuZ3RoIDogcmVs\nZWFzZV8uc2l6ZSgpIC0gMTsKICAgICAgICAgICAgICAgIHN0ZDo6bWVtY3B5\nKHJlbGVhc2VfLmRhdGEoKSwgcmVsZWFzZSwgY29waWVkKTsKICAgICAgICAg\nICAgfQogICAgICAgICAgICByZWJpbmRfcmVsZWFzZSgpOwogICAgICAgIH0K\nCiAgICAgICAgdm9pZCByZWJpbmRfcmVsZWFzZSgpIG5vZXhjZXB0IHsKICAg\nICAgICAgICAgdmFsdWVzXy51bmFtZV9yID0gbG9hZGVkXyA/IHJlbGVhc2Vf\nLmRhdGEoKSA6IG51bGxwdHI7CiAgICAgICAgfQoKICAgICAgICBzdHJ1Y3Qg\na2VybmVsX29mZnNldHMgdmFsdWVzX3t9OwogICAgICAgIHN0ZDo6YXJyYXk8\nY2hhciwgMjU2PiByZWxlYXNlX3t9OwogICAgICAgIGJvb2wgbG9hZGVkXyA9\nIGZhbHNlOwogICAgfTsKfSAvLyBuYW1lc3BhY2UgbHNwcml2aWxlZ2U6OnBy\nb2ZpbGUKCiNlbmRpZgo=\n","encoding":"base64","_links":{"self":"https://api.github.com/repos/berkedel/ghostlock-app/contents/src/core/profile/model.h?ref=vivo-iQOO12-I2220","git":"https://api.github.com/repos/berkedel/ghostlock-app/git/blobs/76e0b8f4537a763ae3eb242c3e6ce002fce69262","html":"https://github.com/berkedel/ghostlock-app/blob/vivo-iQOO12-I2220/src/core/profile/model.h"}}
+#ifndef LSPRIVILEGE_PROFILE_H
+#define LSPRIVILEGE_PROFILE_H
+
+#include <cstddef>
+#include <cstdint>
+
+#include <array>
+#include <cstring>
+#include <optional>
+#include <string_view>
+#include <utility>
+
+namespace lsprivilege::profile {
+    /* PROFILE-SUGGEST-01: only kernel geometry (kernel_major, symbol and struct
+     * offsets, waiter layout, credential template) is truly required. Kotlin merges
+     * the shipped execution defaults and user overrides before the profile reaches
+     * native; see docs/kernel_profiles/defaults*.md. */
+    struct execution_settings {
+        uint32_t recommended_main_cpu, recommended_consumer_cpu;
+        uint32_t heap_prepare_max_attempts, heap_prepare_timeout_ms;
+        uint32_t heap_kernelsnitch_timeout_ms;
+        uint32_t race_route_wait_ms, race_route_done_timeout_ms;
+        uint32_t race_setup_settle_us;
+        uint32_t race_state_poll_interval_us;
+        uint32_t w1_attempts, w1_settle_us, w1_scratch_repair_attempts;
+        uint32_t w2_attempts, w2_settle_us;
+        uint32_t w3_chain_rounds, w3_attempts, w3_settle_us;
+        uint32_t tcp_attempts, tcp_arm_sequence;
+        uint32_t tcp_post_receive_hold_iterations;
+        uint32_t select_enter_delay_us, select_timeout_us;
+        uint32_t select_consumer_max_calls, select_consumer_burst_calls;
+        uint32_t handoff_pre_dispatch_settle_ms, handoff_module_poll_attempts;
+        uint32_t handoff_module_poll_interval_ms, handoff_enforce_poll_attempts;
+        uint32_t handoff_enforce_poll_interval_ms;
+    };
+
+
+    /* Explicit route selection written by the profile ("route": "<name>").
+     * Geometry inference below exists only for profiles predating the field. */
+    enum class RouteKind : uint8_t {
+        Auto = 0,
+        TcpZerocopy = 1,
+        SelectStack = 2,
+        MulticastWaiter = 3,
+        PosixTimerUaf = 4,
+    };
+
+    /* Wire values for the v2 binary transport and the v1 JSON converter. */
+    inline constexpr uint8_t kRouteAuto = std::to_underlying(RouteKind::Auto);
+    inline constexpr uint8_t kRouteTcpZerocopy =
+            std::to_underlying(RouteKind::TcpZerocopy);
+    inline constexpr uint8_t kRouteSelectStack =
+            std::to_underlying(RouteKind::SelectStack);
+    inline constexpr uint8_t kRouteMulticastWaiter =
+            std::to_underlying(RouteKind::MulticastWaiter);
+    inline constexpr uint8_t kRoutePosixTimerUaf =
+            std::to_underlying(RouteKind::PosixTimerUaf);
+
+    /* Single native route catalog: token <-> wire value. Adding a route means
+     * one entry here plus its RoutePolicy / procedure. */
+    struct RouteCatalogEntry {
+        std::string_view token;
+        uint8_t wire;
+    };
+
+    inline constexpr RouteCatalogEntry kRouteCatalog[] = {
+        {"tcp_zerocopy", kRouteTcpZerocopy},
+        {"select_stack", kRouteSelectStack},
+        {"multicast_waiter", kRouteMulticastWaiter},
+        {"posix_timer_uaf", kRoutePosixTimerUaf},
+    };
+
+    [[nodiscard]] inline uint8_t route_kind_from_string(std::string_view name) {
+        for (const RouteCatalogEntry &entry : kRouteCatalog) {
+            if (name == entry.token) return entry.wire;
+        }
+        return kRouteAuto;
+    }
+
+    /* Wire v2 model objects, one per transport section. Signedness/width mirror
+     * Kotlin (uint8_t->UByte, uint32_t->UInt, uint64_t->ULong, int32_t->Int).
+     * Fields with a runtime fallback are std::optional: absence means "not
+     * provided", distinct from a provided 0 (kernel_phys_load = 0 is
+     * meaningful). The wire carries presence by key occurrence. */
+    struct ProfileMeta {
+        uint8_t kernel_major = 0;
+        uint8_t recommend_shizuku = 0;
+        uint8_t fallback_route = 0;
+        uint8_t safe_mode = 0;
+    };
+
+    struct TaskStructOffsets {
+        uint32_t prio = 0, normal_prio = 0, sched_task_group = 0;
+        uint32_t pi_lock = 0, pi_waiters = 0, pi_top_task = 0, pi_blocked_on = 0;
+        uint32_t pid = 0, tgid = 0, atomic_flags = 0;
+        uint32_t real_cred = 0, cred = 0, comm = 0, tasks = 0, seccomp = 0;
+    };
+
+    struct CredTemplate {
+        uint32_t copy_size = 0, usage_offset = 0, usage_value = 0;
+        uint32_t caps_offset = 0, caps_count = 0;
+        uint64_t caps_value = 0;
+        uint32_t ref_count = 0;
+        uint32_t ref0_offset = 0, ref1_offset = 0, ref2_offset = 0, ref3_offset = 0;
+        uint64_t ref0_image = 0, ref1_image = 0, ref2_image = 0, ref3_image = 0;
+    };
+
+    struct KernelOffsets {
+        uint64_t init_task = 0, init_cred = 0, empty_zero_page = 0;
+        uint64_t root_task_group = 0, selinux_enforcing = 0;
+        uint64_t selinux_blob_sizes = 0, security_hook_heads = 0;
+        uint64_t slide_nfulnl_logger = 0, slide_loggers_0_1 = 0, slide_boot_id = 0;
+    };
+
+    struct KernelMisc {
+        std::optional<uint64_t> kernel_phys_load;
+        /* DRAM base (linear-map PHYS_OFFSET) used for image->direct-map
+         * translation. Absence falls back to the compiled P0_PHYS_OFFSET, so
+         * devices whose DRAM base differs from the built-in default can
+         * override it without a rebuild. */
+        std::optional<uint64_t> kernel_phys_offset;
+        std::optional<uint8_t> compact_waiter;
+        std::optional<uint32_t> kernelsnitch_collisions;
+        std::optional<uint32_t> mm_struct_sz;
+    };
+
+    struct RouteGeometry {
+        std::optional<int32_t> pselect_waiter_shift;
+        std::optional<int32_t> mcast_waiter_off;
+        std::optional<uint32_t> mcast_buffer_size;
+        std::optional<uint32_t> mcast_task_offset;
+        std::optional<uint32_t> mcast_lock_offset;
+        /* posix_timer_uaf route: per-build trace call sites and allocation
+         * sizes plus the image-relative symbols the fake credential needs.
+         * Absent values mean "not provided", never 0. */
+        std::optional<uint64_t> ptimer_create_low;
+        std::optional<uint64_t> ptimer_timer_site_offset;
+        std::optional<uint32_t> ptimer_alloc_size;
+        std::optional<uint32_t> ptimer_cred_req_size;
+        std::optional<uint32_t> ptimer_cred_alloc_size;
+        std::optional<uint32_t> ptimer_task_alloc_size;
+        std::optional<uint64_t> ptimer_copy_process_low;
+        std::optional<uint64_t> ptimer_panic_on_warn;
+        std::optional<uint64_t> ptimer_root_user;
+        std::optional<uint64_t> ptimer_init_user_ns;
+        std::optional<uint64_t> ptimer_init_ucounts;
+        std::optional<uint64_t> ptimer_init_groups;
+        std::optional<uint64_t> ptimer_cred_uid_off;
+        std::optional<uint64_t> ptimer_cred_caps_off;
+        std::optional<uint64_t> ptimer_cred_security_off;
+        std::optional<uint64_t> ptimer_cred_user_off;
+        std::optional<uint64_t> ptimer_cred_user_ns_off;
+        std::optional<uint64_t> ptimer_cred_ucounts_off;
+        std::optional<uint64_t> ptimer_cred_groups_off;
+        std::optional<uint64_t> ptimer_fake_tsec_off;
+        std::optional<uint64_t> ptimer_selinux_blob_off;
+        std::optional<uint64_t> ptimer_sys_exit_tp_funcs_off;
+    };
+
+    /* Native transport representation of one Kotlin-resolved profile. */
+    struct kernel_offsets {
+        const char *uname_r;
+        uint8_t route;
+        ProfileMeta meta;
+        TaskStructOffsets task;
+        CredTemplate credential;
+        KernelOffsets offsets;
+        KernelMisc misc;
+        RouteGeometry geometry;
+        struct execution_settings execution;
+
+        /* Typed view of the wire route field so callers need no cast. */
+        [[nodiscard]] RouteKind route_kind() const noexcept {
+            return static_cast<RouteKind>(route);
+        }
+    };
+
+    struct MulticastWaiterLayout {
+        std::optional<int32_t> waiter_offset;
+        std::optional<uint32_t> buffer_size, task_offset, lock_offset;
+    };
+
+    struct SelectStackLayout {
+        std::optional<int32_t> waiter_shift;
+        std::optional<uint8_t> compact_waiter;
+    };
+
+    struct TcpZerocopyLayout {
+        std::optional<uint8_t> compact_waiter;
+    };
+
+
+    /* Immutable runtime snapshot copied from the transport representation.
+     * The C++ value owns uname_r and rebinds the transport pointer after every
+     * copy/move. The C layout remains available as a compatibility façade. */
+    class TargetProfile final {
+    public:
+        TargetProfile() noexcept = default;
+
+        explicit TargetProfile(const struct kernel_offsets &transport) noexcept
+            : values_(transport), loaded_(true) {
+            copy_release(transport.uname_r);
+        }
+
+        TargetProfile(const TargetProfile &other) noexcept
+            : values_(other.values_), release_(other.release_),
+              loaded_(other.loaded_) {
+            rebind_release();
+        }
+
+        TargetProfile &operator=(const TargetProfile &other) noexcept {
+            if (this != &other) {
+                values_ = other.values_;
+                release_ = other.release_;
+                loaded_ = other.loaded_;
+                rebind_release();
+            }
+            return *this;
+        }
+
+        /* Delegates to the copy constructor on purpose: rebinds the release buffer
+       * and keeps the moved-from profile valid for the process-wide accessor. */
+        TargetProfile(TargetProfile &&other) noexcept
+            : TargetProfile(other) { // NOLINT(performance-move-constructor-init)
+        }
+
+        TargetProfile &operator=(TargetProfile &&other) noexcept {
+            return *this = other;
+        }
+
+        [[nodiscard]] const struct kernel_offsets *values() const noexcept {
+            return loaded_ ? &values_ : nullptr;
+        }
+
+        [[nodiscard]] bool loaded() const noexcept { return loaded_; }
+
+        [[nodiscard]] RouteKind route() const noexcept {
+            return loaded_ ? static_cast<RouteKind>(values_.route) : RouteKind::Auto;
+        }
+
+        [[nodiscard]] RouteKind fallback_route() const noexcept {
+            return loaded_ ? static_cast<RouteKind>(values_.meta.fallback_route) : RouteKind::Auto;
+        }
+
+        [[nodiscard]] bool supports(RouteKind kind) const noexcept {
+            return route() == kind;
+        }
+
+        [[nodiscard]] const char *release() const noexcept {
+            return loaded_ && values_.uname_r ? values_.uname_r : "";
+        }
+
+        [[nodiscard]] const struct execution_settings *execution() const noexcept {
+            return loaded_ ? &values_.execution : nullptr;
+        }
+
+        /* Typed execution-config getters. Every execution field is an unsigned
+         * 32-bit value both in `execution_settings` and on the wire (the legacy
+         * JSON parser also rejects negatives), so each getter returns uint32_t
+         * and no static_cast is required at the call site. */
+#define LSPRIVILEGE_EXEC_U32(name) \
+        [[nodiscard]] uint32_t name() const noexcept { return values_.execution.name; }
+        LSPRIVILEGE_EXEC_U32(recommended_main_cpu)
+        LSPRIVILEGE_EXEC_U32(recommended_consumer_cpu)
+        LSPRIVILEGE_EXEC_U32(heap_prepare_max_attempts)
+        LSPRIVILEGE_EXEC_U32(heap_prepare_timeout_ms)
+        LSPRIVILEGE_EXEC_U32(heap_kernelsnitch_timeout_ms)
+        LSPRIVILEGE_EXEC_U32(race_route_wait_ms)
+        [[nodiscard]] uint32_t race_route_done_timeout_ms() const noexcept {
+            constexpr uint32_t kDefaultRouteDoneTimeoutMs = 300000;
+            return or_default(values_.execution.race_route_done_timeout_ms,
+                              kDefaultRouteDoneTimeoutMs);
+        }
+        LSPRIVILEGE_EXEC_U32(race_setup_settle_us)
+        LSPRIVILEGE_EXEC_U32(race_state_poll_interval_us)
+        LSPRIVILEGE_EXEC_U32(w1_attempts)
+        LSPRIVILEGE_EXEC_U32(w1_settle_us)
+        LSPRIVILEGE_EXEC_U32(w1_scratch_repair_attempts)
+        LSPRIVILEGE_EXEC_U32(w2_attempts)
+        LSPRIVILEGE_EXEC_U32(w2_settle_us)
+        LSPRIVILEGE_EXEC_U32(w3_chain_rounds)
+        LSPRIVILEGE_EXEC_U32(w3_attempts)
+        LSPRIVILEGE_EXEC_U32(w3_settle_us)
+        LSPRIVILEGE_EXEC_U32(tcp_attempts)
+        LSPRIVILEGE_EXEC_U32(tcp_arm_sequence)
+        LSPRIVILEGE_EXEC_U32(tcp_post_receive_hold_iterations)
+        LSPRIVILEGE_EXEC_U32(select_enter_delay_us)
+        LSPRIVILEGE_EXEC_U32(select_timeout_us)
+        LSPRIVILEGE_EXEC_U32(select_consumer_max_calls)
+        LSPRIVILEGE_EXEC_U32(select_consumer_burst_calls)
+        LSPRIVILEGE_EXEC_U32(handoff_pre_dispatch_settle_ms)
+        LSPRIVILEGE_EXEC_U32(handoff_module_poll_attempts)
+        LSPRIVILEGE_EXEC_U32(handoff_module_poll_interval_ms)
+        LSPRIVILEGE_EXEC_U32(handoff_enforce_poll_attempts)
+        LSPRIVILEGE_EXEC_U32(handoff_enforce_poll_interval_ms)
+#undef LSPRIVILEGE_EXEC_U32
+
+        [[nodiscard]] bool has_compact_waiter() const noexcept {
+            return loaded_ && values_.misc.compact_waiter.value_or(0) != 0;
+        }
+
+        [[nodiscard]] bool safe_mode() const noexcept {
+            return loaded_ && values_.meta.safe_mode;
+        }
+
+        [[nodiscard]] MulticastWaiterLayout multicast_layout() const noexcept {
+            return loaded_
+                       ? (MulticastWaiterLayout){
+                           .waiter_offset = values_.geometry.mcast_waiter_off,
+                           .buffer_size = values_.geometry.mcast_buffer_size,
+                           .task_offset = values_.geometry.mcast_task_offset,
+                           .lock_offset = values_.geometry.mcast_lock_offset,
+                       }
+                       : MulticastWaiterLayout{};
+        }
+
+        [[nodiscard]] SelectStackLayout select_stack_layout() const noexcept {
+            return loaded_
+                       ? (SelectStackLayout){
+                           .waiter_shift = values_.geometry.pselect_waiter_shift,
+                           .compact_waiter = values_.misc.compact_waiter,
+                       }
+                       : SelectStackLayout{};
+        }
+
+        [[nodiscard]] TcpZerocopyLayout tcp_zerocopy_layout() const noexcept {
+            return (TcpZerocopyLayout){.compact_waiter = values_.misc.compact_waiter};
+        }
+
+        [[nodiscard]] uint32_t or_default(uint32_t value, uint32_t fallback)
+        const noexcept {
+            return (loaded_ && value) ? value : fallback;
+        }
+
+        [[nodiscard]] uint32_t mm_struct_stride(uint32_t fallback) const noexcept {
+            return or_default(loaded_ ? values_.misc.mm_struct_sz.value_or(0) : 0, fallback);
+        }
+
+        [[nodiscard]] uint64_t image(uint64_t offset, uint64_t image_base,
+                                     uint64_t fallback_offset) const noexcept {
+            return image_base + ((loaded_ && offset) ? offset : fallback_offset);
+        }
+
+        static TargetProfile from(const struct kernel_offsets *values) {
+            return values ? TargetProfile(*values) : TargetProfile();
+        }
+
+    private:
+        void copy_release(const char *release) noexcept {
+            release_.fill('\0');
+            if (release) {
+                const size_t length = std::strlen(release);
+                const size_t copied =
+                        length < release_.size() ? length : release_.size() - 1;
+                std::memcpy(release_.data(), release, copied);
+            }
+            rebind_release();
+        }
+
+        void rebind_release() noexcept {
+            values_.uname_r = loaded_ ? release_.data() : nullptr;
+        }
+
+        struct kernel_offsets values_{};
+        std::array<char, 256> release_{};
+        bool loaded_ = false;
+    };
+} // namespace lsprivilege::profile
+
+#endif
